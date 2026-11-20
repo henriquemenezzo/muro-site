@@ -71,7 +71,7 @@
   <section id="pt" lang="pt-BR">
 
   <h1><em>Privacidade</em> no Muro</h1>
-  <p class="updated">Versão de 5 de novembro de 2026</p>
+  <p class="updated">Versão de 20 de novembro de 2026</p>
 
   <p class="lede">O Muro é um app de leitura para iPhone e Android. Sem conta, o que
   você lê e escreve fica no seu celular. Com conta, o Muro guarda seus livros e notas
@@ -239,7 +239,10 @@
     <li><strong>eventos</strong> como: abrir o app, importar um livro, uma página
     contar como lida, começar e terminar uma leitura, cumprir a meta do dia, passos
     do Foco, criar ou apagar uma nota, revisar, compartilhar, subir de nível, entrar
-    na conta (e por qual meio) e excluir a conta (com o motivo escolhido numa lista);</li>
+    na conta (e por qual meio) e excluir a conta (com o motivo escolhido numa lista);
+    como você conheceu o Muro (e o @ de um criador, se você digitar); a opção tocada
+    nas perguntas do app (o texto escrito nunca); o uso do presente de Premium e do
+    teste grátis; um código de oferta usado;</li>
     <li><strong>números</strong> ligados a esses eventos: páginas, segundos, ofensiva,
     totais, quantas palavras tem uma nota, modo de leitura, tamanho do texto, a versão
     do app e um número aleatório para cada livro;</li>
@@ -250,11 +253,27 @@
   </ul>
   <p><strong>Nunca são enviados:</strong> títulos, autores ou nomes de arquivo; o
   conteúdo das páginas; o texto das notas e dos trechos grifados; o nome das coleções;
-  quais apps você bloqueia; seu nome, e-mail, @, foto ou o número da sua conta. A
-  localização pelo endereço IP está desligada.</p>
-  <p>Esses eventos não são ligados à sua conta. Para desligar o envio, vá em
-  <strong>Ajustes › Privacidade › Dados de uso</strong>. Desligado, nada mais é
-  enviado, e o que estava na fila é descartado.</p>
+  quais apps você bloqueia; seu nome, e-mail, @ ou foto. A localização pelo endereço
+  IP está desligada.</p>
+  <p><strong>Com conta,</strong> o perfil de uso no Mixpanel leva também o número da
+  sua conta no Muro (nunca o e-mail, o nome ou o @). Isso nos deixa entender o uso de
+  quem tem conta e escrever para grupos de leitores, e só para quem aceitou receber
+  e-mails. Ao sair ou excluir a conta, esse número é retirado do perfil.</p>
+  <p>Para desligar o envio, vá em <strong>Ajustes › Privacidade › Dados de
+  uso</strong>. Desligado, nada mais é enviado, e o que estava na fila é descartado.</p>
+
+  <h2>Pesquisa e perguntas no app</h2>
+  <p>Às vezes o Muro pergunta o que te ajuda a ler, ou o que faltou no Premium. As
+  respostas e o que você escrever vão para o servidor do Muro, com o número da
+  instalação e o da conta, se houver. Se você topar conversar, o WhatsApp ou e-mail que
+  deixar serve só para combinar essa conversa. As respostas ficam até 24 meses; peça
+  para apagar quando quiser.</p>
+
+  <h2>E-mails do Muro</h2>
+  <p>Só mandamos novidades (livros novos e o que muda no app) se você ligar
+  <strong>Novidades por e-mail</strong>, no fim da criação da conta ou em
+  <strong>Ajustes › Conta</strong>. Guardamos quando e onde você ligou. Desligue ali,
+  ou pelo link de descadastro em cada e-mail.</p>
 
   <h2>Notificações</h2>
   <p>Os lembretes (hora de ler, ofensiva, notas para revisar e o aviso de que o teste
@@ -275,6 +294,8 @@
     processada pelo Google; sem internet, o celular reconhece sozinho quando consegue.
     As palavras da nota não vão junto.</li>
   </ul>
+  <p>No iPhone, o Muro também pode ler a página em voz alta para você (Ouvir). A voz
+  é produzida no próprio iPhone, e o texto da página não sai dele.</p>
   <p>No iPhone, traduzir e consultar o dicionário usam recursos do próprio iOS. No
   Android, o Muro entrega a palavra ou o trecho ao app do celular que faz isso (um
   dicionário, o Google Tradutor) ou, se nenhum responder, a uma busca na web; a partir
@@ -289,6 +310,10 @@
   (qual plano, datas, número da transação e se é compra real ou de teste). O servidor
   confere a assinatura da Apple e guarda o comprovante na sua conta, para o Premium
   valer nos seus outros celulares e aparecer no seu perfil.</p>
+  <p>No iPhone, a Apple também avisa o servidor do Muro quando uma assinatura começa,
+  renova, é cancelada ou reembolsada. Guardamos o tipo do aviso, o plano, as datas, o
+  preço, o código de oferta e o número da transação, ligados à conta ou à instalação, e
+  contamos isso no Mixpanel.</p>
   <p>No Android, com conta, o app envia ao servidor o código da compra que o Google
   Play gera, para o servidor conferir com o Google e guardar na sua conta, com o mesmo
   fim.</p>
@@ -345,6 +370,7 @@
     <li>Um livro ou uma nota que você apaga sai da conta na sincronização seguinte. O
     PDF e a capa de um livro apagado também saem.</li>
     <li>Os eventos de uso ficam no Mixpanel por até 24 meses.</li>
+    <li>As respostas das perguntas do app ficam por até 24 meses.</li>
     <li>Uma denúncia fica enquanto a conta denunciada existir.</li>
     <li>Cópias de segurança do servidor, se houver, podem guardar dados por pouco tempo,
     até serem substituídas.</li>
@@ -369,7 +395,7 @@
     <li>um grupo que você criou continua para quem está nele, e passa para quem está
     no grupo há mais tempo. Se ninguém mais estiver nele, ele é apagado;</li>
     <li>as denúncias que você fez continuam, sem o seu nome, para a moderação;</li>
-    <li>os eventos de uso continuam no Mixpanel, porque não estão ligados à conta;</li>
+    <li>os eventos de uso continuam no Mixpanel, sem o número da conta;</li>
     <li><strong>excluir a conta não cancela a assinatura.</strong> No iPhone, cancele
     nos Ajustes do iPhone, em Assinaturas; no Android, no Google Play, em Pagamentos e
     assinaturas.</li>
@@ -411,7 +437,7 @@
 
 
   <h1><em>Privacy</em> at Muro</h1>
-  <p class="updated">Version of November 5, 2026</p>
+  <p class="updated">Version of November 20, 2026</p>
 
   <p class="lede">Muro is a reading app for iPhone and Android. Without an account,
   what you read and write stays on your phone. With an account, Muro keeps your books
@@ -580,7 +606,10 @@
     <li><strong>events</strong> such as: opening the app, importing a book, a page
     counting as read, starting and ending a reading, meeting the day’s goal, Focus steps,
     creating or deleting a note, reviewing, sharing, reaching a level, signing in (and
-    how) and deleting the account (with the reason picked from a list);</li>
+    how) and deleting the account (with the reason picked from a list); how you heard
+    of Muro (and a creator’s @, if you type one); the option tapped in the app’s
+    questions (never the text you write); use of the Premium gift and the free trial;
+    an offer code used;</li>
     <li><strong>numbers</strong> tied to those events: pages, seconds, streak, totals,
     how many words a note has, reading mode, text size, the app version and a random
     number for each book;</li>
@@ -591,10 +620,28 @@
   </ul>
   <p><strong>Never sent:</strong> titles, authors or file names; the content of pages;
   the text of notes and highlighted passages; collection names; which apps you block;
-  your name, e-mail, @, photo or account number. Location from the IP address is off.</p>
-  <p>These events are not tied to your account. To stop sending them, go to
-  <strong>Settings › Privacy › Usage data</strong> in Muro. When it is off, nothing more
-  is sent, and anything waiting to be sent is thrown away.</p>
+  your name, e-mail, @ or photo. Location from the IP address is off.</p>
+  <p><strong>With an account,</strong> the usage profile in Mixpanel also carries your
+  Muro account number (never the e-mail, name or @). This lets us understand how people
+  with an account use Muro and write to groups of readers, and only to those who agreed
+  to receive e-mails. When you sign out or delete the account, that number is removed
+  from the profile.</p>
+  <p>To stop sending usage data, go to <strong>Settings › Privacy › Usage data</strong>
+  in Muro. When it is off, nothing more is sent, and anything waiting to be sent is
+  thrown away.</p>
+
+  <h2>Research and questions in the app</h2>
+  <p>Sometimes Muro asks what helps you read, or what was missing in Premium. Your
+  answers and anything you write go to Muro’s server, with the installation number and
+  the account number, if there is one. If you agree to talk, the WhatsApp number or
+  e-mail you leave is used only to arrange that conversation. Answers are kept for up
+  to 24 months; ask us to delete them whenever you like.</p>
+
+  <h2>E-mails from Muro</h2>
+  <p>We only send news (new books and what changes in the app) if you turn on
+  <strong>News by e-mail</strong>, at the end of creating the account or in
+  <strong>Settings › Account</strong>. We keep when and where you turned it on. Turn it
+  off there, or with the unsubscribe link in every e-mail.</p>
 
   <h2>Notifications</h2>
   <p>Reminders (time to read, streak, notes to review, and the notice that the free trial
@@ -615,6 +662,8 @@
     offline, the phone recognizes it on its own when it can. The note’s words don’t go
     with it.</li>
   </ul>
+  <p>On iPhone, Muro can also read the page aloud to you (Listen). The voice is made
+  on the iPhone itself, and the page’s text doesn’t leave it.</p>
   <p>On iPhone, translating and looking words up use iOS’s own features. On Android,
   Muro hands the word or passage to the app on the phone that does this (a dictionary,
   Google Translate) or, if none answers, to a web search; from then on that app’s policy
@@ -628,6 +677,10 @@
   (which plan, dates, transaction number, and whether it is a real or a test purchase).
   The server checks Apple’s signature and keeps the receipt in your account, so Premium
   works on your other phones and shows on your profile.</p>
+  <p>On iPhone, Apple also tells Muro’s server when a subscription starts, renews, is
+  cancelled or refunded. We keep the kind of notice, the plan, the dates, the price,
+  the offer code and the transaction number, tied to the account or the installation,
+  and count it in Mixpanel.</p>
   <p>On Android, with an account, the app sends the server the purchase code Google Play
   creates, so the server can check it with Google and keep it in your account, for the
   same purpose.</p>
@@ -682,6 +735,7 @@
     <li>A book or note you delete leaves the account at the next sync. A deleted book’s
     PDF and cover leave too.</li>
     <li>Usage events stay in Mixpanel for up to 24 months.</li>
+    <li>Answers to the app’s questions are kept for up to 24 months.</li>
     <li>A report is kept while the reported account exists.</li>
     <li>Server backups, if any, may keep data for a short time until they are replaced.</li>
   </ul>
@@ -706,7 +760,7 @@
     <li>a group you created goes on for the people in it, passed to whoever has been in it
     longest. If nobody else is in it, it is deleted;</li>
     <li>reports you made remain, without your name, for moderation;</li>
-    <li>usage events remain in Mixpanel, because they are not tied to the account;</li>
+    <li>usage events remain in Mixpanel, without the account number;</li>
     <li><strong>deleting the account does not cancel the subscription.</strong> On
     iPhone, cancel it in your iPhone’s Settings, under Subscriptions; on Android, in
     Google Play, under Payments &amp; subscriptions.</li>
