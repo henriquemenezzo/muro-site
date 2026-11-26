@@ -16,6 +16,14 @@
             "comment": "A group's link: muroapp.com.br/g/?<code> (and the first form, /g/<code>) opens the invitation in Muro."
           },
           {
+            "/": "/foco",
+            "comment": "The App Store event's link: Foco, in Muro."
+          },
+          {
+            "/": "/foco/*",
+            "comment": "The same, with a trailing slash."
+          },
+          {
             "/": "/liga",
             "comment": "The App Store event's link: the league, in Muro."
           },
