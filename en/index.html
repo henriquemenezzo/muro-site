@@ -447,12 +447,15 @@
     .fan{height:min(500px,128vw);overflow:hidden;margin-left:calc(-1 * var(--side));margin-right:calc(-1 * var(--side));--mw:min(232px,60vw);--sw:min(170px,44vw);--L:min(190px,49vw);--fh:min(500px,128vw)}
     @supports (overflow:clip){.fan{overflow:visible;overflow-x:clip}}
     .fan .l,.fan .r{top:44px}
-    /* on a phone the side phones reach the edges: the apps hide behind their tops and rise out above them */
+    /* on a phone the apps sit in the middle, between the phones: in front of the side ones, half tucked behind the
+       middle one (more than half still showing), and when they unlock they slide out over the side phones */
+    .apps{z-index:1}
     .app{left:calc(50% + var(--dx));top:var(--y);--ty:var(--uy);--tx:var(--ux)}
-    .a1{--s:44px;--dx:calc(8px - var(--L));--y:-40px;--ux:6px;--uy:62px}
-    .a3{--s:34px;--dx:calc(54px - var(--L));--y:-30px;--ux:-4px;--uy:58px}
-    .a2{--s:42px;--dx:calc(var(--L) - 50px);--y:-42px;--ux:-6px;--uy:66px}
-    .a4{--s:34px;--dx:calc(var(--L) - 80px);--y:-26px;--ux:2px;--uy:56px}
+    .app .g{opacity:.6}
+    .a1{--s:min(50px,13vw);--dx:calc(-.5 * var(--mw) - var(--s) - 14px);--y:96px;--ux:calc(.45 * var(--s) + 14px);--uy:12px}
+    .a3{--s:min(42px,11vw);--dx:calc(-.5 * var(--mw) - var(--s) - 22px);--y:238px;--ux:calc(.45 * var(--s) + 22px);--uy:-10px}
+    .a2{--s:min(48px,12.5vw);--dx:calc(.5 * var(--mw) + 14px);--y:140px;--ux:calc(-.45 * var(--s) - 14px);--uy:10px}
+    .a4{--s:min(42px,11vw);--dx:calc(.5 * var(--mw) + 22px);--y:286px;--ux:calc(-.45 * var(--s) - 22px);--uy:-10px}
     .a5{display:none}
     .ping{width:min(320px,calc(100vw - 40px));font-size:12.5px;top:12px}
     .fan .mid{--sh:0 24px 44px rgba(0,0,0,.55)}
@@ -822,11 +825,16 @@
   // On data saver or a very slow connection, the phones keep their still picture and nothing streams.
   const conn = navigator.connection || {};
   const lean = !!conn.saveData || /(^|-)2g$/.test(conn.effectiveType || '');
-  // Low power mode, or an app's web view, can refuse to play even a muted clip: then the same clip comes in as a
-  // light moving picture (the page asks for it only in that case), so nothing ever waits for a tap.
+  // Low power mode, or an app's web view, can refuse to play even a muted clip. Then the clip comes back as a picture,
+  // so nothing ever waits for a tap: on an iPhone (and any Safari) the very same clip, which Safari plays inside an
+  // image at full quality; elsewhere, or if that fails, a moving picture of it (asked for only in that case).
+  const webkit = /Apple/.test(navigator.vendor || '');
   const swap = v => {
     if (v._img || !v.dataset.anim) return;
-    const img = new Image(); img.alt = ''; img.decoding = 'async'; img.src = v.dataset.anim;
+    const img = new Image(); img.alt = ''; img.decoding = 'async';
+    const clip = v.currentSrc || v.src;
+    img.onerror = () => { img.onerror = null; img.src = v.dataset.anim; };
+    img.src = webkit && clip ? clip : v.dataset.anim;
     img.style.opacity = v.style.opacity; v.after(img); v._img = img; v.style.display = 'none';
   };
   const play = v => {
