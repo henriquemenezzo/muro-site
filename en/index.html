@@ -243,6 +243,32 @@
   /* three phones, the one in the middle in front; the two behind keep their metal and dim only the glass */
   .fan{position:relative;display:flex;justify-content:center;margin-top:clamp(64px,6.5vw,140px);height:clamp(520px,47vw,1260px)}
   .fan .phone{position:absolute;top:0}
+  /* behind the phones, the apps that wait: grey with Foco's hourglass until the pages are read, then their own colours.
+     Loose and uneven on purpose, three on one side and two on the other, each its own size and tilt. */
+  .apps{position:absolute;inset:0;z-index:0;pointer-events:none}
+  .app{position:absolute;width:var(--s);aspect-ratio:1;left:calc(50% + var(--dx));top:var(--y);transform:rotate(var(--r))}
+  .app img{display:block;width:100%;height:100%;border-radius:22.5%;filter:grayscale(1) brightness(.5);opacity:.85;
+       box-shadow:0 10px 26px rgba(0,0,0,.45);transition:filter .9s var(--rv-ease) var(--d,0s),opacity .9s var(--rv-ease) var(--d,0s),transform 1s var(--rv-ease) var(--d,0s)}
+  .app i{position:absolute;right:-14%;top:-14%;width:46%;aspect-ratio:1;border-radius:50%;background:#26262a;
+       box-shadow:0 3px 8px rgba(0,0,0,.45);transition:transform .55s var(--rv-ease) var(--d,0s),opacity .45s linear var(--d,0s)}
+  .app i::before{content:"";position:absolute;inset:20%;background:#d6d6d6;-webkit-mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpath%20d%3D%22M16.9219%2019.125H7.07812C7.01596%2019.125%206.95635%2019.1%206.9124%2019.0554C6.86844%2019.0109%206.84375%2018.9505%206.84375%2018.8875V18.3175C6.84839%2017.8201%206.97192%2017.3313%207.20377%2016.8928C7.43562%2016.4544%207.76887%2016.0794%208.175%2015.8L10.125%2014.394C10.5193%2014.1299%2010.8468%2013.7757%2011.0813%2013.3599C11.3158%2012.9441%2011.4506%2012.4783%2011.475%2012H12.525C12.5494%2012.4783%2012.6842%2012.9441%2012.9187%2013.3599C13.1532%2013.7757%2013.4807%2014.1299%2013.875%2014.394L15.825%2015.8C16.2311%2016.0794%2016.5644%2016.4544%2016.7962%2016.8928C17.0281%2017.3313%2017.1516%2017.8201%2017.1562%2018.3175V18.8875C17.1562%2018.9505%2017.1316%2019.0109%2017.0876%2019.0554C17.0436%2019.1%2016.984%2019.125%2016.9219%2019.125ZM7.07812%202.5C6.39436%202.5%205.73861%202.77524%205.25512%203.26518C4.77162%203.75512%204.5%204.41962%204.5%205.1125V5.5115C4.50013%206.45473%204.74128%207.38186%205.19998%208.20261C5.65868%209.02336%206.31929%209.70977%207.1175%2010.195L8.81438%2011.2267C8.91554%2011.2882%208.99979%2011.3746%209.05937%2011.4778C9.11895%2011.581%209.15194%2011.6977%209.1553%2011.8173C9.15866%2011.9368%209.13229%2012.0552%209.07861%2012.1617C9.02493%2012.2682%208.94566%2012.3593%208.84812%2012.4266L6.85969%2013.7974C6.13268%2014.2983%205.5376%2014.9718%205.12631%2015.7591C4.71502%2016.5465%204.5%2017.4238%204.5%2018.3146V18.8875C4.5%2019.5804%204.77162%2020.2449%205.25512%2020.7348C5.73861%2021.2248%206.39436%2021.5%207.07812%2021.5H16.9219C17.2604%2021.5%2017.5957%2021.4324%2017.9085%2021.3011C18.2213%2021.1698%2018.5055%2020.9774%2018.7449%2020.7348C18.9843%2020.4922%2019.1742%2020.2042%2019.3038%2019.8873C19.4333%2019.5703%2019.5%2019.2306%2019.5%2018.8875V18.3137C19.4998%2017.423%2019.2848%2016.5459%2018.8735%2015.7587C18.4622%2014.9715%2017.8672%2014.2982%2017.1403%2013.7974L15.1519%2012.4266C15.0543%2012.3593%2014.9751%2012.2682%2014.9214%2012.1617C14.8677%2012.0552%2014.8413%2011.9368%2014.8447%2011.8173C14.8481%2011.6977%2014.8811%2011.581%2014.9406%2011.4778C15.0002%2011.3746%2015.0845%2011.2882%2015.1856%2011.2267L16.8825%2010.195C17.6807%209.70977%2018.3413%209.02336%2018.8%208.20261C19.2587%207.38186%2019.4999%206.45473%2019.5%205.5115V5.1125C19.5%204.76942%2019.4333%204.4297%2019.3038%204.11274C19.1742%203.79578%2018.9843%203.50778%2018.7449%203.26518C18.5055%203.02259%2018.2213%202.83016%2017.9085%202.69886C17.5957%202.56757%2017.2604%202.5%2016.9219%202.5H7.07812ZM5.90625%205.1125C5.90625%204.457%206.43125%203.925%207.07812%203.925H16.9219C17.5687%203.925%2018.0938%204.457%2018.0938%205.1125V5.5115C18.0936%206.20847%2017.9153%206.89351%2017.5764%207.49999C17.2375%208.10646%2016.7494%208.6137%2016.1597%208.97235L14.4628%2010.005C13.1409%2010.8077%2013.0875%2012.7277%2014.3616%2013.6055L16.3491%2014.9754C16.8866%2015.3456%2017.3266%2015.8434%2017.6307%2016.4255C17.9348%2017.0075%2018.0938%2017.6561%2018.0938%2018.3146V18.8875C18.0938%2019.543%2017.5687%2020.075%2016.9219%2020.075H7.07812C6.43125%2020.075%205.90625%2019.543%205.90625%2018.8875V18.3137C5.9063%2017.6554%206.06521%2017.007%206.36914%2016.4252C6.67306%2015.8433%207.11279%2015.3456%207.65%2014.9754L9.63844%2013.6055C10.9125%2012.7277%2010.8591%2010.8077%209.53812%2010.005L7.84125%208.97235C7.25134%208.61382%206.76307%208.10663%206.42398%207.50015C6.08489%206.89367%205.90653%206.20856%205.90625%205.5115V5.1125Z%22/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpath%20d%3D%22M16.9219%2019.125H7.07812C7.01596%2019.125%206.95635%2019.1%206.9124%2019.0554C6.86844%2019.0109%206.84375%2018.9505%206.84375%2018.8875V18.3175C6.84839%2017.8201%206.97192%2017.3313%207.20377%2016.8928C7.43562%2016.4544%207.76887%2016.0794%208.175%2015.8L10.125%2014.394C10.5193%2014.1299%2010.8468%2013.7757%2011.0813%2013.3599C11.3158%2012.9441%2011.4506%2012.4783%2011.475%2012H12.525C12.5494%2012.4783%2012.6842%2012.9441%2012.9187%2013.3599C13.1532%2013.7757%2013.4807%2014.1299%2013.875%2014.394L15.825%2015.8C16.2311%2016.0794%2016.5644%2016.4544%2016.7962%2016.8928C17.0281%2017.3313%2017.1516%2017.8201%2017.1562%2018.3175V18.8875C17.1562%2018.9505%2017.1316%2019.0109%2017.0876%2019.0554C17.0436%2019.1%2016.984%2019.125%2016.9219%2019.125ZM7.07812%202.5C6.39436%202.5%205.73861%202.77524%205.25512%203.26518C4.77162%203.75512%204.5%204.41962%204.5%205.1125V5.5115C4.50013%206.45473%204.74128%207.38186%205.19998%208.20261C5.65868%209.02336%206.31929%209.70977%207.1175%2010.195L8.81438%2011.2267C8.91554%2011.2882%208.99979%2011.3746%209.05937%2011.4778C9.11895%2011.581%209.15194%2011.6977%209.1553%2011.8173C9.15866%2011.9368%209.13229%2012.0552%209.07861%2012.1617C9.02493%2012.2682%208.94566%2012.3593%208.84812%2012.4266L6.85969%2013.7974C6.13268%2014.2983%205.5376%2014.9718%205.12631%2015.7591C4.71502%2016.5465%204.5%2017.4238%204.5%2018.3146V18.8875C4.5%2019.5804%204.77162%2020.2449%205.25512%2020.7348C5.73861%2021.2248%206.39436%2021.5%207.07812%2021.5H16.9219C17.2604%2021.5%2017.5957%2021.4324%2017.9085%2021.3011C18.2213%2021.1698%2018.5055%2020.9774%2018.7449%2020.7348C18.9843%2020.4922%2019.1742%2020.2042%2019.3038%2019.8873C19.4333%2019.5703%2019.5%2019.2306%2019.5%2018.8875V18.3137C19.4998%2017.423%2019.2848%2016.5459%2018.8735%2015.7587C18.4622%2014.9715%2017.8672%2014.2982%2017.1403%2013.7974L15.1519%2012.4266C15.0543%2012.3593%2014.9751%2012.2682%2014.9214%2012.1617C14.8677%2012.0552%2014.8413%2011.9368%2014.8447%2011.8173C14.8481%2011.6977%2014.8811%2011.581%2014.9406%2011.4778C15.0002%2011.3746%2015.0845%2011.2882%2015.1856%2011.2267L16.8825%2010.195C17.6807%209.70977%2018.3413%209.02336%2018.8%208.20261C19.2587%207.38186%2019.4999%206.45473%2019.5%205.5115V5.1125C19.5%204.76942%2019.4333%204.4297%2019.3038%204.11274C19.1742%203.79578%2018.9843%203.50778%2018.7449%203.26518C18.5055%203.02259%2018.2213%202.83016%2017.9085%202.69886C17.5957%202.56757%2017.2604%202.5%2016.9219%202.5H7.07812ZM5.90625%205.1125C5.90625%204.457%206.43125%203.925%207.07812%203.925H16.9219C17.5687%203.925%2018.0938%204.457%2018.0938%205.1125V5.5115C18.0936%206.20847%2017.9153%206.89351%2017.5764%207.49999C17.2375%208.10646%2016.7494%208.6137%2016.1597%208.97235L14.4628%2010.005C13.1409%2010.8077%2013.0875%2012.7277%2014.3616%2013.6055L16.3491%2014.9754C16.8866%2015.3456%2017.3266%2015.8434%2017.6307%2016.4255C17.9348%2017.0075%2018.0938%2017.6561%2018.0938%2018.3146V18.8875C18.0938%2019.543%2017.5687%2020.075%2016.9219%2020.075H7.07812C6.43125%2020.075%205.90625%2019.543%205.90625%2018.8875V18.3137C5.9063%2017.6554%206.06521%2017.007%206.36914%2016.4252C6.67306%2015.8433%207.11279%2015.3456%207.65%2014.9754L9.63844%2013.6055C10.9125%2012.7277%2010.8591%2010.8077%209.53812%2010.005L7.84125%208.97235C7.25134%208.61382%206.76307%208.10663%206.42398%207.50015C6.08489%206.89367%205.90653%206.20856%205.90625%205.5115V5.1125Z%22/%3E%3C/svg%3E") center/contain no-repeat}
+  .unlocked .app img{filter:none;opacity:1;transform:scale(1.05)}
+  .unlocked .app i{transform:scale(.3);opacity:0}
+  .a1{--s:clamp(54px,5.6vw,120px);--dx:clamp(-560px,-31vw,-150px);--y:6%;--r:-9deg;--d:0s}
+  .a3{--s:clamp(40px,3.9vw,84px);--dx:clamp(-720px,-39vw,-196px);--y:31%;--r:7deg;--d:.12s}
+  .a5{--s:clamp(46px,4.4vw,96px);--dx:clamp(-520px,-28vw,-140px);--y:52%;--r:12deg;--d:.24s}
+  .a2{--s:clamp(50px,5vw,108px);--dx:clamp(120px,24vw,450px);--y:0%;--r:8deg;--d:.06s}
+  .a4{--s:clamp(56px,5.8vw,124px);--dx:clamp(150px,31vw,580px);--y:36%;--r:-6deg;--d:.18s}
+  /* the Foco pill, laid over the reader's own button: indigo rises from the bottom, one third a page, then "Feito" */
+  .fan .mid .glass{container-type:inline-size}
+  .fpill{position:absolute;z-index:2;left:83.8%;top:15.55%;width:12.4%;aspect-ratio:44/60;border-radius:999px;overflow:hidden;
+       box-shadow:0 1px 5px rgba(0,0,0,.12),0 0 0 .5px rgba(0,0,0,.04)}
+  .fpill > div{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9%}
+  .fpill .base{background:#f1f1f1;color:#1b1b1b}
+  .fpill .lit{background:#4a4fad;color:#fff;clip-path:inset(calc((1 - var(--f,0)) * 100%) 0 0 0);transition:clip-path .8s var(--rv-ease)}
+  .fpill svg{width:52%;height:auto;display:block}
+  .fpill b{font:400 2.6cqw/1 var(--sans);letter-spacing:.01em;font-variant-numeric:tabular-nums}
+  .fpill.done b{font-weight:500}
   .fan .mid{--w:clamp(250px,22.5vw,600px);z-index:2;left:50%;transform:translateX(-50%);
             filter:drop-shadow(0 30px 50px rgba(0,0,0,.55))}
   .fan .l,.fan .r{--w:clamp(205px,18.4vw,490px);top:clamp(44px,4.2vw,112px)}
@@ -388,6 +414,17 @@
     .fan .l{left:calc(50% - min(190px,49vw))}
     .fan .r{right:calc(50% - min(190px,49vw))}
     /* the phone and its chapter stand together in the middle; the chapters share one cell under it */
+    /* phones: no pinned stage. Each chapter is its own block, its phone above its words, and comes in as you reach it */
+    .stack .track{height:auto}
+    .stack .pin{position:static;height:auto;display:block;overflow:visible;padding:clamp(40px,10vw,72px) var(--side) 8px}
+    .stack #pinned{display:none}
+    .stack .note,.stack .note:nth-of-type(odd),.stack .note:nth-of-type(even){position:static;width:auto;max-width:360px;margin:0 auto 96px;
+         text-align:center;--x:0px;opacity:0;transform:none;translate:0 28px;transition:opacity .9s var(--rv-ease),translate 1.1s var(--rv-ease)}
+    .stack .note.in{opacity:1;translate:0 0}
+    .stack .note .phone{--w:min(280px,74vw);margin:0 auto 28px;filter:drop-shadow(0 24px 36px rgba(0,0,0,.18))}
+    .stack .note .glass video,.stack .note .glass img{opacity:1}
+    .stack .note h3 .cw{color:var(--ink)}
+    .stack .note p .cw{color:var(--ink-soft)}
     .pin{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto;align-content:center;justify-items:center;
          row-gap:28px;padding:0 var(--side)}
     .pin .phone{--w:min(280px,calc((100svh - 250px) * .4838));grid-area:1/1}
@@ -416,11 +453,12 @@
     .scrub .trio h3{font-size:22px}
     .scrub .trio p{font-size:16px}
     .trio::-webkit-scrollbar{display:none}
-    .trio li{flex:0 0 min(236px,66vw);scroll-snap-align:start}
+    .trio li{flex:0 0 min(300px,78vw);scroll-snap-align:start}
     .trio .phone{--w:100%}
     .trio li{align-items:flex-start}
     .trio .cap{text-align:left}
-    .trio h3{font-size:19px}
+    .trio h3{font-size:22px}
+    .trio p{font-size:16px}
     .pair{grid-template-columns:1fr}
     .sheet{padding:28px 24px 0;height:clamp(450px,122vw,530px)}
     .sheet .phone{--w:min(240px,64vw);margin-top:24px}
@@ -492,10 +530,17 @@
 <main>
 <div class="behind" id="behind">
 <section class="hero">
-  <h1 data-rv-words style="--rd:.1s"><em>Read</em>, think and remember<br>without distractions</h1>
-  <p class="lede" data-rv style="--rd:.45s"><span translate="no">Muro</span> is a reading app that blocks Instagram, TikTok and the other apps that distract you.</p>
+  <h1 data-rv-words style="--rd:.1s">Trade social media<br>for <em>reading</em>.</h1>
+  <p class="lede" data-rv style="--rd:.45s"><span translate="no">Muro</span> blocks Instagram, TikTok and the apps that distract you until you read today’s pages. Then you highlight, take notes and review what you read.</p>
   <div class="stores" data-rv style="--rd:.6s"><a class="store badge" href="https://apps.apple.com/app/id6808436578"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Download on the</small><b>App Store</b></span></a><a class="store badge alt" href="https://play.google.com/store/apps/details?id=com.riklima.muro.android&amp;hl=en"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924z"/><path fill="#34A853" d="M13.544 10.989l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973z"/><path fill="#FBBC04" d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594z"/><path fill="#EA4335" d="M13.544 13.056l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span><small>Get it on</small><b>Google Play</b></span></a></div>
   <div class="fan">
+    <div class="apps" aria-hidden="true">
+      <span class="app a1"><img src="../assets/home/img/apps/instagram.webp" alt="" width="192" height="192"><i></i></span>
+      <span class="app a2"><img src="../assets/home/img/apps/tiktok.webp" alt="" width="192" height="192"><i></i></span>
+      <span class="app a3"><img src="../assets/home/img/apps/youtube.webp" alt="" width="192" height="192"><i></i></span>
+      <span class="app a4"><img src="../assets/home/img/apps/x.webp" alt="" width="192" height="192"><i></i></span>
+      <span class="app a5"><img src="../assets/home/img/apps/facebook.webp" alt="" width="192" height="192"><i></i></span>
+    </div>
     <div class="phone l" data-rv="rise" style="--rd:.95s" data-frame="noite" data-screen="notas-en" data-alt="The Notes tab, with a highlighted passage from Seneca."></div>
     <div class="phone mid" data-rv="rise" style="--rd:.75s" data-frame="papel" data-screen="papel" data-poster="papel-poster" data-video data-alt="A page of Seneca in paper mode, turning like a sheet."></div>
     <div class="phone r" data-rv="rise" style="--rd:.95s" data-frame="noite" data-screen="ofensiva-en" data-alt="The streak: 10 days of reading in a row."></div>
@@ -776,6 +821,23 @@
   pinned.innerHTML = `<img class="frame" src="../assets/home/img/frame-noite.webp" alt="" width="760" height="1571"><div class="glass">${CLIPS.map(([c, p], i) =>
     `<video muted loop playsinline preload="none" poster="../assets/home/img/${p}.webp" src="../assets/home/video/${c}.mp4" data-anim="../assets/home/anim/${c}.webp" ${W}></video>`).join('')}</div>`;
   const clips = [...pinned.querySelectorAll('video')];
+  // Phones: each chapter gets its own phone and clip, and nothing follows the scroll frame by frame.
+  const stack = matchMedia('(max-width: 860px)').matches;
+  matchMedia('(max-width: 860px)').addEventListener('change', () => location.reload());
+  if (stack) {
+    document.documentElement.classList.add('stack');
+    const noteIO = new IntersectionObserver(es => es.forEach(e => {
+      const v = e.target.querySelector('video');
+      if (e.isIntersecting) { e.target.classList.add('in'); if (v) play(v); } else if (v) v.pause();
+    }), { threshold: .3 });
+    document.querySelectorAll('.note').forEach((n, k) => {
+      const [c, p] = CLIPS[k];
+      n.insertAdjacentHTML('afterbegin', `<div class="phone"><img class="frame" src="../assets/home/img/frame-noite.webp" alt="" width="760" height="1571"><div class="glass"><video muted loop playsinline preload="none" poster="../assets/home/img/${p}.webp" src="../assets/home/video/${c}.mp4" data-anim="../assets/home/anim/${c}.webp" ${W}></video></div></div>`);
+      n.removeAttribute('aria-hidden');
+      if (reduce) n.classList.add('in');
+      noteIO.observe(n);
+    });
+  }
   const notes = [...document.querySelectorAll('.note')];
   const track = document.querySelector('#track');
   let now = -1, inView = false;
@@ -859,6 +921,28 @@
   const behind = document.querySelector('#behind'), paper = document.querySelector('.paper');
   const pin = document.querySelector('.pin');
   const heroVideo = document.querySelector('.fan .mid video');
+  // Foco on the opening: 0/3 → 1/3 → 2/3 → Feito, and the apps behind the phones come back; then again.
+  const fan = document.querySelector('.fan'), midGlass = document.querySelector('.fan .mid .glass');
+  const hg = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.9219 19.125H7.07812C7.01596 19.125 6.95635 19.1 6.9124 19.0554C6.86844 19.0109 6.84375 18.9505 6.84375 18.8875V18.3175C6.84839 17.8201 6.97192 17.3313 7.20377 16.8928C7.43562 16.4544 7.76887 16.0794 8.175 15.8L10.125 14.394C10.5193 14.1299 10.8468 13.7757 11.0813 13.3599C11.3158 12.9441 11.4506 12.4783 11.475 12H12.525C12.5494 12.4783 12.6842 12.9441 12.9187 13.3599C13.1532 13.7757 13.4807 14.1299 13.875 14.394L15.825 15.8C16.2311 16.0794 16.5644 16.4544 16.7962 16.8928C17.0281 17.3313 17.1516 17.8201 17.1562 18.3175V18.8875C17.1562 18.9505 17.1316 19.0109 17.0876 19.0554C17.0436 19.1 16.984 19.125 16.9219 19.125ZM7.07812 2.5C6.39436 2.5 5.73861 2.77524 5.25512 3.26518C4.77162 3.75512 4.5 4.41962 4.5 5.1125V5.5115C4.50013 6.45473 4.74128 7.38186 5.19998 8.20261C5.65868 9.02336 6.31929 9.70977 7.1175 10.195L8.81438 11.2267C8.91554 11.2882 8.99979 11.3746 9.05937 11.4778C9.11895 11.581 9.15194 11.6977 9.1553 11.8173C9.15866 11.9368 9.13229 12.0552 9.07861 12.1617C9.02493 12.2682 8.94566 12.3593 8.84812 12.4266L6.85969 13.7974C6.13268 14.2983 5.5376 14.9718 5.12631 15.7591C4.71502 16.5465 4.5 17.4238 4.5 18.3146V18.8875C4.5 19.5804 4.77162 20.2449 5.25512 20.7348C5.73861 21.2248 6.39436 21.5 7.07812 21.5H16.9219C17.2604 21.5 17.5957 21.4324 17.9085 21.3011C18.2213 21.1698 18.5055 20.9774 18.7449 20.7348C18.9843 20.4922 19.1742 20.2042 19.3038 19.8873C19.4333 19.5703 19.5 19.2306 19.5 18.8875V18.3137C19.4998 17.423 19.2848 16.5459 18.8735 15.7587C18.4622 14.9715 17.8672 14.2982 17.1403 13.7974L15.1519 12.4266C15.0543 12.3593 14.9751 12.2682 14.9214 12.1617C14.8677 12.0552 14.8413 11.9368 14.8447 11.8173C14.8481 11.6977 14.8811 11.581 14.9406 11.4778C15.0002 11.3746 15.0845 11.2882 15.1856 11.2267L16.8825 10.195C17.6807 9.70977 18.3413 9.02336 18.8 8.20261C19.2587 7.38186 19.4999 6.45473 19.5 5.5115V5.1125C19.5 4.76942 19.4333 4.4297 19.3038 4.11274C19.1742 3.79578 18.9843 3.50778 18.7449 3.26518C18.5055 3.02259 18.2213 2.83016 17.9085 2.69886C17.5957 2.56757 17.2604 2.5 16.9219 2.5H7.07812ZM5.90625 5.1125C5.90625 4.457 6.43125 3.925 7.07812 3.925H16.9219C17.5687 3.925 18.0938 4.457 18.0938 5.1125V5.5115C18.0936 6.20847 17.9153 6.89351 17.5764 7.49999C17.2375 8.10646 16.7494 8.6137 16.1597 8.97235L14.4628 10.005C13.1409 10.8077 13.0875 12.7277 14.3616 13.6055L16.3491 14.9754C16.8866 15.3456 17.3266 15.8434 17.6307 16.4255C17.9348 17.0075 18.0938 17.6561 18.0938 18.3146V18.8875C18.0938 19.543 17.5687 20.075 16.9219 20.075H7.07812C6.43125 20.075 5.90625 19.543 5.90625 18.8875V18.3137C5.9063 17.6554 6.06521 17.007 6.36914 16.4252C6.67306 15.8433 7.11279 15.3456 7.65 14.9754L9.63844 13.6055C10.9125 12.7277 10.8591 10.8077 9.53812 10.005L7.84125 8.97235C7.25134 8.61382 6.76307 8.10663 6.42398 7.50015C6.08489 6.89367 5.90653 6.20856 5.90625 5.5115V5.1125Z"/></svg>';
+  const pill = document.createElement('div'); pill.className = 'fpill'; pill.setAttribute('aria-hidden', 'true');
+  pill.innerHTML = `<div class="base">${hg}<b>0/3</b></div><div class="lit">${hg}<b>0/3</b></div>`;
+  midGlass.append(pill);
+  const steps = [[0, 0, '0/3'], [1300, 1 / 3, '1/3'], [2700, 2 / 3, '2/3'], [4100, 1, 'Feito']], LOOP = 8600, RESET = 7800;
+  const setPill = (f, label) => {
+    pill.style.setProperty('--f', f); pill.querySelectorAll('b').forEach(b => b.textContent = label);
+    pill.classList.toggle('done', f >= 1); fan.classList.toggle('unlocked', f >= 1);
+  };
+  let timers = [], looping = false;
+  const loop = () => {
+    steps.forEach(([t, f, l]) => timers.push(setTimeout(() => setPill(f, l), t)));
+    timers.push(setTimeout(() => setPill(0, '0/3'), RESET), setTimeout(loop, LOOP));
+  };
+  const stopLoop = () => { timers.forEach(clearTimeout); timers = []; looping = false; };
+  if (reduce) setPill(2 / 3, '2/3');
+  else new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting && !looping) { looping = true; setTimeout(() => { if (looping) loop(); }, document.documentElement.classList.contains('splashing') ? 2200 : 300); }
+    else if (!e.isIntersecting) { stopLoop(); setPill(0, '0/3'); }
+  })).observe(fan);
   if (heroVideo) { const go = () => play(heroVideo); document.readyState === 'complete' ? go() : addEventListener('load', go, { once: true }); }
   if (!reduce) document.documentElement.classList.add('sheet-on');
   let covered = false;
@@ -866,7 +950,8 @@
   const trio = document.querySelector('.trio'), three = document.querySelector('.three'), trioTrack = document.querySelector('.trio-track');
   const phoneMQ = matchMedia('(max-width: 860px)');
   let scrub = false;
-  const setScrub = () => { scrub = !reduce && phoneMQ.matches; document.documentElement.classList.toggle('scrub', scrub); if (!scrub) trio.style.removeProperty('--tx'); };
+  // the carousel is a plain swipe everywhere: the scroll never drives it
+  const setScrub = () => { scrub = false; document.documentElement.classList.remove('scrub'); trio.style.removeProperty('--tx'); };
 
   // Measurements. The window height comes from the pinned stage (100svh), which stays the same while a phone's
   // browser bars slide in and out, so nothing jumps mid-scroll. Positions are page positions: none of these move.
@@ -898,7 +983,7 @@
   function frame() {
     queued = false;
     const y = scrollY, vh = M.vh;
-    chapters(Math.min(CLIPS.length - 1e-4, Math.max(0, (y - M.trackTop) / M.trackRun * CLIPS.length)));
+    if (!stack) chapters(Math.min(CLIPS.length - 1e-4, Math.max(0, (y - M.trackTop) / M.trackRun * CLIPS.length)));
     // phones: the three phones slide sideways as their section crosses the window
     if (scrub) {
       // a short rest at each end, so the first and the last phone are seen whole
