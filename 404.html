@@ -29,7 +29,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <script>
   // Before anything is drawn: a reader's link opened on an iPhone or iPad
-  // without Muro goes to the App Store, as the app's share screen promises
+  // without Muro goes to the App Store (and on Android, to Google Play), as the app's share screen promises
   // ("Quem não tem cai na App Store"). iPadOS asks for desktop pages, so it
   // is told apart by its touch screen.
   (function () {
@@ -37,6 +37,7 @@
     var ios = /iPhone|iPad|iPod/.test(navigator.userAgent) ||
               (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
     if (m && ios) location.replace('https://apps.apple.com/br/app/id6808436578');
+    else if (m && /Android/i.test(navigator.userAgent)) location.replace('https://play.google.com/store/apps/details?id=com.riklima.muro.android');
   })();
 </script>
 <style>
@@ -69,6 +70,10 @@
          background:var(--ink);color:var(--ground);font-size:15px;font-weight:500;
          letter-spacing:.01em;text-decoration:none}
   .store:hover{opacity:.88}
+  /* the two stores side by side, the same size; Google Play the quieter one */
+  .stores{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:32px}
+  .stores .store{margin-top:0;flex:1 1 220px;max-width:260px;text-align:center}
+  .store.alt{background:#262626;color:var(--ink)}
   .store:focus-visible,.home:focus-visible,footer a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 
   .aside{margin:28px auto 0;max-width:420px;color:var(--muted);font-size:14px;text-wrap:balance}
@@ -105,16 +110,16 @@
     <section data-view="reader">
       <h1><span lang="pt-BR"><em data-handle></em> está lendo no Muro</span><span lang="en"><em data-handle></em> is reading on Muro</span></h1>
       <p class="lede"><span lang="pt-BR">Baixe o Muro para seguir e ler junto. Seus apps ficam bloqueados até você ler as páginas do dia.</span><span lang="en">Get Muro to follow along and read together. Your apps stay blocked until you read today’s pages.</span></p>
-      <a class="store" data-store href="https://apps.apple.com/br/app/id6808436578"><span lang="pt-BR">Baixar na App Store</span><span lang="en">Download on the App Store</span></a>
-      <p class="aside"><span lang="pt-BR">Já tem o Muro? Abra este link no iPhone e o perfil abre no app. Para Android, em breve.</span><span lang="en">Already have Muro? Open this link on your iPhone and the profile opens in the app. Android is coming soon.</span></p>
+      <div class="stores"><a class="store" data-store href="https://apps.apple.com/br/app/id6808436578"><span lang="pt-BR">Baixar na App Store</span><span lang="en">Download on the App Store</span></a><a class="store alt" data-play href="https://play.google.com/store/apps/details?id=com.riklima.muro.android"><span lang="pt-BR">Baixar no Google Play</span><span lang="en">Get it on Google Play</span></a></div>
+      <p class="aside"><span lang="pt-BR">Já tem o Muro? Abra este link no celular, iPhone ou Android, e o perfil abre no app.</span><span lang="en">Already have Muro? Open this link on your phone, iPhone or Android, and the profile opens in the app.</span></p>
     </section>
 
     <!-- A group's link (muroapp.com.br/g/<code>), opened without Muro. -->
     <section data-view="group">
       <h1><span lang="pt-BR">Você foi convidado para um grupo de leitura no Muro</span><span lang="en">You’re invited to a reading group on Muro</span></h1>
       <p class="lede"><span lang="pt-BR">Baixe o Muro e toque no link de novo: o convite abre no app e você entra no grupo. Entrar é grátis.</span><span lang="en">Get Muro, then tap the link again: the invitation opens in the app and you join the group. Joining is free.</span></p>
-      <a class="store" data-store href="https://apps.apple.com/br/app/id6808436578"><span lang="pt-BR">Baixar na App Store</span><span lang="en">Download on the App Store</span></a>
-      <p class="aside"><span lang="pt-BR">Já tem o Muro? Abra este link no iPhone e o convite abre no app. Para Android, em breve.</span><span lang="en">Already have Muro? Open this link on your iPhone and the invitation opens in the app. Android is coming soon.</span></p>
+      <div class="stores"><a class="store" data-store href="https://apps.apple.com/br/app/id6808436578"><span lang="pt-BR">Baixar na App Store</span><span lang="en">Download on the App Store</span></a><a class="store alt" data-play href="https://play.google.com/store/apps/details?id=com.riklima.muro.android"><span lang="pt-BR">Baixar no Google Play</span><span lang="en">Get it on Google Play</span></a></div>
+      <p class="aside"><span lang="pt-BR">Já tem o Muro? Abra este link no celular, iPhone ou Android, e o convite abre no app.</span><span lang="en">Already have Muro? Open this link on your phone, iPhone or Android, and the invitation opens in the app.</span></p>
     </section>
 
     <!-- Any other address. -->
@@ -149,6 +154,7 @@
     document.title = handle + ' · Muro';
     if (root.lang === 'en') document.querySelector('[data-view="reader"] [data-store]').href = 'https://apps.apple.com/us/app/id6808436578';
   }
+  if (root.lang === 'en') document.querySelectorAll('[data-play]').forEach(function (e) { e.href = 'https://play.google.com/store/apps/details?id=com.riklima.muro.android&hl=en'; });
 </script>
 </body>
 </html>
