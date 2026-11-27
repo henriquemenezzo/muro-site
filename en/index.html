@@ -407,11 +407,14 @@
     .trio{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;
           margin-left:calc(-1 * var(--side));margin-right:calc(-1 * var(--side));padding:0 var(--side) 8px;scroll-padding:0 var(--side)}
     /* with motion on, the row slides sideways as the page scrolls past it */
-    .scrub .three{overflow-x:clip;padding-top:0}
-    .scrub .three-in{position:sticky;top:0;height:100svh;display:flex;flex-direction:column;justify-content:center;padding-top:24px}
-    .scrub .trio{overflow:visible;scroll-snap-type:none;transform:translate3d(var(--tx,0px),0,0);will-change:transform;margin-top:32px}
+    /* the title scrolls by as usual; then only the row stands still, as big as the screen allows, while the scroll slides it */
+    .scrub .three{overflow-x:clip}
+    .scrub .trio-stage{position:sticky;top:0;height:100svh;display:flex;align-items:center}
+    .scrub .trio{overflow:visible;scroll-snap-type:none;transform:translate3d(var(--tx,0px),0,0);will-change:transform;margin-top:0;width:100%}
     /* the phones fit the screen with their captions under the title, on any phone */
-    .scrub .trio li{flex:0 0 min(236px,64vw,calc((100svh - 360px) * .48))}
+    .scrub .trio li{flex:0 0 min(300px,76vw,calc((100svh - 230px) * .46))}
+    .scrub .trio h3{font-size:22px}
+    .scrub .trio p{font-size:16px}
     .trio::-webkit-scrollbar{display:none}
     .trio li{flex:0 0 min(236px,66vw);scroll-snap-align:start}
     .trio .phone{--w:100%}
@@ -518,12 +521,14 @@
     <div class="three-in">
     <h2 data-rv-words>What you read stays with you</h2>
     <p data-rv style="--rd:.15s">Highlight the passages you like, recall them the next day and read a little every day.</p>
+    </div>
+    <div class="trio-track"><div class="trio-stage">
     <ol class="trio">
       <li data-rv="rise" style="--rd:0.10s"><div class="phone" data-frame="noite" data-screen="notas-en" data-alt="The Notes tab, with a highlighted passage from Seneca and the note written about it."></div><div class="cap"><h3>Mark what matters</h3><p>Highlight a passage and write down what you thought about it.</p></div></li>
       <li data-rv="rise" style="--rd:0.35s"><div class="phone" data-frame="noite" data-screen="revisao-en" data-alt="A review card: “life, if you know how to use it, is long.”"></div><div class="cap"><h3>Remember it the next day</h3><p>The next day, <span translate="no">Muro</span> shows you the passages you marked again, so you don’t forget them.</p></div></li>
       <li data-rv="rise" style="--rd:0.60s"><div class="phone" data-frame="papel" data-screen="ofensiva-en" data-alt="The streak: 10 days of reading in a row, with a freeze saved."></div><div class="cap"><h3>One day at a time</h3><p>Read a little every day and see how many days in a row you’ve read.</p></div></li>
     </ol>
-    </div>
+    </div></div>
   </section>
 
   <div class="pause" data-lamp>
@@ -858,7 +863,7 @@
   if (!reduce) document.documentElement.classList.add('sheet-on');
   let covered = false;
 
-  const trio = document.querySelector('.trio'), three = document.querySelector('.three');
+  const trio = document.querySelector('.trio'), three = document.querySelector('.three'), trioTrack = document.querySelector('.trio-track');
   const phoneMQ = matchMedia('(max-width: 860px)');
   let scrub = false;
   const setScrub = () => { scrub = !reduce && phoneMQ.matches; document.documentElement.classList.toggle('scrub', scrub); if (!scrub) trio.style.removeProperty('--tx'); };
@@ -879,10 +884,10 @@
     M.trioShift = Math.max(0, trio.scrollWidth - document.documentElement.clientWidth);
     if (scrub) {
       const h = Math.round(M.vh + M.trioShift * 1.6) + 'px';
-      if (three.style.height !== h) three.style.height = h;
-    } else if (three.style.height) three.style.height = '';
-    M.threeTop = three.getBoundingClientRect().top + y;
-    M.threeRun = Math.max(1, three.offsetHeight - M.vh);
+      if (trioTrack.style.height !== h) trioTrack.style.height = h;
+    } else if (trioTrack.style.height) trioTrack.style.height = '';
+    M.threeTop = trioTrack.getBoundingClientRect().top + y;
+    M.threeRun = Math.max(1, trioTrack.offsetHeight - M.vh);
     // the night part sticks when its bottom meets the window's bottom
     behind.style.setProperty('--stick', Math.min(0, M.vh - M.behindH) + 'px');
     last.sh = last.r = last.tx = null; // the lit words keep their own count: light() only flips what changed
