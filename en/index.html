@@ -299,8 +299,32 @@
   .ping span{display:block;color:#4a4a4a}
   .ping time{align-self:start;color:#8c8c8c;font-size:.86em;padding-top:.1em}
 
+  /* The app's screens on the phones are not clips: each is a few sharp pictures of the real screen, one over the other,
+     and only their opacity and position move. Nothing to load as video, decode, or be refused, and sharp on any screen. */
+  .scr{position:absolute;inset:0;overflow:hidden;isolation:isolate}
+  /* an app opening from its icon (the Instagram icon on the home screen), and closing back into it */
+  .scr .tap{position:absolute;left:7.8%;top:56.2%;width:15.4%;aspect-ratio:1;border-radius:22.5%;background:#000;opacity:0;transition:opacity .16s ease}
+  .scr[data-s=press] .tap{opacity:.3}
+  .scr .app-in{opacity:0;transform-origin:0 0;transform:translate(7.8%,56.14%) scale(.156,.0717);
+       transition:transform .45s cubic-bezier(.55,0,.75,.35),opacity .3s ease .12s}
+  .scr[data-s=open] .app-in{opacity:1;transform:none;transition:transform .62s cubic-bezier(.2,.9,.25,1),opacity .18s ease}
+  .scr .app-in,.scr .over{position:absolute;inset:0;overflow:hidden}
+  .scr .app-in{border-radius:15.4%/7.08%}
+  .scr .over{opacity:0;transition:opacity .7s ease}
+  .scr[data-s=over] .over{opacity:1}
+  /* a few pictures of one screen, each fading in over the last */
+  .scr.fd img + img{opacity:0;transition:opacity .9s ease}
+  .scr.fd img.on{opacity:1}
+  /* a page turning: the page lifts from the right edge and goes left, the next one under it */
+  .pap .leaf{position:absolute;inset:0;overflow:hidden}
+  .pap .leaf.out{transform:translateX(-100%);transition:transform 1s cubic-bezier(.55,.05,.3,1)}
+  .pap .leaf.out img{transform:translateX(100%);transition:transform 1s cubic-bezier(.55,.05,.3,1)}
+  .pap .fold{position:absolute;top:8.5%;bottom:20%;right:0;width:16%;opacity:0;pointer-events:none;
+       background:linear-gradient(90deg,rgba(0,0,0,0),rgba(0,0,0,.07) 45%,rgba(255,255,255,.92) 80%,#dedede)}
+  .pap .leaf.out .fold{opacity:1;transition:opacity .2s ease}
+  .pap .leaf.snap,.pap .leaf.snap img{transition:none!important}
+
   /* the Foco pill, laid over the reader's own button: indigo rises from the bottom, one third a page, then "Feito" */
-  .fan .mid .glass{container-type:inline-size}
   .fpill{position:absolute;z-index:2;left:83.8%;top:15.55%;width:12.4%;aspect-ratio:44/60;border-radius:999px;overflow:hidden;
        box-shadow:0 1px 5px rgba(0,0,0,.12),0 0 0 .5px rgba(0,0,0,.04)}
   .fpill > div{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9%}
@@ -310,6 +334,10 @@
   .fpill svg{width:52%;height:auto;display:block}
   .fpill b{font:400 2.6cqw/1 var(--sans);letter-spacing:.01em;font-variant-numeric:tabular-nums}
   .fpill.done b{font-weight:500}
+  /* the same pill on the dark reader: a dark button, the same indigo */
+  .fpill.dk{left:83.85%;top:16.62%;width:12.4%;aspect-ratio:150/238;box-shadow:none}
+  .fpill.dk .base{background:#212121;color:#dcdcdc;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08);border-radius:inherit}
+  .glass{container-type:inline-size}
   .fan .mid{--w:var(--mw);z-index:2;left:50%;transform:translateX(-50%);--sh:0 30px 60px rgba(0,0,0,.6)}
   .fan .l,.fan .r{--w:var(--sw);top:var(--st)}
   .fan .l .glass::after,.fan .r .glass::after{content:"";position:absolute;inset:0;background:rgba(16,16,16,.45)}
@@ -327,8 +355,7 @@
   /* the night part rests at the bottom of the window while the paper comes up over it, and steps back like the app
      behind one of its own sheets: a little smaller, its corners rounding, darker (--p goes 0 → 1 as the paper rises) */
   .behind{position:relative;background:var(--night)}
-  .sheet-on .behind{position:sticky;top:var(--stick,0px);transform-origin:50% calc(100% - 50svh)}
-  .sheet-on:not(.stack) .behind{will-change:transform}
+  .sheet-on:not(.stack) .behind{position:sticky;top:var(--stick,0px);transform-origin:50% calc(100% - 50svh);will-change:transform}
   /* never pure black: the page stays the calm #101010, and the part stepping back only dims a little below it */
   .behind > .dim{position:absolute;inset:0;background:#060606;opacity:0;pointer-events:none}
 
@@ -460,6 +487,7 @@
     .fan .mid{--sh:0 24px 44px rgba(0,0,0,.55)}
     /* the phone and its chapter stand together in the middle; the chapters share one cell under it */
     /* phones: no pinned stage. Each chapter is its own block, its phone above its words, and comes in as you reach it */
+    .stack .say{padding-bottom:clamp(72px,20vw,120px)}
     .stack .track{height:auto}
     .stack .pin{position:static;height:auto;display:block;overflow:visible;padding:clamp(40px,10vw,72px) var(--side) 8px}
     .stack #pinned{display:none}
@@ -467,7 +495,7 @@
          text-align:center;--x:0px;opacity:0;transform:none;translate:0 18px;transition:opacity .6s ease-out,translate .8s var(--rv-ease);will-change:auto}
     .stack .note.in{opacity:1;translate:0 0}
     .stack .note .phone{--w:min(270px,72vw);margin:0 auto 28px;--sh:0 22px 40px rgba(0,0,0,.16)}
-    .stack .note .glass video,.stack .note .glass img{opacity:1}
+    .stack .note .glass > video,.stack .note .glass > img{opacity:1}
     .stack .note h3 .cw{color:var(--ink)}
     .stack .note p .cw{color:var(--ink-soft)}
     .pin{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto;align-content:center;justify-items:center;
@@ -729,6 +757,13 @@
 
 <script>
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // Phones (and any narrow window): chapters stacked, screens built from pictures, nothing tied to the scroll.
+  const stack = matchMedia('(max-width: 860px)').matches;
+  // Opening the page again, or reloading it, always starts at the top with the opening (never halfway down),
+  // unless the address points at a part of the page.
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  { let to = null; try { to = location.hash.length > 1 && document.querySelector(location.hash); } catch (e) {}
+    if (!to) scrollTo(0, 0); }
   if (!reduce) document.documentElement.classList.add('moves', 'rv');
 
   // Questions open and close from their +.
@@ -847,6 +882,8 @@
   document.querySelectorAll('.phone[data-screen]').forEach(p => {
     const { frame, screen, alt = '', poster = screen } = p.dataset;
     const video = 'video' in p.dataset;
+    // on a phone these screens are built further down, from pictures
+    if (video && stack) { p.innerHTML = `<img class="frame" src="../assets/home/img/frame-${frame}.webp" alt="" width="760" height="1571"><div class="glass" role="img" aria-label="${alt}"></div>`; return; }
     p.innerHTML = `<img class="frame" src="../assets/home/img/frame-${frame}.webp" alt="" width="760" height="1571"><div class="glass">${video
       ? `<video muted loop playsinline preload="none" poster="../assets/home/img/${poster}.webp" src="../assets/home/video/${screen}.mp4" data-anim="../assets/home/anim/${screen}.webp" ${W} aria-label="${alt}"></video>`
       : `<img src="../assets/home/img/${screen}.webp" alt="${alt}" ${W} loading="lazy" decoding="async">`}</div>`;
@@ -857,36 +894,21 @@
   // clip:poster pairs; a page can name its own on the pinned phone (the English page does)
   const pinned = document.querySelector('#pinned');
   const CLIPS = (pinned.dataset.clips || 'bloqueio:bloqueio,leia:leia,liberou:liberou,papel:papel-poster').split(',').map(x => x.split(':'));
-  pinned.innerHTML = `<img class="frame" src="../assets/home/img/frame-noite.webp" alt="" width="760" height="1571"><div class="glass">${CLIPS.map(([c, p], i) =>
+  if (!stack) pinned.innerHTML = `<img class="frame" src="../assets/home/img/frame-noite.webp" alt="" width="760" height="1571"><div class="glass">${CLIPS.map(([c, p], i) =>
     `<video muted loop playsinline preload="none" poster="../assets/home/img/${p}.webp" src="../assets/home/video/${c}.mp4" data-anim="../assets/home/anim/${c}.webp" ${W}></video>`).join('')}</div>`;
   const clips = [...pinned.querySelectorAll('video')];
-  // Phones: each chapter gets its own phone and clip, and nothing follows the scroll frame by frame.
-  const stack = matchMedia('(max-width: 860px)').matches;
   matchMedia('(max-width: 860px)').addEventListener('change', () => location.reload());
-  // On a phone, a clip that moves with the page makes the browser redraw the whole screen every frame. So while the
-  // page is being scrolled the clips hold their frame, and they carry on a fifth of a second after it stops.
-  const on = new Set(); let moving = false, stillT;
-  const run = v => { on.add(v); if (!(stack && moving)) play(v); };
-  const rest = v => { on.delete(v); v.pause(); };
-  if (stack) addEventListener('scroll', () => {
-    if (!moving) { moving = true; on.forEach(v => v.pause()); }
-    clearTimeout(stillT); stillT = setTimeout(() => { moving = false; on.forEach(v => play(v)); }, 200);
-  }, { passive: true });
+  const run = v => play(v), rest = v => v.pause();
   if (stack) {
+    // each chapter is its own block, its phone above its words (the screens go in further down)
     document.documentElement.classList.add('stack');
     const showIO = new IntersectionObserver(es => es.forEach(e => {
       if (e.isIntersecting) { e.target.classList.add('in'); showIO.unobserve(e.target); }
     }), { rootMargin: '0px 0px -8% 0px' });
-    const noteIO = new IntersectionObserver(es => es.forEach(e => {
-      const v = e.target.querySelector('video'); if (!v) return;
-      if (e.intersectionRatio >= .25) run(v); else if (!e.isIntersecting) rest(v);
-    }), { threshold: [0, .25] });
-    document.querySelectorAll('.note').forEach((n, k) => {
-      const [c, p] = CLIPS[k];
-      n.insertAdjacentHTML('afterbegin', `<div class="phone"><img class="frame" src="../assets/home/img/frame-noite.webp" alt="" width="760" height="1571"><div class="glass"><video muted loop playsinline preload="none" poster="../assets/home/img/${p}.webp" src="../assets/home/video/${c}.mp4" data-anim="../assets/home/anim/${c}.webp" ${W}></video></div></div>`);
+    document.querySelectorAll('.note').forEach(n => {
+      n.insertAdjacentHTML('afterbegin', `<div class="phone"><img class="frame" src="../assets/home/img/frame-noite.webp" alt="" width="760" height="1571"><div class="glass"></div></div>`);
       n.removeAttribute('aria-hidden');
       if (reduce) n.classList.add('in'); else showIO.observe(n);
-      noteIO.observe(n);
     });
   }
   const notes = [...document.querySelectorAll('.note')];
@@ -982,9 +1004,12 @@
   const ping = document.createElement('div'); ping.className = 'ping'; ping.setAttribute('aria-hidden', 'true');
   ping.innerHTML = '<span class="appicon"><img src="../assets/home/img/icone.webp" alt="" width="256" height="256"></span><div><b>Your apps are unlocked</b><span>You read today’s 3 pages.</span></div><time>now</time>';
   fan.append(ping);
-  const steps = [[0, 0, '0/3'], [1300, 1 / 3, '1/3'], [2700, 2 / 3, '2/3'], [4100, 1, 'Done']], LOOP = 12400, RESET = 9000, PING = [4900, 8400];
-  let lastF = 0;
+  const DONE = 'Done';
+  const steps = [[0, 0, '0/3'], [1300, 1 / 3, '1/3'], [2700, 2 / 3, '2/3'], [4100, 1, DONE]], LOOP = 12400, RESET = 9000, PING = [4900, 8400];
+  let lastF = 0, heroScr = null;
   const setPill = (f, label) => {
+    // on a phone the page on the screen turns with the count: one page read, one third
+    if (heroScr) f < lastF ? heroScr.rewind() : heroScr.turn(Math.min(2, Math.round(f * 3)));
     pill.classList.toggle('drain', f < lastF); lastF = f;
     pill.style.setProperty('--f', f); pill.querySelectorAll('b').forEach(b => b.textContent = label);
     pill.classList.toggle('done', f >= 1); fan.classList.toggle('unlocked', f >= 1);
@@ -1002,6 +1027,76 @@
     else if (!e.isIntersecting) { stopLoop(); setPill(0, '0/3'); }
   })).observe(fan);
   if (heroVideo) { const go = () => run(heroVideo); document.readyState === 'complete' ? go() : addEventListener('load', go, { once: true }); }
+
+  // Phones: every screen is a few sharp pictures of the real app, one over the other; only their opacity and
+  // position change (see the .scr rules). No clip to load, to decode, or for the phone to refuse.
+  if (stack) {
+    // lazy: asked for when it comes near; 'later': asked for once the page has loaded (the opening's next pages)
+    const pic = (n, how = 'lazy') => `<img ${how === 'later' ? 'data-' : ''}src="../assets/home/img/c/${n}.webp" alt="" width="828" height="1800" decoding="async"${how === 'lazy' ? ' loading="lazy"' : ''}>`;
+    // a screen's loop is a list of [wait, what happens]; it runs only while the screen is in view
+    const live = new Map();
+    const tick = el => { const L = live.get(el), [ms, act] = L.steps[L.i];
+      L.t = setTimeout(() => { act(); L.i = (L.i + 1) % L.steps.length; tick(el); }, ms); };
+    const startScr = el => { const L = live.get(el); if (!L || L.on || reduce) return; L.on = true; tick(el); };
+    const stopScr = el => { const L = live.get(el); if (!L || !L.on) return; L.on = false; clearTimeout(L.t); };
+    const mount = (glass, html) => { glass.insertAdjacentHTML('afterbegin', html); return glass.firstElementChild; };
+    const loopOf = (el, steps) => { live.set(el, { steps, i: 0, on: false }); return el; };
+    const to = (el, state) => () => { el.dataset.s = state; };
+    // the home screen, a tap on Instagram, and what opens in its place; `over` is a screen that is there first and fades away
+    const tapOpen = (glass, app, over) => {
+      const el = mount(glass, `<div class="scr" data-s="${over ? 'over' : 'idle'}">${pic('casa')}<i class="tap"></i><div class="app-in">${pic(app)}</div>${over ? `<div class="over">${pic(over)}</div>` : ''}</div>`);
+      return loopOf(el, over
+        ? [[2200, to(el, 'idle')], [1100, to(el, 'press')], [240, to(el, 'open')], [2600, to(el, 'idle')], [1000, to(el, 'over')], [300, () => {}]]
+        : [[1200, to(el, 'press')], [240, to(el, 'open')], [3400, to(el, 'idle')], [800, () => {}]]);
+    };
+    // pages of the book turning like paper, round and round: the page on top lifts away and the next is under it
+    const pages = (glass, names, lazy) => {
+      const el = mount(glass, `<div class="scr pap">${names.map((n, k) => `<div class="leaf" style="z-index:${names.length - k}">${pic(n, lazy ? 'lazy' : k ? 'later' : 'now')}<i class="fold"></i></div>`).join('')}</div>`);
+      const leaves = [...el.querySelectorAll('.leaf')];
+      if (!lazy) { const later = () => el.querySelectorAll('img[data-src]').forEach(i => { i.src = i.dataset.src; });
+        document.readyState === 'complete' ? later() : addEventListener('load', later, { once: true }); }
+      // a page only turns once the one under it has arrived (on a slow connection the count goes on, the page waits)
+      const ready = k => { const i = leaves[k].querySelector('img'); return i.complete && i.naturalWidth > 0; };
+      let cur = 0;
+      el.turn = k => {
+        if (k === cur || !ready(k)) return;
+        const top = leaves[cur], next = leaves[k];
+        // the next page goes back to its place unseen, right under the one that is about to lift
+        leaves.forEach(l => { l.style.zIndex = l === top ? 2 : l === next ? 1 : 0; });
+        next.classList.add('snap'); next.classList.remove('out'); void next.offsetWidth; next.classList.remove('snap');
+        top.classList.add('out'); cur = k;
+      };
+      el.rewind = () => el.turn(0);
+      return el;
+    };
+    // the dark reader, its Foco button filling a third a page
+    const reader = glass => {
+      const el = mount(glass, `<div class="scr">${pic('leia')}<div class="fpill dk"><div class="base">${hg}<b>0/3</b></div><div class="lit">${hg}<b>0/3</b></div></div></div>`);
+      const p = el.querySelector('.fpill'); let last = 0;
+      const set = (f, t) => () => { p.classList.toggle('drain', f < last); last = f; p.style.setProperty('--f', f); p.querySelectorAll('b').forEach(b => b.textContent = t); };
+      return loopOf(el, [[1300, set(1 / 3, '1/3')], [1500, set(2 / 3, '2/3')], [1500, set(1, DONE)], [2600, set(0, '0/3')], [700, () => {}]]);
+    };
+    // three pictures of one screen, each fading in over the last
+    const fade = (glass, names) => {
+      const el = mount(glass, `<div class="scr fd">${names.map(n => pic(n)).join('')}</div>`);
+      const ims = [...el.children], show = k => () => ims.forEach((im, i) => im.classList.toggle('on', i <= k));
+      return loopOf(el, [[1500, show(1)], [1600, show(2)], [3200, show(0)], [600, () => {}]]);
+    };
+    const book = ['papel-a', 'papel-b', 'papel-c'];
+    const build = {
+      bloqueio: g => tapOpen(g, 'muro'), leia: reader, liberou: g => tapOpen(g, 'insta', 'feito'), 'feito-en': g => tapOpen(g, 'insta', 'feito-en'),
+      foco: g => fade(g, ['foco-a', 'foco-b', 'foco-c']), 'foco-en': g => fade(g, ['foco-en-a', 'foco-en-b', 'foco-en-c']),
+      papel: g => { const el = pages(g, book, true); return loopOf(el, [[2400, () => el.turn(1)], [2600, () => el.turn(2)], [2800, () => el.turn(0)]]); },
+    };
+    const scrIO = new IntersectionObserver(es => es.forEach(e => {
+      const el = e.target.querySelector('.scr'); if (!el) return;
+      if (e.intersectionRatio >= .2) startScr(el); else if (!e.isIntersecting) stopScr(el);
+    }), { threshold: [0, .2] });
+    // the opening: the book on the middle phone, its pages turned by the count above
+    heroScr = pages(midGlass, book, false);
+    document.querySelectorAll('.note').forEach((n, k) => { (build[CLIPS[k][0]] || build.papel)(n.querySelector('.glass')); scrIO.observe(n.querySelector('.phone')); });
+    document.querySelectorAll('.end .stage .phone').forEach(ph => { (build[ph.dataset.screen] || build.foco)(ph.querySelector('.glass')); scrIO.observe(ph); });
+  }
   if (!reduce) document.documentElement.classList.add('sheet-on');
   const dim = document.createElement('i'); dim.className = 'dim'; behind.append(dim);
   let covered = false;
@@ -1057,7 +1152,7 @@
     }
     // where the paper's edge is: the sheet's progress, and the statement's place had it kept scrolling
     const pt = M.paperTop - y;
-    const sh = reduce ? 0 : Math.round(Math.min(1, Math.max(0, 1 - pt / vh)) * 200) / 200;
+    const sh = reduce || stack ? 0 : Math.round(Math.min(1, Math.max(0, 1 - pt / vh)) * 200) / 200;
     if (sh !== last.sh) {
       dim.style.opacity = (sh * .55).toFixed(3);
       // on a phone the night only dims under the paper; on a computer it also steps back, its corners rounding
