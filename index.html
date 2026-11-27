@@ -272,11 +272,11 @@
   .pin{--pw:min(640px,calc(84svh * .4838))}
   .pin .phone{--w:var(--pw);filter:drop-shadow(0 30px 44px rgba(0,0,0,.22))}
   /* the clips cross-fade with the scroll (opacity is written by the script); the short transition only smooths the steps */
-  .pin .glass video{opacity:0;transition:opacity .18s linear}
+  .pin .glass video{opacity:0}
   /* each chapter fades in and out with the scroll (--v) and drifts up a little as you go (--dy);
      its words go from grey to ink as you read down its stretch, like the statement at the top */
   .note{position:absolute;top:50%;width:clamp(260px,22vw,560px);pointer-events:none;
-        opacity:var(--v,0);transform:translate(var(--x),calc(-50% + var(--dy,0px)));transition:opacity .18s linear}
+        opacity:var(--v,0);transform:translate3d(var(--x),calc(-50% + var(--dy,0px)),0);will-change:opacity,transform}
   .note .cw{color:#c4c4c4;transition:color .3s linear}
   .note h3 .cw.lit{color:var(--ink)}
   .note p .cw.lit{color:var(--ink-soft)}
@@ -391,7 +391,7 @@
          row-gap:28px;padding:0 var(--side)}
     .pin .phone{--w:min(280px,calc((100svh - 250px) * .4838));grid-area:1/1}
     .note,.note:nth-of-type(odd),.note:nth-of-type(even){position:relative;grid-area:2/1;top:auto;left:auto;right:auto;bottom:auto;
-         width:min(100%,320px);--x:0px;text-align:center;transform:translateY(var(--dy,0px))}
+         width:min(100%,320px);--x:0px;text-align:center;transform:translate3d(0,var(--dy,0px),0)}
     .note h3{font-size:22px;margin-top:8px}
     .note p{font-size:15px;margin-top:8px}
     .three{padding-top:120px;text-align:left}
@@ -406,8 +406,11 @@
     .trio{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;
           margin-left:calc(-1 * var(--side));margin-right:calc(-1 * var(--side));padding:0 var(--side) 8px;scroll-padding:0 var(--side)}
     /* with motion on, the row slides sideways as the page scrolls past it */
-    .scrub .three{overflow-x:clip}
-    .scrub .trio{overflow:visible;scroll-snap-type:none;transform:translate3d(var(--tx,0px),0,0);will-change:transform}
+    .scrub .three{overflow-x:clip;padding-top:0}
+    .scrub .three-in{position:sticky;top:0;height:100svh;display:flex;flex-direction:column;justify-content:center;padding-top:24px}
+    .scrub .trio{overflow:visible;scroll-snap-type:none;transform:translate3d(var(--tx,0px),0,0);will-change:transform;margin-top:32px}
+    /* the phones fit the screen with their captions under the title, on any phone */
+    .scrub .trio li{flex:0 0 min(236px,64vw,calc((100svh - 360px) * .48))}
     .trio::-webkit-scrollbar{display:none}
     .trio li{flex:0 0 min(236px,66vw);scroll-snap-align:start}
     .trio .phone{--w:100%}
@@ -511,6 +514,7 @@
   </section>
 
   <section class="three wrap">
+    <div class="three-in">
     <h2 data-rv-words>O que você leu fica com você</h2>
     <p data-rv style="--rd:.15s">Marque os trechos de que gostou, relembre no dia seguinte e leia um pouco todo dia.</p>
     <ol class="trio">
@@ -518,6 +522,7 @@
       <li data-rv="rise" style="--rd:0.35s"><div class="phone" data-frame="noite" data-screen="revisao" data-alt="Um cartão de revisão: “a vida, se você souber usá-la, é longa.”"></div><div class="cap"><h3>Lembre no dia seguinte</h3><p>No dia seguinte, o <span translate="no">Muro</span> mostra de novo os trechos que você marcou, para você não esquecer.</p></div></li>
       <li data-rv="rise" style="--rd:0.60s"><div class="phone" data-frame="papel" data-screen="ofensiva" data-alt="A ofensiva: 10 dias seguidos lendo, com um gelo guardado."></div><div class="cap"><h3>Um dia de cada vez</h3><p>Leia um pouco todo dia e acompanhe quantos dias seguidos você já leu.</p></div></li>
     </ol>
+    </div>
   </section>
 
   <div class="pause" data-lamp>
@@ -674,7 +679,23 @@
   const rv = new IntersectionObserver(es => es.forEach(e => {
     if (e.isIntersecting) { e.target.classList.add('on'); rv.unobserve(e.target); }
   }), { rootMargin: '0px 0px -15% 0px' });
-  const reveals = () => document.querySelectorAll('[data-rv],[data-rv-words],[data-lamp]').forEach(el => reduce ? el.classList.add('on') : rv.observe(el));
+  const reveals = () => {
+    const rowScrub = !reduce && matchMedia('(max-width: 860px)').matches;
+    document.querySelectorAll('[data-rv],[data-rv-words],[data-lamp]').forEach(el => {
+      if (reduce) return el.classList.add('on');
+      if (rowScrub && el.closest('.trio')) return; // the row is revealed as one, below
+      rv.observe(el);
+    });
+    if (rowScrub) {
+      const row = document.querySelector('.trio');
+      const o = new IntersectionObserver(es => es.forEach(e => {
+        if (!e.isIntersecting) return;
+        row.querySelectorAll('[data-rv]').forEach((li, i) => { li.style.setProperty('--rd', (i * .12).toFixed(2) + 's'); li.classList.add('on'); });
+        o.disconnect();
+      }), { rootMargin: '0px 0px -15% 0px' });
+      o.observe(row);
+    }
+  };
 
   // The opening (not for reduced motion, and only at the top of the page): about 1.5 s, a tap skips it.
   const splash = document.querySelector('#splash');
@@ -745,26 +766,33 @@
     return [...n.querySelectorAll('.cw')];
   });
   const playing = new Set();
+  const lastV = notes.map(() => -1), lastLit = notes.map(() => -1), lastDy = notes.map(() => '');
+  // light words up to n, touching only the ones that changed
+  const light = (list, from, to) => { for (let j = Math.min(from, to); j < Math.max(from, to); j++) list[j].classList.toggle('lit', to > from); };
   // f: where you are along the track, in chapters (0 to 4). Each chapter is full in the middle of its stretch,
-  // and hands over to the next across the last and first 8 % of the two stretches.
+  // and hands over to the next across the last and first 6 % of the two stretches.
   function chapters(f) {
     const N = notes.length, W = .12;
     notes.forEach((n, k) => {
       let d = f - (k + .5);
       if ((k === 0 && d < 0) || (k === N - 1 && d > 0)) d = 0;
-      const v = reduce ? (Math.floor(f) === k ? 1 : 0) : Math.min(1, Math.max(0, (.5 + W / 2 - Math.abs(d)) / W));
-      n.style.setProperty('--v', v.toFixed(3));
-      n.style.setProperty('--dy', reduce ? '0px' : (-d * 72).toFixed(1) + 'px');
-      n.setAttribute('aria-hidden', v < .5);
-      clips[k].style.opacity = v.toFixed(3);
+      const v = reduce ? (Math.floor(f) === k ? 1 : 0) : Math.round(Math.min(1, Math.max(0, (.5 + W / 2 - Math.abs(d)) / W)) * 100) / 100;
+      if (v !== lastV[k]) {
+        if ((v < .5) !== (lastV[k] < .5)) n.setAttribute('aria-hidden', v < .5);
+        n.style.setProperty('--v', v); clips[k].style.opacity = v; lastV[k] = v;
+        const clip = clips[k];
+        if (v > .01) {
+          if (!playing.has(k)) { playing.add(k); clip.preload = 'auto'; clip.currentTime = 0; if (inView) clip.play().catch(() => {}); }
+          if (clips[k + 1]) clips[k + 1].preload = 'auto';
+        } else if (playing.has(k)) { playing.delete(k); clip.pause(); }
+      }
+      if (v > 0) {
+        const dy = reduce ? '0px' : Math.round(-d * 72) + 'px';
+        if (dy !== lastDy[k]) { n.style.setProperty('--dy', dy); lastDy[k] = dy; }
+      }
       // its words light through the first two thirds of its own stretch
       const lit = reduce ? noteWords[k].length : Math.round(Math.min(1, Math.max(0, (f - k) / .66)) * noteWords[k].length);
-      noteWords[k].forEach((w, j) => w.classList.toggle('lit', j < lit));
-      const clip = clips[k];
-      if (v > .01) {
-        if (!playing.has(k)) { playing.add(k); clip.preload = 'auto'; clip.currentTime = 0; if (inView) clip.play().catch(() => {}); }
-      } else if (playing.has(k)) { playing.delete(k); clip.pause(); }
-      if (v > .01 && clips[k + 1]) clips[k + 1].preload = 'auto';
+      if (lit !== lastLit[k]) { light(noteWords[k], Math.max(0, lastLit[k]), lit); lastLit[k] = lit; }
     });
   }
 
@@ -800,47 +828,84 @@
   const words = [...say.querySelectorAll('.w')];
 
   const behind = document.querySelector('#behind'), paper = document.querySelector('.paper');
+  const pin = document.querySelector('.pin');
   const heroVideo = document.querySelector('.fan .mid video');
   if (!reduce) document.documentElement.classList.add('sheet-on');
-  // the night part sticks when its bottom meets the window's bottom: top = window height − its own height
-  const stick = () => behind.style.setProperty('--stick', Math.min(0, innerHeight - behind.offsetHeight) + 'px');
-  new ResizeObserver(stick).observe(behind); addEventListener('resize', stick); stick();
   let covered = false;
 
-  const trio = document.querySelector('.trio');
+  const trio = document.querySelector('.trio'), three = document.querySelector('.three');
   const phoneMQ = matchMedia('(max-width: 860px)');
   let scrub = false;
   const setScrub = () => { scrub = !reduce && phoneMQ.matches; document.documentElement.classList.toggle('scrub', scrub); if (!scrub) trio.style.removeProperty('--tx'); };
-  phoneMQ.addEventListener('change', () => { setScrub(); frame(); }); setScrub();
+
+  // Measurements. The window height comes from the pinned stage (100svh), which stays the same while a phone's
+  // browser bars slide in and out, so nothing jumps mid-scroll. Positions are page positions: none of these move.
+  const M = {};
+  function measure() {
+    const y = scrollY;
+    M.vh = pin.offsetHeight || innerHeight;
+    M.trackTop = track.getBoundingClientRect().top + y;
+    M.trackRun = Math.max(1, track.offsetHeight - M.vh);
+    M.paperTop = paper.getBoundingClientRect().top + y;
+    M.behindH = behind.offsetHeight;
+    M.sayH = say.offsetHeight;
+    M.trioTop = trio.getBoundingClientRect().top + y;
+    M.trioH = trio.offsetHeight;
+    M.trioShift = Math.max(0, trio.scrollWidth - document.documentElement.clientWidth);
+    if (scrub) {
+      const h = Math.round(M.vh + M.trioShift * 1.6) + 'px';
+      if (three.style.height !== h) three.style.height = h;
+    } else if (three.style.height) three.style.height = '';
+    M.threeTop = three.getBoundingClientRect().top + y;
+    M.threeRun = Math.max(1, three.offsetHeight - M.vh);
+    // the night part sticks when its bottom meets the window's bottom
+    behind.style.setProperty('--stick', Math.min(0, M.vh - M.behindH) + 'px');
+    last.sh = last.r = last.tx = null; // the lit words keep their own count: light() only flips what changed
+  }
+  const last = {};
 
   let queued = false;
   function frame() {
     queued = false;
-    const vh = innerHeight;
-    const t = track.getBoundingClientRect();
-    const run = t.height - vh;
-    chapters(Math.min(CLIPS.length - 1e-4, Math.max(0, (-t.top / run) * CLIPS.length)));
+    const y = scrollY, vh = M.vh;
+    chapters(Math.min(CLIPS.length - 1e-4, Math.max(0, (y - M.trackTop) / M.trackRun * CLIPS.length)));
     // phones: the three phones slide sideways as their section crosses the window
     if (scrub) {
-      const r = trio.getBoundingClientRect();
-      const q = Math.min(1, Math.max(0, (vh * .9 - r.top) / (vh * .9 + r.height * .1 - vh * .25)));
+      // a short rest at each end, so the first and the last phone are seen whole
+      const q = Math.min(1, Math.max(0, ((y - M.threeTop) / M.threeRun - .08) / .84));
       const e = q < .5 ? 2 * q * q : 1 - Math.pow(-2 * q + 2, 2) / 2;
-      trio.style.setProperty('--tx', (-e * Math.max(0, trio.scrollWidth - innerWidth)).toFixed(1) + 'px');
+      const tx = Math.round(-e * M.trioShift);
+      if (tx !== last.tx) { trio.style.setProperty('--tx', tx + 'px'); last.tx = tx; }
     }
     // where the paper's edge is: the sheet's progress, and the statement's place had it kept scrolling
-    const pt = paper.getBoundingClientRect().top;
-    const sh = reduce ? 0 : Math.min(1, Math.max(0, 1 - pt / vh));
-    behind.style.setProperty('--p', sh.toFixed(4));
-    behind.style.clipPath = sh > 0 ? `inset(${Math.max(0, behind.offsetHeight - vh)}px 0 0 0 round ${(sh * 28).toFixed(1)}px)` : '';
-    if (heroVideo && (sh >= .999) !== covered) { covered = sh >= .999; covered ? heroVideo.pause() : heroVideo.play().catch(() => {}); }
-    const sTop = pt - say.offsetHeight;
-    const p = reduce ? 1 : Math.min(1, Math.max(0, (vh * .86 - sTop) / (say.offsetHeight * .9)));
+    const pt = M.paperTop - y;
+    const sh = reduce ? 0 : Math.round(Math.min(1, Math.max(0, 1 - pt / vh)) * 200) / 200;
+    if (sh !== last.sh) {
+      behind.style.setProperty('--p', sh);
+      // the rounded corners step a whole pixel at a time, so the big layer is redrawn rarely
+      const r = Math.round(sh * 28);
+      if (r !== last.r || (sh > 0) !== (last.sh > 0)) {
+        behind.style.clipPath = sh > 0 ? `inset(${Math.max(0, M.behindH - vh)}px 0 0 0 round ${r}px)` : '';
+        last.r = r;
+      }
+      last.sh = sh;
+      if (heroVideo && (sh >= .995) !== covered) { covered = sh >= .995; covered ? heroVideo.pause() : heroVideo.play().catch(() => {}); }
+    }
+    const sTop = pt - M.sayH;
+    const p = reduce ? 1 : Math.min(1, Math.max(0, (vh * .86 - sTop) / (M.sayH * .9)));
     const n = Math.round(p * words.length);
-    words.forEach((w, k) => w.classList.toggle('lit', k < n));
+    if (n !== last.n) { light(words, last.n == null ? 0 : last.n, n); last.n = n; }
   }
+  const relayout = () => { measure(); frame(); };
+  phoneMQ.addEventListener('change', () => { setScrub(); relayout(); }); setScrub();
   addEventListener('scroll', () => { if (!queued) { queued = true; requestAnimationFrame(frame); } }, { passive: true });
-  addEventListener('resize', frame);
-  frame();
+  // the layout changes when the window does, when pictures and fonts arrive, and when a question opens
+  addEventListener('resize', relayout);
+  new ResizeObserver(() => requestAnimationFrame(relayout)).observe(document.body);
+  if (document.fonts) document.fonts.ready.then(relayout);
+  addEventListener('load', relayout);
+  // the statement's words start unlit (light() only flips what changed)
+  measure(); frame();
 </script>
 </body>
 </html>
