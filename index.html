@@ -244,42 +244,45 @@
   .hero .stores{margin-top:var(--gap-in)}
 
   /* three phones, the one in the middle in front; the two behind keep their metal and dim only the glass */
-  .fan{position:relative;display:flex;justify-content:center;margin-top:clamp(64px,6.5vw,140px);height:clamp(520px,47vw,1260px)}
+  .fan{position:relative;display:flex;justify-content:center;margin-top:clamp(84px,8.2vw,180px);height:clamp(520px,47vw,1260px)}
   .fan .phone{position:absolute;top:0}
   /* behind the phones, the apps that wait: grey with Foco's hourglass until the pages are read, then their own colours.
      Loose and uneven on purpose, three on one side and two on the other, each its own size and tilt. */
-  .fan{--mw:clamp(250px,22.5vw,600px);--sw:clamp(205px,18.4vw,490px);--L:clamp(245px,21.7vw,580px);--fh:clamp(520px,47vw,1260px)}
+  .fan{--mw:clamp(250px,22.5vw,600px);--sw:clamp(205px,18.4vw,490px);--L:clamp(245px,21.7vw,580px);--st:clamp(44px,4.2vw,112px)}
   .apps{position:absolute;inset:0;z-index:0;pointer-events:none}
-  /* locked, each one hides behind a side phone with a part showing, grey and see-through;
-     unlocked, they slide out to their places, tilt, and their own colours come in (transform and opacity only) */
-  .app{position:absolute;width:var(--s);aspect-ratio:1;left:calc(50% + var(--dx));top:calc(var(--y) * var(--fh));
-       --ty:calc((var(--y0) - var(--y)) * var(--fh));
-       transform:translate(var(--tx),var(--ty)) rotate(var(--r0)) scale(.92)}
-  .a1,.a3,.a5{--tx:calc(-1 * var(--L) - .42 * var(--s) - var(--dx))}
-  .a2,.a4{--tx:calc(var(--L) - .58 * var(--s) - var(--dx))}
-  .app{border-radius:22.5%;box-shadow:0 8px 22px rgba(0,0,0,0)}
+  /* locked, they hide behind the tops of the phones, half of each icon showing, grey and see-through;
+     unlocked, they rise out above the phones, tilt a little, and their own colours come in.
+     Each way has its own timing: they come out with the colour, and go back the other way round
+     (the colour goes first, then they sink), so the loop never snaps. Transform and opacity only. */
+  .app{position:absolute;width:var(--s);aspect-ratio:1;left:calc(50% + var(--cx) - var(--s) / 2);top:calc(var(--cy) - var(--s) / 2);
+       border-radius:22.5%;transform:translate(0,0) rotate(var(--r0)) scale(.94);box-shadow:0 8px 22px rgba(0,0,0,0)}
   .rv .app[data-rv],.app{transition:opacity var(--rv-dur) var(--rv-ease) var(--rd,0s),translate 1.4s var(--rv-ease) var(--rd,0s),
-       transform 1.7s cubic-bezier(.65,0,.35,1) var(--d,0s),box-shadow 1.4s cubic-bezier(.4,0,.2,1) var(--d,0s)}
+       transform 1.9s cubic-bezier(.45,0,.25,1) calc(var(--d) + .55s),box-shadow 1.4s ease calc(var(--d) + .55s)}
+  .rv .unlocked .app[data-rv],.unlocked .app{transform:translate(var(--ux),var(--uy)) rotate(var(--r)) scale(1.04);box-shadow:0 12px 28px rgba(0,0,0,.42);
+       transition:opacity var(--rv-dur) var(--rv-ease) var(--rd,0s),translate 1.4s var(--rv-ease) var(--rd,0s),
+       transform 2.1s cubic-bezier(.22,1,.36,1) var(--d),box-shadow 1.8s ease var(--d)}
   .app img{position:absolute;inset:0;display:block;width:100%;height:100%;border-radius:22.5%}
-  .app .g{opacity:.42;transition:opacity 1.4s cubic-bezier(.4,0,.2,1) var(--d,0s)}
-  .app .c{opacity:0;transition:opacity 1.4s cubic-bezier(.4,0,.2,1) var(--d,0s)}
+  /* the grey stays under the colour while it fades in, and comes back under it before it fades out: never see-through mid-way */
+  .app .g{opacity:.5;transition:opacity .3s ease var(--d)}
+  .app .c{opacity:0;transition:opacity 1.3s cubic-bezier(.4,0,.2,1) calc(var(--d) + .15s)}
+  .unlocked .app .c{opacity:1;transition:opacity 1.5s cubic-bezier(.4,0,.2,1) calc(var(--d) + .2s)}
+  .unlocked .app .g{opacity:0;transition:opacity .4s ease calc(var(--d) + 1.7s)}
   .app::after{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;pointer-events:none;
        background:linear-gradient(145deg,rgba(255,255,255,.5),rgba(255,255,255,.08) 35%,rgba(255,255,255,.03) 62%,rgba(255,255,255,.26));
        -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;
        mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
   .app i{position:absolute;right:-14%;top:-14%;width:46%;aspect-ratio:1;border-radius:50%;background:#26262a;z-index:1;
        box-shadow:0 3px 8px rgba(0,0,0,.4);transition:transform .9s cubic-bezier(.4,0,.2,1) var(--d,0s),opacity .7s cubic-bezier(.4,0,.2,1) var(--d,0s)}
+  .app i{transition:transform .7s cubic-bezier(.34,1.4,.64,1) calc(var(--d) + 2.2s),opacity .5s ease calc(var(--d) + 2.2s)}
+  .unlocked .app i{transform:scale(.5);opacity:0;transition:transform .6s ease var(--d),opacity .4s ease var(--d)}
   .a1 i,.a3 i,.a5 i{right:auto;left:-14%}
   .app i::before{content:"";position:absolute;inset:20%;background:#d6d6d6;-webkit-mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpath%20d%3D%22M16.9219%2019.125H7.07812C7.01596%2019.125%206.95635%2019.1%206.9124%2019.0554C6.86844%2019.0109%206.84375%2018.9505%206.84375%2018.8875V18.3175C6.84839%2017.8201%206.97192%2017.3313%207.20377%2016.8928C7.43562%2016.4544%207.76887%2016.0794%208.175%2015.8L10.125%2014.394C10.5193%2014.1299%2010.8468%2013.7757%2011.0813%2013.3599C11.3158%2012.9441%2011.4506%2012.4783%2011.475%2012H12.525C12.5494%2012.4783%2012.6842%2012.9441%2012.9187%2013.3599C13.1532%2013.7757%2013.4807%2014.1299%2013.875%2014.394L15.825%2015.8C16.2311%2016.0794%2016.5644%2016.4544%2016.7962%2016.8928C17.0281%2017.3313%2017.1516%2017.8201%2017.1562%2018.3175V18.8875C17.1562%2018.9505%2017.1316%2019.0109%2017.0876%2019.0554C17.0436%2019.1%2016.984%2019.125%2016.9219%2019.125ZM7.07812%202.5C6.39436%202.5%205.73861%202.77524%205.25512%203.26518C4.77162%203.75512%204.5%204.41962%204.5%205.1125V5.5115C4.50013%206.45473%204.74128%207.38186%205.19998%208.20261C5.65868%209.02336%206.31929%209.70977%207.1175%2010.195L8.81438%2011.2267C8.91554%2011.2882%208.99979%2011.3746%209.05937%2011.4778C9.11895%2011.581%209.15194%2011.6977%209.1553%2011.8173C9.15866%2011.9368%209.13229%2012.0552%209.07861%2012.1617C9.02493%2012.2682%208.94566%2012.3593%208.84812%2012.4266L6.85969%2013.7974C6.13268%2014.2983%205.5376%2014.9718%205.12631%2015.7591C4.71502%2016.5465%204.5%2017.4238%204.5%2018.3146V18.8875C4.5%2019.5804%204.77162%2020.2449%205.25512%2020.7348C5.73861%2021.2248%206.39436%2021.5%207.07812%2021.5H16.9219C17.2604%2021.5%2017.5957%2021.4324%2017.9085%2021.3011C18.2213%2021.1698%2018.5055%2020.9774%2018.7449%2020.7348C18.9843%2020.4922%2019.1742%2020.2042%2019.3038%2019.8873C19.4333%2019.5703%2019.5%2019.2306%2019.5%2018.8875V18.3137C19.4998%2017.423%2019.2848%2016.5459%2018.8735%2015.7587C18.4622%2014.9715%2017.8672%2014.2982%2017.1403%2013.7974L15.1519%2012.4266C15.0543%2012.3593%2014.9751%2012.2682%2014.9214%2012.1617C14.8677%2012.0552%2014.8413%2011.9368%2014.8447%2011.8173C14.8481%2011.6977%2014.8811%2011.581%2014.9406%2011.4778C15.0002%2011.3746%2015.0845%2011.2882%2015.1856%2011.2267L16.8825%2010.195C17.6807%209.70977%2018.3413%209.02336%2018.8%208.20261C19.2587%207.38186%2019.4999%206.45473%2019.5%205.5115V5.1125C19.5%204.76942%2019.4333%204.4297%2019.3038%204.11274C19.1742%203.79578%2018.9843%203.50778%2018.7449%203.26518C18.5055%203.02259%2018.2213%202.83016%2017.9085%202.69886C17.5957%202.56757%2017.2604%202.5%2016.9219%202.5H7.07812ZM5.90625%205.1125C5.90625%204.457%206.43125%203.925%207.07812%203.925H16.9219C17.5687%203.925%2018.0938%204.457%2018.0938%205.1125V5.5115C18.0936%206.20847%2017.9153%206.89351%2017.5764%207.49999C17.2375%208.10646%2016.7494%208.6137%2016.1597%208.97235L14.4628%2010.005C13.1409%2010.8077%2013.0875%2012.7277%2014.3616%2013.6055L16.3491%2014.9754C16.8866%2015.3456%2017.3266%2015.8434%2017.6307%2016.4255C17.9348%2017.0075%2018.0938%2017.6561%2018.0938%2018.3146V18.8875C18.0938%2019.543%2017.5687%2020.075%2016.9219%2020.075H7.07812C6.43125%2020.075%205.90625%2019.543%205.90625%2018.8875V18.3137C5.9063%2017.6554%206.06521%2017.007%206.36914%2016.4252C6.67306%2015.8433%207.11279%2015.3456%207.65%2014.9754L9.63844%2013.6055C10.9125%2012.7277%2010.8591%2010.8077%209.53812%2010.005L7.84125%208.97235C7.25134%208.61382%206.76307%208.10663%206.42398%207.50015C6.08489%206.89367%205.90653%206.20856%205.90625%205.5115V5.1125Z%22/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpath%20d%3D%22M16.9219%2019.125H7.07812C7.01596%2019.125%206.95635%2019.1%206.9124%2019.0554C6.86844%2019.0109%206.84375%2018.9505%206.84375%2018.8875V18.3175C6.84839%2017.8201%206.97192%2017.3313%207.20377%2016.8928C7.43562%2016.4544%207.76887%2016.0794%208.175%2015.8L10.125%2014.394C10.5193%2014.1299%2010.8468%2013.7757%2011.0813%2013.3599C11.3158%2012.9441%2011.4506%2012.4783%2011.475%2012H12.525C12.5494%2012.4783%2012.6842%2012.9441%2012.9187%2013.3599C13.1532%2013.7757%2013.4807%2014.1299%2013.875%2014.394L15.825%2015.8C16.2311%2016.0794%2016.5644%2016.4544%2016.7962%2016.8928C17.0281%2017.3313%2017.1516%2017.8201%2017.1562%2018.3175V18.8875C17.1562%2018.9505%2017.1316%2019.0109%2017.0876%2019.0554C17.0436%2019.1%2016.984%2019.125%2016.9219%2019.125ZM7.07812%202.5C6.39436%202.5%205.73861%202.77524%205.25512%203.26518C4.77162%203.75512%204.5%204.41962%204.5%205.1125V5.5115C4.50013%206.45473%204.74128%207.38186%205.19998%208.20261C5.65868%209.02336%206.31929%209.70977%207.1175%2010.195L8.81438%2011.2267C8.91554%2011.2882%208.99979%2011.3746%209.05937%2011.4778C9.11895%2011.581%209.15194%2011.6977%209.1553%2011.8173C9.15866%2011.9368%209.13229%2012.0552%209.07861%2012.1617C9.02493%2012.2682%208.94566%2012.3593%208.84812%2012.4266L6.85969%2013.7974C6.13268%2014.2983%205.5376%2014.9718%205.12631%2015.7591C4.71502%2016.5465%204.5%2017.4238%204.5%2018.3146V18.8875C4.5%2019.5804%204.77162%2020.2449%205.25512%2020.7348C5.73861%2021.2248%206.39436%2021.5%207.07812%2021.5H16.9219C17.2604%2021.5%2017.5957%2021.4324%2017.9085%2021.3011C18.2213%2021.1698%2018.5055%2020.9774%2018.7449%2020.7348C18.9843%2020.4922%2019.1742%2020.2042%2019.3038%2019.8873C19.4333%2019.5703%2019.5%2019.2306%2019.5%2018.8875V18.3137C19.4998%2017.423%2019.2848%2016.5459%2018.8735%2015.7587C18.4622%2014.9715%2017.8672%2014.2982%2017.1403%2013.7974L15.1519%2012.4266C15.0543%2012.3593%2014.9751%2012.2682%2014.9214%2012.1617C14.8677%2012.0552%2014.8413%2011.9368%2014.8447%2011.8173C14.8481%2011.6977%2014.8811%2011.581%2014.9406%2011.4778C15.0002%2011.3746%2015.0845%2011.2882%2015.1856%2011.2267L16.8825%2010.195C17.6807%209.70977%2018.3413%209.02336%2018.8%208.20261C19.2587%207.38186%2019.4999%206.45473%2019.5%205.5115V5.1125C19.5%204.76942%2019.4333%204.4297%2019.3038%204.11274C19.1742%203.79578%2018.9843%203.50778%2018.7449%203.26518C18.5055%203.02259%2018.2213%202.83016%2017.9085%202.69886C17.5957%202.56757%2017.2604%202.5%2016.9219%202.5H7.07812ZM5.90625%205.1125C5.90625%204.457%206.43125%203.925%207.07812%203.925H16.9219C17.5687%203.925%2018.0938%204.457%2018.0938%205.1125V5.5115C18.0936%206.20847%2017.9153%206.89351%2017.5764%207.49999C17.2375%208.10646%2016.7494%208.6137%2016.1597%208.97235L14.4628%2010.005C13.1409%2010.8077%2013.0875%2012.7277%2014.3616%2013.6055L16.3491%2014.9754C16.8866%2015.3456%2017.3266%2015.8434%2017.6307%2016.4255C17.9348%2017.0075%2018.0938%2017.6561%2018.0938%2018.3146V18.8875C18.0938%2019.543%2017.5687%2020.075%2016.9219%2020.075H7.07812C6.43125%2020.075%205.90625%2019.543%205.90625%2018.8875V18.3137C5.9063%2017.6554%206.06521%2017.007%206.36914%2016.4252C6.67306%2015.8433%207.11279%2015.3456%207.65%2014.9754L9.63844%2013.6055C10.9125%2012.7277%2010.8591%2010.8077%209.53812%2010.005L7.84125%208.97235C7.25134%208.61382%206.76307%208.10663%206.42398%207.50015C6.08489%206.89367%205.90653%206.20856%205.90625%205.5115V5.1125Z%22/%3E%3C/svg%3E") center/contain no-repeat}
-  .unlocked .app{transform:translate(0,0) rotate(var(--r)) scale(1.04);box-shadow:0 10px 26px rgba(0,0,0,.42)}
-  .unlocked .app .c{opacity:1}
-  .unlocked .app .g{opacity:0}
-  .unlocked .app i{transform:scale(.5);opacity:0}
-  .a1{--s:clamp(54px,5.6vw,120px);--dx:clamp(-560px,-31vw,-150px);--y:.06;--y0:.15;--r:-9deg;--r0:-3deg;--d:0s}
-  .a3{--s:clamp(40px,3.9vw,84px);--dx:clamp(-720px,-39vw,-196px);--y:.31;--y0:.37;--r:7deg;--r0:2deg;--d:.1s}
-  .a5{--s:clamp(46px,4.4vw,96px);--dx:clamp(-520px,-28vw,-140px);--y:.53;--y0:.58;--r:12deg;--r0:4deg;--d:.2s}
-  .a2{--s:clamp(50px,5vw,108px);--dx:clamp(120px,24vw,450px);--y:0;--y0:.17;--r:8deg;--r0:3deg;--d:.05s}
-  .a4{--s:clamp(56px,5.8vw,124px);--dx:clamp(150px,31vw,580px);--y:.36;--y0:.45;--r:-6deg;--r0:-2deg;--d:.15s}
+  /* two over the middle phone, two over the left one, one over the right: uneven on purpose, balanced */
+  .a5{--s:clamp(38px,3.2vw,72px);--cx:calc(-.86 * var(--L));--cy:var(--st);--r0:-3deg;--r:-11deg;--ux:-22px;--uy:calc(-.5 * var(--s) - 16px);--d:.18s}
+  .a3{--s:clamp(44px,3.8vw,86px);--cx:calc(-.5 * var(--mw) - .14 * var(--L));--cy:var(--st);--r0:2deg;--r:7deg;--ux:-10px;--uy:calc(-.5 * var(--s) - 24px);--d:.08s}
+  .a1{--s:clamp(50px,4.4vw,98px);--cx:calc(-.26 * var(--mw));--cy:0px;--r0:-2deg;--r:-8deg;--ux:-14px;--uy:calc(-.5 * var(--s) - 20px);--d:0s}
+  .a2{--s:clamp(46px,4vw,90px);--cx:calc(.22 * var(--mw));--cy:0px;--r0:3deg;--r:9deg;--ux:12px;--uy:calc(-.5 * var(--s) - 26px);--d:.12s}
+  .a4{--s:clamp(44px,3.8vw,86px);--cx:calc(.5 * var(--mw) + .26 * var(--L));--cy:var(--st);--r0:-2deg;--r:-7deg;--ux:20px;--uy:calc(-.5 * var(--s) - 18px);--d:.22s}
 
   /* after the third page the phone says so, the way iOS does: a banner drops in over the top of the screen */
   .ping{position:absolute;z-index:4;left:50%;top:calc(var(--mw) * .148);width:calc(var(--mw) * 1.16);box-sizing:border-box;
@@ -303,11 +306,12 @@
   .fpill > div{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9%}
   .fpill .base{background:#f1f1f1;color:#1b1b1b}
   .fpill .lit{background:#4a4fad;color:#fff;clip-path:inset(calc((1 - var(--f,0)) * 100%) 0 0 0);transition:clip-path .8s var(--rv-ease)}
+  .fpill.drain .lit{transition:clip-path 1.6s cubic-bezier(.45,0,.25,1)}
   .fpill svg{width:52%;height:auto;display:block}
   .fpill b{font:400 2.6cqw/1 var(--sans);letter-spacing:.01em;font-variant-numeric:tabular-nums}
   .fpill.done b{font-weight:500}
   .fan .mid{--w:var(--mw);z-index:2;left:50%;transform:translateX(-50%);--sh:0 30px 60px rgba(0,0,0,.6)}
-  .fan .l,.fan .r{--w:var(--sw);top:clamp(44px,4.2vw,112px)}
+  .fan .l,.fan .r{--w:var(--sw);top:var(--st)}
   .fan .l .glass::after,.fan .r .glass::after{content:"";position:absolute;inset:0;background:rgba(16,16,16,.45)}
   .fan .l{left:calc(50% - var(--L))}
   .fan .r{right:calc(50% - var(--L))}
@@ -444,18 +448,13 @@
 
   /* a phone */
   @media (max-width:860px){
-    .fan{height:min(500px,128vw);overflow:hidden;margin-left:calc(-1 * var(--side));margin-right:calc(-1 * var(--side));--mw:min(232px,60vw);--sw:min(170px,44vw);--L:min(190px,49vw);--fh:min(500px,128vw)}
+    .fan{height:min(500px,128vw);overflow:hidden;margin-left:calc(-1 * var(--side));margin-right:calc(-1 * var(--side));margin-top:84px;--mw:min(232px,60vw);--sw:min(170px,44vw);--L:min(190px,49vw);--st:44px}
     @supports (overflow:clip){.fan{overflow:visible;overflow-x:clip}}
-    .fan .l,.fan .r{top:44px}
-    /* on a phone the apps sit in the middle, between the phones: in front of the side ones, half tucked behind the
-       middle one (more than half still showing), and when they unlock they slide out over the side phones */
-    .apps{z-index:1}
-    .app{left:calc(50% + var(--dx));top:var(--y);--ty:var(--uy);--tx:var(--ux)}
-    .app .g{opacity:.6}
-    .a1{--s:min(50px,13vw);--dx:calc(-.5 * var(--mw) - var(--s) - 14px);--y:96px;--ux:calc(.45 * var(--s) + 14px);--uy:12px}
-    .a3{--s:min(42px,11vw);--dx:calc(-.5 * var(--mw) - var(--s) - 22px);--y:238px;--ux:calc(.45 * var(--s) + 22px);--uy:-10px}
-    .a2{--s:min(48px,12.5vw);--dx:calc(.5 * var(--mw) + 14px);--y:140px;--ux:calc(-.45 * var(--s) - 14px);--uy:10px}
-    .a4{--s:min(42px,11vw);--dx:calc(.5 * var(--mw) + 22px);--y:286px;--ux:calc(-.45 * var(--s) - 22px);--uy:-10px}
+    /* on a phone: two over the middle phone and one over each side phone, close to the middle */
+    .a1{--s:min(46px,12vw);--cx:calc(-.24 * var(--mw));--uy:calc(-.5 * var(--s) - 10px);--ux:-8px}
+    .a2{--s:min(44px,11.5vw);--cx:calc(.22 * var(--mw));--uy:calc(-.5 * var(--s) - 12px);--ux:8px}
+    .a3{--s:min(40px,10.5vw);--cx:calc(-.5 * var(--mw) - .2 * var(--L));--uy:calc(-.5 * var(--s) - 16px);--ux:-6px}
+    .a4{--s:min(40px,10.5vw);--cx:calc(.5 * var(--mw) + .2 * var(--L));--uy:calc(-.5 * var(--s) - 16px);--ux:6px}
     .a5{display:none}
     .ping{width:min(320px,calc(100vw - 40px));font-size:12.5px;top:12px}
     .fan .mid{--sh:0 24px 44px rgba(0,0,0,.55)}
@@ -984,8 +983,10 @@
   const ping = document.createElement('div'); ping.className = 'ping'; ping.setAttribute('aria-hidden', 'true');
   ping.innerHTML = '<span class="appicon"><img src="assets/home/img/icone.webp" alt="" width="256" height="256"></span><div><b>Seus apps foram desbloqueados</b><span>Você leu as 3 páginas de hoje.</span></div><time>agora</time>';
   fan.append(ping);
-  const steps = [[0, 0, '0/3'], [1300, 1 / 3, '1/3'], [2700, 2 / 3, '2/3'], [4100, 1, 'Feito']], LOOP = 10000, RESET = 8800, PING = [4700, 8300];
+  const steps = [[0, 0, '0/3'], [1300, 1 / 3, '1/3'], [2700, 2 / 3, '2/3'], [4100, 1, 'Feito']], LOOP = 12400, RESET = 9000, PING = [4900, 8400];
+  let lastF = 0;
   const setPill = (f, label) => {
+    pill.classList.toggle('drain', f < lastF); lastF = f;
     pill.style.setProperty('--f', f); pill.querySelectorAll('b').forEach(b => b.textContent = label);
     pill.classList.toggle('done', f >= 1); fan.classList.toggle('unlocked', f >= 1);
   };
