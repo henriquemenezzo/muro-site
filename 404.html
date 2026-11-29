@@ -36,8 +36,8 @@
     var m = location.pathname.match(/^\/@([a-z0-9._]{1,30})\/?$/i);
     var ios = /iPhone|iPad|iPod/.test(navigator.userAgent) ||
               (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-    if (m && ios) location.replace('https://apps.apple.com/br/app/id6808436578');
-    else if (m && /Android/i.test(navigator.userAgent)) location.replace('https://play.google.com/store/apps/details?id=com.riklima.muro.android');
+    if (m && ios) location.replace('https://apps.apple.com/br/app/id6808436578' /* ct:site-perfil */);
+    else if (m && /Android/i.test(navigator.userAgent)) location.replace('https://play.google.com/store/apps/details?id=com.riklima.muro.android&referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-perfil' /* ct:site-perfil */);
   })();
 </script>
 <style>
@@ -90,6 +90,7 @@
   html[data-show="missing"] [data-view="missing"]{display:block}
   html[lang="pt-BR"] [lang="en"],html[lang="en"] [lang="pt-BR"]{display:none}
 </style>
+<script src="/assets/site/medir.js" defer></script>
 </head>
 <body>
 <div class="page">
@@ -110,7 +111,7 @@
     <section data-view="reader">
       <h1><span lang="pt-BR"><em data-handle></em> está lendo no Muro</span><span lang="en"><em data-handle></em> is reading on Muro</span></h1>
       <p class="lede"><span lang="pt-BR">Baixe o Muro para seguir e ler junto. Seus apps ficam bloqueados até você ler as páginas do dia.</span><span lang="en">Get Muro to follow along and read together. Your apps stay blocked until you read today’s pages.</span></p>
-      <div class="stores"><a class="store" data-store href="https://apps.apple.com/br/app/id6808436578"><span lang="pt-BR">Baixar na App Store</span><span lang="en">Download on the App Store</span></a><a class="store alt" data-play href="https://play.google.com/store/apps/details?id=com.riklima.muro.android"><span lang="pt-BR">Baixar no Google Play</span><span lang="en">Get it on Google Play</span></a></div>
+      <div class="stores"><a class="store" data-store data-ct="site-perfil" href="https://apps.apple.com/br/app/id6808436578"><span lang="pt-BR">Baixar na App Store</span><span lang="en">Download on the App Store</span></a><a class="store alt" data-play data-ct="site-perfil" href="https://play.google.com/store/apps/details?id=com.riklima.muro.android&amp;referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-perfil"><span lang="pt-BR">Baixar no Google Play</span><span lang="en">Get it on Google Play</span></a></div>
       <p class="aside"><span lang="pt-BR">Já tem o Muro? Abra este link no celular, iPhone ou Android, e o perfil abre no app.</span><span lang="en">Already have Muro? Open this link on your phone, iPhone or Android, and the profile opens in the app.</span></p>
     </section>
 
@@ -118,7 +119,7 @@
     <section data-view="group">
       <h1><span lang="pt-BR">Você foi convidado para um grupo de leitura no Muro</span><span lang="en">You’re invited to a reading group on Muro</span></h1>
       <p class="lede"><span lang="pt-BR">Baixe o Muro e toque no link de novo: o convite abre no app e você entra no grupo. Entrar é grátis.</span><span lang="en">Get Muro, then tap the link again: the invitation opens in the app and you join the group. Joining is free.</span></p>
-      <div class="stores"><a class="store" data-store href="https://apps.apple.com/br/app/id6808436578"><span lang="pt-BR">Baixar na App Store</span><span lang="en">Download on the App Store</span></a><a class="store alt" data-play href="https://play.google.com/store/apps/details?id=com.riklima.muro.android"><span lang="pt-BR">Baixar no Google Play</span><span lang="en">Get it on Google Play</span></a></div>
+      <div class="stores"><a class="store" data-store data-ct="site-grupo" href="https://apps.apple.com/br/app/id6808436578"><span lang="pt-BR">Baixar na App Store</span><span lang="en">Download on the App Store</span></a><a class="store alt" data-play data-ct="site-grupo" href="https://play.google.com/store/apps/details?id=com.riklima.muro.android&amp;referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-grupo"><span lang="pt-BR">Baixar no Google Play</span><span lang="en">Get it on Google Play</span></a></div>
       <p class="aside"><span lang="pt-BR">Já tem o Muro? Abra este link no celular, iPhone ou Android, e o convite abre no app.</span><span lang="en">Already have Muro? Open this link on your phone, iPhone or Android, and the invitation opens in the app.</span></p>
     </section>
 
@@ -146,15 +147,15 @@
   root.setAttribute('data-show', m ? 'reader' : g ? 'group' : 'missing');
   if (g) {
     document.title = root.lang === 'en' ? 'Group invitation · Muro' : 'Convite para um grupo · Muro';
-    if (root.lang === 'en') document.querySelector('[data-view="group"] [data-store]').href = 'https://apps.apple.com/us/app/id6808436578';
+    if (root.lang === 'en') document.querySelectorAll('[data-view="group"] [data-store]').forEach(function (a) { a.href = a.href.replace('/br/app/', '/us/app/'); });
   }
   if (m) {
     var handle = '@' + m[1].toLowerCase();
     document.querySelectorAll('[data-handle]').forEach(function (e) { e.textContent = handle; });
     document.title = handle + ' · Muro';
-    if (root.lang === 'en') document.querySelector('[data-view="reader"] [data-store]').href = 'https://apps.apple.com/us/app/id6808436578';
+    if (root.lang === 'en') document.querySelectorAll('[data-view="reader"] [data-store]').forEach(function (a) { a.href = a.href.replace('/br/app/', '/us/app/'); });
   }
-  if (root.lang === 'en') document.querySelectorAll('[data-play]').forEach(function (e) { e.href = 'https://play.google.com/store/apps/details?id=com.riklima.muro.android&hl=en'; });
+  if (root.lang === 'en') document.querySelectorAll('[data-play]').forEach(function (e) { e.href += '&hl=en'; });
 </script>
 </body>
 </html>

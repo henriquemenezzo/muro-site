@@ -1,0 +1,6 @@
+# muroapp.com.br: tudo liberado, para os buscadores e para os robôs de IA.
+# Os convites (/g/) e as páginas de evento pedem "não indexar" no próprio HTML.
+User-agent: *
+Allow: /
+
+Sitemap: https://muroapp.com.br/sitemap.xml

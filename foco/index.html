@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
 <title>Dezembro sem rolar o feed · Muro</title>
 <!-- The App Store event "Dezembro sem rolar o feed": muroapp.com.br/foco.
      With Muro on the phone, iOS opens Foco in the app (universal link:
@@ -52,6 +53,10 @@
          background:var(--ink);color:var(--ground);font-size:15px;font-weight:500;
          letter-spacing:.01em;text-decoration:none}
   .store:hover{opacity:.88}
+  /* the two stores side by side, the same size; Google Play the quieter one */
+  .stores{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:32px}
+  .stores .store{margin-top:0;flex:1 1 220px;max-width:260px;text-align:center}
+  .store.alt{background:#262626;color:var(--ink)}
   .store:focus-visible,.home:focus-visible,footer a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 
   .aside{margin:28px auto 0;max-width:420px;color:var(--muted);font-size:14px;text-wrap:balance}
@@ -66,6 +71,7 @@
   html[data-show="group"] [data-view="group"]{display:block}
   html[lang="pt-BR"] [lang="en"],html[lang="en"] [lang="pt-BR"]{display:none}
 </style>
+<script src="/assets/site/medir.js" defer></script>
 </head>
 <body>
 <div class="page">
@@ -86,7 +92,7 @@
     <section data-view="group">
       <h1><span lang="pt-BR">Dezembro sem rolar o feed</span><span lang="en">Scroll-Free December</span></h1>
       <p class="lede"><span lang="pt-BR">Escolha Instagram, TikTok e o que mais te distrai. Eles ficam guardados até você ler as páginas do dia. Leu, liberou.</span><span lang="en">Pick Instagram, TikTok and whatever distracts you. They stay away until you read today’s pages. Read, and they’re back.</span></p>
-      <a class="store" data-store href="https://apps.apple.com/br/app/id6808436578"><span lang="pt-BR">Baixar na App Store</span><span lang="en">Download on the App Store</span></a>
+      <div class="stores"><a class="store" data-store data-ct="site-foco" href="https://apps.apple.com/br/app/id6808436578"><span lang="pt-BR">Baixar na App Store</span><span lang="en">Download on the App Store</span></a><a class="store alt" data-play data-ct="site-foco" href="https://play.google.com/store/apps/details?id=com.riklima.muro.android&amp;referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-foco"><span lang="pt-BR">Baixar no Google Play</span><span lang="en">Get it on Google Play</span></a></div>
       <p class="aside"><span lang="pt-BR">Já tem o Muro? Abra este link no iPhone e o Foco abre no app.</span><span lang="en">Already have Muro? Open this link on your iPhone and Focus opens in the app.</span></p>
     </section>
 
@@ -107,7 +113,8 @@
   root.setAttribute('data-show', 'group');
   if (root.lang === 'en') {
     document.title = 'Scroll-Free December · Muro';
-    document.querySelector('[data-store]').href = 'https://apps.apple.com/us/app/id6808436578';
+    document.querySelectorAll('[data-store]').forEach(function (a) { a.href = a.href.replace('/br/app/', '/us/app/'); });
+    document.querySelectorAll('[data-play]').forEach(function (a) { a.href += '&hl=en'; });
   }
 </script>
 </body>
