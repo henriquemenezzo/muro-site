@@ -77,9 +77,14 @@
     d.head.appendChild(s);
     pending.splice(0).forEach(e => dl.push(e));
   };
-  // A "no" after a "yes": the ad cookies already set go away, and the page reloads without Tag Manager.
+  // A "no" after a "yes": each pixel is told with its own consent command (the ChatGPT one clears its cookies itself),
+  // the ad cookies left are deleted, and the page reloads without Tag Manager.
   const forget = () => {
-    d.cookie.split(';').map(c => c.split('=')[0].trim()).filter(n => /^(_ga|_gid|_gcl|_fbp|_fbc|_ttp|_tt_|_uet|_pin|_rdt|_scid|__oai|oai)/.test(n))
+    try { if (w.oaiq) w.oaiq('consent', false); } catch (e) {}
+    try { if (w.fbq) w.fbq('consent', 'revoke'); } catch (e) {}
+    try { if (w.pintrk) w.pintrk('setconsent', false); } catch (e) {}
+    try { if (w.ttq && w.ttq.revokeConsent) w.ttq.revokeConsent(); } catch (e) {}
+    d.cookie.split(';').map(c => c.split('=')[0].trim()).filter(n => /^(_ga|_gid|_gcl|_fbp|_fbc|_ttp|_tt_|_uet|_pin|_epik|_rdt|_scid|__opp|__obr|__oai|oai)/.test(n))
       .forEach(n => { for (const dom of ['', '; domain=' + location.hostname, '; domain=.' + location.hostname.replace(/^www\./, '')]) d.cookie = n + '=; Max-Age=0; path=/' + dom; });
   };
   const choose = v => {
