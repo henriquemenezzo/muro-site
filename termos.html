@@ -580,6 +580,7 @@
   </div>
 </footer>
 <script>
+{
   // One language at a time, the same one the home page is in.
   const root = document.documentElement;
   const fromHash = () => location.hash === '#en' ? 'en' : location.hash === '#pt' ? 'pt-BR' : null;
@@ -588,6 +589,7 @@
   root.lang = fromHash() || saved || 'pt-BR';
   addEventListener('hashchange', () => { const l = fromHash(); if (l) setLang(l); });
   document.querySelector('[data-lang]').addEventListener('click', () => { setLang(root.lang === 'en' ? 'pt-BR' : 'en'); scrollTo(0, 0); });
+}
 </script>
 <script>
   // The section list follows the reading: the current section is the last title above the upper third of the window

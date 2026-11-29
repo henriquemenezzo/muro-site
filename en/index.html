@@ -756,6 +756,8 @@
 </footer>
 
 <script>
+// Everything runs in its own scope: no name here can clash with one an app's built-in browser adds to the page.
+(() => {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   // Phones (and any narrow window): chapters stacked, screens built from pictures, nothing tied to the scroll.
   const stack = matchMedia('(max-width: 860px)').matches;
@@ -862,13 +864,13 @@
   // Low power mode, or an app's web view, can refuse to play even a muted clip. Then the clip comes back as a picture,
   // so nothing ever waits for a tap: on an iPhone (and any Safari) the very same clip, which Safari plays inside an
   // image at full quality; elsewhere, or if that fails, a moving picture of it (asked for only in that case).
-  const webkit = /Apple/.test(navigator.vendor || '');
+  const safariLike = /Apple/.test(navigator.vendor || '');
   const swap = v => {
     if (v._img || !v.dataset.anim) return;
     const img = new Image(); img.alt = ''; img.decoding = 'async';
     const clip = v.currentSrc || v.src;
     img.onerror = () => { img.onerror = null; img.src = v.dataset.anim; };
-    img.src = webkit && clip ? clip : v.dataset.anim;
+    img.src = safariLike && clip ? clip : v.dataset.anim;
     img.style.opacity = v.style.opacity; v.after(img); v._img = img; v.style.display = 'none';
   };
   const play = v => {
@@ -1181,6 +1183,7 @@
   addEventListener('load', relayout);
   // the statement's words start unlit (light() only flips what changed)
   measure(); frame();
+})();
 </script>
 </body>
 </html>
