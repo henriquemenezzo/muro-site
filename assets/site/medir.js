@@ -53,6 +53,12 @@
     const p = a && platform(a);
     if (p) emit(Object.assign({ event: 'Site Store Clicked', platform: p, place: a.dataset.ct || '' }, base()));
   }, true);
+  // A tool on the page (the reading calculator, /assets/site/meta.js) says which sum was done and a range of the answer.
+  // Never the numbers typed in.
+  d.addEventListener('muro:tool', e => {
+    const t = e.detail || {};
+    emit(Object.assign({ event: 'Site Tool Used', tool: t.tool || '', mode: t.mode || '', action: t.action || 'result', result_bucket: t.result_bucket || '' }, base()));
+  });
 
   if (!GTM) return;
 
