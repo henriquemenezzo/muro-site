@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Blog do Muro</title>
+<meta name="description" content="Guias para bloquear redes sociais, fazer o limite de tempo funcionar e ler mais, por quem fez o Muro.">
+<link rel="canonical" href="https://muroapp.com.br/blog/">
+<link rel="alternate" hreflang="pt-BR" href="https://muroapp.com.br/blog/">
+<link rel="alternate" hreflang="en" href="https://muroapp.com.br/en/blog/">
+<link rel="alternate" hreflang="x-default" href="https://muroapp.com.br/blog/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Muro">
+<meta property="og:url" content="https://muroapp.com.br/blog/">
+<meta property="og:title" content="Blog do Muro">
+<meta property="og:description" content="Guias para bloquear redes sociais, fazer o limite de tempo funcionar e ler mais, por quem fez o Muro.">
+<meta property="og:image" content="https://muroapp.com.br/assets/previas/site.png">
+<meta name="theme-color" content="#fafafa">
+<meta name="apple-itunes-app" content="app-id=6808436578">
+<link rel="icon" href="/assets/muro.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+  /* A text page (the blog): the legal pages' look. The title on the night, the text on the paper that comes up over it. */
+  :root{
+    --night:#101010;
+    --card:#1c1c1c;
+    --paper:#fafafa;
+    --ink:#141414;
+    --ink-soft:#616161;
+    --rule:#dcdcdc;
+    --light:#eeeeee;
+    --light-soft:#9b9b9b;
+    --serif:Charter,"Bitstream Charter","Iowan Old Style",Georgia,serif;
+    --sans:"Helvetica Neue",Helvetica,Arial,sans-serif;
+    --side:max(24px,env(safe-area-inset-left),env(safe-area-inset-right));
+    --maxw:clamp(1120px,86vw,2200px);
+    --fs:clamp(17px,1.18vw,26px);
+    --stick:clamp(32px,3vw,64px);
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;background:var(--night);scroll-behavior:smooth}
+  body{margin:0;background:var(--night);color:var(--light);font-family:var(--sans);
+       font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  h1,h2,h3{margin:0;font-family:var(--serif);font-weight:400;text-wrap:balance}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* Article look (3/dez, his references: Every, The New Yorker, The Washington Post): one column in the middle,
+     serif text at magazine size, no side index, nothing popping up. Paper all the way down; the Muro icon small on top. */
+  html,body{background:var(--paper);color:var(--ink)}
+  .bar{display:flex;align-items:center;justify-content:space-between;max-width:calc(1040px + 2 * var(--side));margin:0 auto;padding:clamp(18px,1.8vw,28px) var(--side) 0}
+  .brand{display:flex;text-decoration:none}
+  .brand:focus-visible{outline:2px solid var(--ink);outline-offset:6px;border-radius:24%}
+  .appicon{position:relative;display:block;width:40px;aspect-ratio:1;border-radius:22.5%;box-shadow:0 3px 10px rgba(0,0,0,.16)}
+  .appicon img{width:100%;height:100%;border-radius:inherit}
+  .bar-link{color:var(--ink-soft);font-size:15px;text-decoration:none;padding:10px 0}
+  .bar-link:hover{color:var(--ink)}
+
+  /* title, line and byline flush left on the text's own column (Every, The New Yorker) */
+  .head{max-width:calc(680px + 2 * var(--side));margin:0 auto;padding:clamp(44px,5.5vw,88px) var(--side) 0}
+  h1{font-size:clamp(38px,4.6vw,60px);line-height:1.08;letter-spacing:-.02em;overflow-wrap:break-word;color:var(--ink);text-wrap:balance}
+  h1 em{font-style:italic}
+  .dek{margin:clamp(16px,1.4vw,22px) 0 0;color:#3a3a3a;font-family:var(--serif);font-size:clamp(20px,1.55vw,23px);line-height:1.45;text-wrap:pretty}
+  .byline{margin:clamp(20px,1.8vw,28px) 0 0;color:var(--ink-soft);font-size:14px;letter-spacing:.01em}
+  .byline span{white-space:nowrap}
+  .byline span:not(:last-child)::after{content:" ·\00a0"}
+
+  /* the picture under the title, wider than the text */
+  .cover{max-width:calc(1040px + 2 * var(--side));margin:clamp(32px,3.4vw,52px) auto 0;padding:0 var(--side)}
+  .cover img{width:100%;height:auto;border-radius:14px;background:#232323}
+
+  .paper{background:transparent;color:var(--ink)}
+  .doc{max-width:calc(680px + 2 * var(--side));margin:0 auto;padding:clamp(40px,4vw,60px) var(--side) clamp(72px,7vw,120px)}
+  .toc{display:none}
+
+  .text{font-family:var(--serif);font-size:clamp(19px,1.3vw,20.5px);line-height:1.72;color:#1c1c1c;overflow-wrap:break-word}
+  .text > :first-child{margin-top:0}
+  .text h2{margin:2.1em 0 .6em;font-size:clamp(26px,2.1vw,31px);line-height:1.2;letter-spacing:-.01em;scroll-margin-top:24px}
+  .text h3{margin:1.5em 0 .35em;font-family:var(--sans);font-size:.84em;font-weight:600;line-height:1.35;letter-spacing:.005em}
+  .text p{margin:0 0 1.3em;text-wrap:pretty}
+  .text ul,.text ol{margin:0 0 1.1em;padding-left:1.25em}
+  .text li{margin:0 0 .65em;padding-left:.25em;text-wrap:pretty}
+  .text li::marker{color:var(--ink-soft);font-family:var(--sans);font-size:.85em}
+  .text strong{font-weight:700}
+  .text code{font-family:ui-monospace,Menlo,monospace;font-size:.85em}
+  .text a{color:var(--ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em;text-decoration-color:#9a9a9a;overflow-wrap:anywhere}
+  .text a:hover{text-decoration-color:var(--ink)}
+  .text a:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:3px}
+  .text blockquote{margin:1.4em 0;padding:0 0 0 1em;border-left:2px solid var(--ink);font-size:1.05em;line-height:1.5}
+  .text blockquote p{margin:0}
+  .text hr,.text .rule{border:0}
+  /* tables scroll inside themselves on a narrow phone; the page never does */
+  .table{margin:1.2em 0 1.6em;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .text table{border-collapse:collapse;width:100%;font-size:.88em;line-height:1.45}
+  .text th,.text td{padding:.62em .9em .62em 0;text-align:left;vertical-align:top;border-bottom:1px solid var(--rule)}
+  .text th{font-weight:500;color:var(--ink-soft)}
+  .text td:first-child{white-space:nowrap}
+  .todo{padding:.7em 1em;border-radius:12px;background:#e6e6e6;color:var(--ink-soft);font-size:.86em}
+
+  /* the app, once, on the night: what it does and the two stores, side by side and the same size */
+  .cta{margin:2.2em 0;padding:clamp(26px,2.4vw,36px);border-radius:24px;font-family:var(--sans);background:var(--night);color:var(--light);text-align:center}
+  .cta .pitch{margin:0 auto clamp(20px,1.6vw,36px);max-width:22em;font-family:var(--serif);font-size:clamp(21px,1.6vw,25px);line-height:1.3;letter-spacing:-.01em;text-wrap:balance}
+  .stores{display:inline-grid;grid-template-columns:1fr 1fr;gap:clamp(10px,.7vw,16px)}
+  .store{border-radius:999px;background:var(--light);color:var(--night);text-decoration:none}
+  .text a.store,.text a.store:hover{text-decoration:none}
+  .store:hover{background:#fff}
+  .store:focus-visible{outline:2px solid var(--light);outline-offset:3px}
+  .badge{display:flex;align-items:center;justify-content:center;gap:.62em;padding:.56em 1.25em .56em 1em;white-space:nowrap;font-size:16px}
+  .badge svg{width:1.32em;height:1.32em;flex:none;fill:currentColor}
+  .badge span{display:flex;flex-direction:column;align-items:flex-start;text-align:left}
+  .badge small{font-size:.66em;line-height:1.15;font-weight:400;color:#4a4a4a}
+  .badge b{font-size:1em;line-height:1.15;font-weight:500;letter-spacing:-.01em}
+  .badge.alt{background:#2b2b2b;color:var(--light)}
+  .badge.alt:hover{background:#333}
+  .badge.alt small{color:#9b9b9b}
+
+  footer{background:var(--paper);color:var(--ink-soft);font-size:14px;border-top:1px solid var(--rule);padding:clamp(16px,1.6vw,36px) var(--side) clamp(40px,3.5vw,80px)}
+  footer > div{max-width:1040px;margin:0 auto;display:flex;justify-content:space-between;gap:16px}
+  footer a{display:inline-flex;align-items:center;min-height:44px;color:var(--ink-soft);text-decoration:none}
+  footer a:hover{color:var(--ink)}
+  footer nav{display:flex;column-gap:20px;flex-wrap:wrap}
+  footer a:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:3px}
+
+  /* a phone: one column, no list */
+  @media (max-width:860px){
+    .toc{display:none}
+    .text{margin:0 auto}
+    .stores{grid-template-columns:1fr;width:min(100%,232px)}
+    footer > div{flex-direction:column;gap:0}
+    /* one block per row: the first cell small above, the second the line itself, the rest quieter under it */
+    .table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+    .table.stack table,.table.stack tbody{display:block;font-size:.94em}
+    .table.stack tr{display:block;padding:.85em 0;border-bottom:1px solid var(--rule)}
+    .table.stack tr:first-child{padding-top:0}
+    .table.stack td{display:block;border:0;padding:0;white-space:normal}
+    .table.stack td:first-child{color:var(--ink-soft);font-size:.86em;margin-bottom:.2em}
+    .table.stack td:nth-child(2){font-weight:500}
+    .table.stack td:nth-child(n+3){color:var(--ink-soft)}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+  /* the blog's front page: newest first, picture beside title on a computer, above it on a phone */
+  .posts{list-style:none;max-width:calc(1040px + 2 * var(--side));margin:clamp(36px,4vw,56px) auto clamp(72px,7vw,120px);padding:0 var(--side)}
+  .posts li{border-top:1px solid var(--rule)}
+  .posts a{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,3vw,44px);align-items:center;padding:clamp(24px,2.6vw,36px) 0;color:var(--ink);text-decoration:none}
+  .posts img{width:100%;height:auto;border-radius:10px;background:#232323}
+  .post{display:flex;flex-direction:column;gap:10px}
+  .post-title{font-family:var(--serif);font-size:clamp(24px,2.1vw,32px);line-height:1.15;letter-spacing:-.01em;text-wrap:balance}
+  .posts a:hover .post-title{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.15em}
+  .post-dek{font-family:var(--serif);font-size:18px;line-height:1.5;color:#3a3a3a}
+  .post-date{font-size:14px;color:var(--ink-soft)}
+  .blog .head{max-width:calc(1040px + 2 * var(--side))}
+  @media (max-width:700px){.posts a{grid-template-columns:1fr}}
+
+  /* getting around: "Blog" over the title, previous and next under the article, the way to all of them */
+  .kicker{display:inline-block;margin:0 0 clamp(14px,1.4vw,20px);color:var(--ink-soft);font-size:14px;letter-spacing:.04em;text-transform:uppercase;text-decoration:none}
+  .kicker:hover{color:var(--ink)}
+  .more{max-width:calc(1040px + 2 * var(--side));margin:0 auto clamp(56px,6vw,96px);padding:0 var(--side)}
+  .pns{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2.4vw,32px);border-top:1px solid var(--rule);padding-top:clamp(28px,3vw,40px)}
+  .pn{display:flex;flex-direction:column;gap:8px;color:var(--ink);text-decoration:none}
+  .pn img{width:100%;height:auto;border-radius:10px;background:#232323;margin-bottom:6px}
+  .pn small{color:var(--ink-soft);font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+  .pn span{font-family:var(--serif);font-size:clamp(20px,1.6vw,24px);line-height:1.2;text-wrap:balance}
+  .pn.n{text-align:right}
+  .pn:hover span{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.15em}
+  .all{display:inline-flex;align-items:center;min-height:44px;margin-top:clamp(20px,2vw,28px);color:var(--ink);font-size:15px;text-decoration:underline;text-decoration-color:#9a9a9a;text-underline-offset:.2em}
+  @media (max-width:600px){.pns{grid-template-columns:1fr}.pn.n{text-align:left}}
+  .pns.solo{grid-template-columns:1fr}
+  .pns.solo .pn{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);column-gap:clamp(20px,3vw,44px);align-items:center;text-align:left}
+  .pns.solo .pn img{grid-row:1 / span 2;margin:0}
+  .pns.solo .pn small{align-self:end}
+  .pns.solo .pn span{align-self:start;font-size:clamp(24px,2.1vw,32px)}
+  @media (max-width:600px){.pns.solo .pn{display:flex}}
+</style>
+<script src="/assets/site/medir.js" defer></script>
+</head>
+<body class="blog">
+<header class="bar">
+  <a class="brand" href="/"><span class="appicon"><img src="/assets/home/img/icone.webp" alt="" width="256" height="256"></span><span class="sr">Voltar ao Muro</span></a>
+</header>
+<main>
+  <div class="head">
+    <h1>Blog do Muro</h1>
+    <p class="dek">Como largar o celular e ler mais, por quem fez o Muro.</p>
+  </div>
+  <ol class="posts"><li><a href="/como/bloquear-instagram/"><img src="/assets/site/capas/bloquear-instagram-2.webp" alt="" width="1600" height="1000" loading="lazy"><span class="post"><span class="post-title">Como bloquear o Instagram por um tempo</span><span class="post-dek">Sem apagar a conta e sem desinstalar nada. A ideia é só fazer o dedo parar de abrir o app sozinho.</span><span class="post-date">3 de dezembro de 2026</span></span></a></li><li><a href="/como/tempo-de-uso-nao-funciona/"><img src="/assets/site/capas/tempo-de-uso-3.webp" alt="" width="1600" height="1000" loading="lazy"><span class="post"><span class="post-title">O Tempo de Uso não funciona?</span><span class="post-dek">Quase sempre ele tá funcionando. Só que ele foi feito pra avisar, e a gente espera que ele impeça.</span><span class="post-date">3 de dezembro de 2026</span></span></a></li></ol>
+</main>
+<footer>
+  <div>
+    <a href="/" translate="no">Muro</a>
+    <nav aria-label="Rodapé">
+      <a href="/privacidade.html">Privacidade</a>
+      <a href="/termos.html">Termos de Uso</a>
+      <a href="/en/blog/" hreflang="en" lang="en">English</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

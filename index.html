@@ -577,6 +577,20 @@
   .rv [data-rv-words].on .rv-w{translate:0 0}
   @media (max-width:860px){.rv [data-rv]:not([data-rv=rise]){filter:none}}
   @media (prefers-reduced-motion:reduce){.say .w{transition:none}.note,.pin .glass video{transition:opacity .2s}}
+  .bar{position:relative}
+  .bar-blog{position:absolute;right:var(--side);top:50%;transform:translateY(-50%);padding:10px 0;color:#9b9b9b;font-size:15px;text-decoration:none}
+  .bar-blog:hover{color:#eeeeee}
+  /* 4/dec: the top icon drawn like the real one, its leaves opening in place; titles letter by letter out of a blur */
+  .bar .appicon.drawn{display:grid;place-items:center;background:linear-gradient(180deg,#191919 0%,#0d0d0d 52%,#030303 100%)}
+  .bar .appicon.drawn .splash-mark{width:41.6%}
+  .bar .appicon.drawn{animation:icon-in .9s var(--rv-ease) .05s backwards}
+  .rv-m{overflow:visible}
+  .rv-c{display:inline-block}
+  .rv [data-rv-words] .rv-w{translate:none}
+  .rv [data-rv-words] .rv-c{opacity:0;filter:blur(10px);translate:0 .18em;
+       transition:opacity 1.3s var(--rv-ease) calc(var(--rd,0s) + var(--c) * 22ms),filter 1.3s var(--rv-ease) calc(var(--rd,0s) + var(--c) * 22ms),translate 1.3s var(--rv-ease) calc(var(--rd,0s) + var(--c) * 22ms)}
+  .rv [data-rv-words].on .rv-c{opacity:1;filter:none;translate:0 0}
+  @media (prefers-reduced-motion:reduce){.splash-mark path[class],.bar .appicon.drawn{animation:none}.rv [data-rv-words] .rv-c{opacity:1;filter:none;translate:none;transition:none}}
 </style>
 <script src="/assets/site/medir.js" defer></script>
 </head>
@@ -585,8 +599,10 @@
   <div class="splash-in"><span class="appicon splash-icon"><svg class="splash-mark" viewBox="0 0 26 42" fill="none" aria-hidden="true"><path class="p1" d="M19.2818 0.0157947L0.824219 5.79023C2.26783 12.6302 5.34065 26.3513 6.08308 26.5163C6.8255 26.6813 15.9477 24.8665 20.416 23.9384V0.943829C20.416 0.325054 19.9005 -0.0873241 19.2818 0.0157947Z" fill="#8C8C8C"/><path class="p2" d="M24.0248 4.14023L6.28906 8.26482L15.5694 32.5999L24.3342 33.0124C24.9529 33.0124 25.2622 32.7031 25.2622 31.8781V5.06826C25.2622 4.55269 24.7466 4.03713 24.0248 4.14023Z" fill="#777777"/><path class="p3" d="M19.4875 37.6527L15.9816 36.8277L3.19531 33.1156V7.95557L19.4875 10.3272C20.4155 10.5334 20.4155 11.1521 20.4155 11.6677V36.8277C20.4155 37.5495 20.003 37.6527 19.4875 37.6527Z" fill="#B8B8B8"/><path d="M14.7454 41.8805L0.824919 33.7344C0.103115 33.2188 0 32.7032 0 31.8783V6.40894C0 5.79019 0.721804 5.584 1.44361 5.89337L14.7454 13.7301C15.3641 14.0394 15.6735 14.555 15.7766 15.1737V40.7462C15.7766 41.5711 15.3641 42.2929 14.7454 41.8805Z" fill="#D9D9D9"/></svg></span><span class="splash-word" translate="no">Muro</span></div>
 </div>
 
+<!-- top icon drawn (4/dec) -->
 <header class="bar">
-  <a class="brand" href="./" aria-label="Muro, página inicial"><span class="appicon"><img src="assets/home/img/icone.webp" alt="" width="256" height="256"></span></a>
+  <a class="brand" href="./" aria-label="Muro, página inicial"><span class="appicon drawn"><svg class="splash-mark" viewBox="0 0 26 42" fill="none" aria-hidden="true"><path class="p1" d="M19.2818 0.0157947L0.824219 5.79023C2.26783 12.6302 5.34065 26.3513 6.08308 26.5163C6.8255 26.6813 15.9477 24.8665 20.416 23.9384V0.943829C20.416 0.325054 19.9005 -0.0873241 19.2818 0.0157947Z" fill="#8C8C8C"/><path class="p2" d="M24.0248 4.14023L6.28906 8.26482L15.5694 32.5999L24.3342 33.0124C24.9529 33.0124 25.2622 32.7031 25.2622 31.8781V5.06826C25.2622 4.55269 24.7466 4.03713 24.0248 4.14023Z" fill="#777777"/><path class="p3" d="M19.4875 37.6527L15.9816 36.8277L3.19531 33.1156V7.95557L19.4875 10.3272C20.4155 10.5334 20.4155 11.1521 20.4155 11.6677V36.8277C20.4155 37.5495 20.003 37.6527 19.4875 37.6527Z" fill="#B8B8B8"/><path d="M14.7454 41.8805L0.824919 33.7344C0.103115 33.2188 0 32.7032 0 31.8783V6.40894C0 5.79019 0.721804 5.584 1.44361 5.89337L14.7454 13.7301C15.3641 14.0394 15.6735 14.555 15.7766 15.1737V40.7462C15.7766 41.5711 15.3641 42.2929 14.7454 41.8805Z" fill="#D9D9D9"/></svg></span></a>
+  <a class="bar-blog" href="blog/">Blog</a>
 </header>
 
 <main>
@@ -748,6 +764,7 @@
   <div>
     <span translate="no">Muro</span>
     <nav aria-label="Rodapé">
+      <a href="blog/">Blog</a>
       <a href="privacidade.html">Privacidade</a>
       <a href="termos.html">Termos de Uso</a>
       <a href="excluir-conta.html">Excluir conta</a>
@@ -779,7 +796,7 @@
 
   // Titles come up a word at a time: each word in its own mask, numbered for its delay.
   document.querySelectorAll('[data-rv-words]').forEach(el => {
-    let i = 0;
+    let i = 0, k = 0;
     (function wrap(node) {
       [...node.childNodes].forEach(n => {
         if (n.nodeType === 1) { if (n.tagName !== 'BR') wrap(n); return; }
@@ -788,7 +805,8 @@
           if (!t) return;
           if (!t.trim()) return f.append(t);
           const m = document.createElement('span'); m.className = 'rv-m';
-          const w = document.createElement('span'); w.className = 'rv-w'; w.textContent = t; w.style.setProperty('--i', i++);
+          const w = document.createElement('span'); w.className = 'rv-w'; w.style.setProperty('--i', i++);
+          [...t].forEach(ch => { const c = document.createElement('span'); c.className = 'rv-c'; c.textContent = ch; c.style.setProperty('--c', k++); w.append(c); });
           m.append(w); f.append(m);
         });
         n.replaceWith(f);
@@ -821,7 +839,7 @@
 
   // The opening (not for reduced motion, and only at the top of the page): about 1.5 s, a tap skips it.
   const splash = document.querySelector('#splash');
-  if (!reduce && scrollY < 40) {
+  if (false) { // the opening animation was taken out on 3/dec (he asked); the code stays for now
     document.documentElement.classList.add('splashing', 'splash-bar');
     let done = false;
     const lift = () => {
@@ -841,7 +859,7 @@
     };
     setTimeout(lift, 1900);
     splash.addEventListener('click', lift);
-  } else { splash.remove(); reveals(); }
+  } else { splash.remove(); requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(reveals, 120))); }
 
   // Inertial scroll on wheels and trackpads (touch keeps the phone's own); the store link glides down too.
   // Wheels and trackpads only: touch screens keep their own scrolling, so phones never load it.
