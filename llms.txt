@@ -1,0 +1,33 @@
+# Muro
+
+> Muro is a reading app for iPhone and Android, made in Brazil by Henrique Lima. It blocks the apps you choose (Instagram, TikTok, or the whole social media category) until you read your pages for the day. No timer: read your pages, and the apps come back.
+
+Key facts:
+
+- Platforms: iPhone (App Store) and Android (Google Play), available since November 2026. Languages: Portuguese (Brazil) and English.
+- How the block works: you pick how many pages to read per day and which apps to block. The apps stay closed until today's pages are read. On iPhone the block is Apple's own Screen Time block (Family Controls); on Android Muro uses the permission to see which app is open and to show on top of it.
+- A page only counts once it has been on screen long enough to be read, so flipping through does not unlock anything.
+- Emergency: on Muro's screen you can ask for a 15, 30 or 60 minute break; the apps come back for that long and the reading streak is kept.
+- Books: six public-domain classics come free in the app (among them Machado de Assis's "O Alienista" and Seneca's "On the Shortness of Life"), and you can open your own PDF and EPUB files.
+- Social: free reading groups with a weekly ranking, and a monthly league where readers move up divisions. Reading streak with streak freezes.
+- Privacy: Muro does not see what you do inside other apps. On iPhone it does not even learn which apps you picked; that list stays with Apple.
+- Price: reading is free. Blocking apps is part of Muro Premium: R$ 24,90 per month or R$ 149,90 per year in Brazil, with 3 free days without a card, then a 7-day free trial in the store.
+- Difference from Screen Time / Digital Wellbeing limits: those count minutes and have an "Ignore Limit" button or a timer you can switch off; Muro has no timer and unlocks only by reading.
+
+## Guides (Portuguese)
+
+- [Como bloquear o Instagram por um tempo (iPhone e Android)](https://muroapp.com.br/como/bloquear-instagram/): Como bloquear o Instagram por um tempo sem apagar a conta: o limite do próprio iPhone e do Android, passo a passo, por que ele costuma falhar e um jeito que só libera depois de ler.
+- [O Tempo de Uso do iPhone não funciona? Como tirar o "Ignorar Limite"](https://muroapp.com.br/como/tempo-de-uso-nao-funciona/): Por que o limite do Tempo de Uso do iPhone não bloqueia, o que conferir quando ele nem aparece e como tirar o botão Ignorar Limite. E um jeito de bloquear que só libera quando você lê.
+
+## Guides (English)
+
+- [How to block Instagram for a while (iPhone and Android)](https://muroapp.com.br/en/how/block-instagram/): How to block Instagram for a while without deleting your account: the built-in limits on iPhone and Android, step by step, why they tend to fail, and a way that only unlocks after you read.
+- [iPhone Screen Time not working? How to get rid of "Ignore Limit"](https://muroapp.com.br/en/how/screen-time-not-working/): Why iPhone Screen Time limits don't block, what to check when the limit never shows up, and how to remove the Ignore Limit button. Plus a way to block apps that only unlocks when you read.
+
+## Links
+
+- [Site (Portuguese)](https://muroapp.com.br/)
+- [Site (English)](https://muroapp.com.br/en/)
+- [Blog](https://muroapp.com.br/blog/)
+- [Blog in English](https://muroapp.com.br/en/blog/)
+- [Privacy policy](https://muroapp.com.br/privacidade.html)
