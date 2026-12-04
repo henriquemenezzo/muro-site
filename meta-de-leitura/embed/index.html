@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Calculadora de leitura · Muro</title>
+<link rel="canonical" href="https://muroapp.com.br/meta-de-leitura/">
+<style>
+  html,body{margin:0;background:transparent}
+  body{font-size:17px;-webkit-text-size-adjust:100%}
+  .calc{margin:0}
+  /* The reading calculator (/meta-de-leitura/ and its embed). After Lightyear's and Aave's calculators (Mobbin):
+     the answer big and centred on top, a shelf with one spine per book under it, the controls below, thin and quiet.
+     Neutral greys only (R=G=B), on the blog's paper. Its own colours, so the embed needs nothing else. */
+  .calc{--ink:#141414;--ink-soft:#6b6b6b;--surface:#f0f0f0;--track:#d6d6d6;--on:#ffffff;
+       --serif:Charter,"Bitstream Charter","Iowan Old Style",Georgia,serif;--sans:"Helvetica Neue",Helvetica,Arial,sans-serif;
+       margin:clamp(12px,1.2vw,20px) 0 clamp(44px,4vw,72px);padding:clamp(10px,1vw,14px) clamp(18px,2.2vw,32px) clamp(18px,2vw,28px);
+       border-radius:28px;background:var(--surface);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.4;text-align:left;
+       -webkit-font-smoothing:antialiased}
+  .calc *{box-sizing:border-box}
+  .calc p{margin:0}
+  .calc button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+  .calc button:focus-visible,.calc summary:focus-visible,.calc a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+
+  /* what to work out: two small words on top, the chosen one on white */
+  .calc-tabs{display:flex;justify-content:center;gap:4px;margin:0 auto;padding:4px;width:max-content;max-width:100%;border-radius:999px;background:#e4e4e4}
+  .calc-tabs button{min-height:36px;padding:0 16px;border:0;border-radius:999px;background:transparent;color:var(--ink-soft);font-size:14px;font-weight:500}
+  .calc-tabs button[aria-selected="true"]{background:var(--on);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+
+  /* the answer */
+  .calc-answer{padding:clamp(22px,2.4vw,34px) 0 clamp(18px,1.8vw,26px);text-align:center}
+  .calc-kicker{color:var(--ink-soft);font-size:15px}
+  .calc-big{margin:.06em 0 0;font-family:var(--serif);line-height:.95}
+  .calc-big b{font-weight:400;font-size:clamp(88px,10vw,128px);letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+  .calc-unit{margin-top:.15em !important;font-family:var(--serif);font-size:clamp(22px,1.7vw,26px)}
+  .calc-sub{margin-top:14px !important;color:var(--ink-soft);font-size:14px;text-wrap:balance}
+
+  /* the shelf: one spine per book, grows as the answer grows */
+  .shelf{position:relative;display:flex;align-items:flex-end;justify-content:center;flex-wrap:nowrap;gap:2px;height:46px;margin:20px auto 0;width:fit-content;min-width:140px;max-width:100%;
+       padding-bottom:3px;border-bottom:2px solid var(--ink)}
+  .shelf i{display:block;flex:0 1 9px;min-width:3px;border-radius:1.5px 1.5px 0 0;transform-origin:bottom;animation:spine .28s cubic-bezier(.2,.8,.2,1) both}
+  .shelf[data-more]:not([data-more=""])::after{content:attr(data-more);position:absolute;right:-2px;top:-18px;color:var(--ink-soft);font-size:12px}
+  @keyframes spine{from{transform:scaleY(0);opacity:0}to{transform:none;opacity:1}}
+  @media (prefers-reduced-motion:reduce){.shelf i{animation:none}}
+
+  /* a control: its label and value on one line, the thin slider or the three choices under it */
+  .calc-row{padding:14px 0 6px;border-top:1px solid #e0e0e0}
+  .calc-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:15px}
+  .calc-top label,.calc-top span{color:var(--ink)}
+  .calc-top output{font-family:var(--serif);font-size:22px;line-height:1;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .calc-hint{margin:0 0 8px !important;color:var(--ink-soft);font-size:13px;line-height:1.4}
+  .calc input[type=range]{--p:50%;-webkit-appearance:none;appearance:none;display:block;width:100%;height:40px;margin:0;background:transparent;cursor:pointer;touch-action:pan-y}
+  .calc input[type=range]:focus{outline:none}
+  .calc input[type=range]::-webkit-slider-runnable-track{height:3px;border-radius:2px;background:linear-gradient(to right,var(--ink) var(--p),var(--track) var(--p))}
+  .calc input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;margin-top:-10.5px;border:0;border-radius:50%;background:var(--on);box-shadow:0 1px 4px rgba(0,0,0,.28),0 0 0 .5px rgba(0,0,0,.12)}
+  .calc input[type=range]::-moz-range-track{height:3px;border-radius:2px;background:var(--track)}
+  .calc input[type=range]::-moz-range-progress{height:3px;border-radius:2px;background:var(--ink)}
+  .calc input[type=range]::-moz-range-thumb{width:24px;height:24px;border:0;border-radius:50%;background:var(--on);box-shadow:0 1px 4px rgba(0,0,0,.28)}
+  .calc input[type=range]:focus-visible::-webkit-slider-thumb{outline:2px solid var(--ink);outline-offset:2px}
+
+  .calc .seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin:10px 0 8px;padding:4px;border-radius:14px;background:#e4e4e4}
+  .calc .seg button{min-height:40px;padding:0 6px;border:0;border-radius:10px;background:transparent;color:var(--ink-soft);font-size:15px;font-weight:500;font-variant-numeric:tabular-nums}
+  .calc .seg button[aria-pressed="true"]{background:var(--on);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+
+  /* what the sum assumes, and where to change it */
+  .calc-conta{border-top:1px solid #e0e0e0}
+  .calc-conta summary{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:48px;cursor:pointer;list-style:none;color:var(--ink-soft);font-size:14px}
+  .calc-conta summary::-webkit-details-marker{display:none}
+  .calc-conta summary b{flex:none;font-weight:500;color:var(--ink)}
+  .calc-conta[open] summary b{color:var(--ink-soft)}
+
+  /* sharing: on a phone the system sheet with the picture first, then each network by name, all the same height */
+  .calc-share{display:flex;flex-direction:column;gap:8px;padding-top:14px;border-top:1px solid #e0e0e0}
+  .calc-share:empty{display:none}
+  .calc-share button{min-height:44px;border:0;border-radius:999px;font-size:15px;font-weight:500}
+  .calc-share .share-main button{width:100%;background:var(--ink);color:#fafafa}
+  .calc-share .share-nets{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+  .calc-share .share-nets button{padding:0 4px;font-size:14px;background:#e4e4e4;color:var(--ink);white-space:nowrap}
+  .calc-share .share-nets button:hover{background:#dadada}
+  .calc-share .share-link{text-align:center}
+  .calc-share .share-link button{min-height:40px;padding:0 4px;background:none;font-size:14px;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.22em}
+  .calc-credit{margin-top:8px !important;text-align:center;color:var(--ink-soft);font-size:13px}
+  .calc-credit a{color:var(--ink);text-underline-offset:.22em}
+
+  /* the embed code, on the paper */
+  .snippet{margin:1.2em 0 1.6em}
+  .snippet pre{margin:0;padding:1em 1.1em;border-radius:16px;background:#e6e6e6;overflow-x:auto;-webkit-overflow-scrolling:touch;
+       font:.8em/1.55 ui-monospace,Menlo,monospace;white-space:pre}
+  .snippet button{display:inline-flex;align-items:center;min-height:44px;margin-top:.6em;padding:.5em 1.2em;border:0;border-radius:999px;
+       background:var(--ink,#141414);color:var(--paper,#f4f4f4);font:500 .9em/1.2 "Helvetica Neue",Helvetica,Arial,sans-serif;cursor:pointer}
+  .snippet button:focus-visible{outline:2px solid var(--ink,#141414);outline-offset:3px}
+</style>
+<script src="/assets/site/meta.js" defer></script>
+</head>
+<body>
+<section class="calc" data-calc data-embed aria-label="Calculadora de leitura">
+  <div class="calc-tabs" role="tablist" aria-label="O que calcular">
+    <button type="button" role="tab" id="calc-t1" data-mode="screen_time" aria-controls="calc-p1" aria-selected="true">Tempo de tela</button>
+    <button type="button" role="tab" id="calc-t2" data-mode="goal" aria-controls="calc-p2" aria-selected="false" tabindex="-1">Meta de 2027</button>
+  </div>
+  <div class="calc-panel" id="calc-p1" role="tabpanel" aria-labelledby="calc-t1">
+    <div class="calc-answer" aria-live="polite">
+      <p class="calc-kicker">Você leria</p>
+      <p class="calc-big"><b data-out="books">131</b></p>
+      <p class="calc-unit" data-out="books-unit">livros por ano</p>
+      <div class="shelf" data-shelf="tela" role="img" aria-label="131 livros"></div>
+      <p class="calc-sub" data-out="tela-sub">Lendo nas suas 3 h por dia nas redes. No ano, elas somam 46 dias inteiros.</p>
+    </div>
+    <div class="calc-row">
+      <div class="calc-top"><label for="calc-social">Suas horas por dia nas redes</label><output for="calc-social" data-out="social">3 h</output></div>
+      <input type="range" id="calc-social" data-in="social" min="15" max="720" step="15" value="180" aria-describedby="calc-social-hint">
+      <p class="calc-hint" id="calc-social-hint">Está em Ajustes › Tempo de Uso, no iPhone, ou em Bem-estar digital, no Android.</p>
+    </div>
+  </div>
+  <div class="calc-panel" id="calc-p2" role="tabpanel" aria-labelledby="calc-t2" hidden>
+    <div class="calc-answer" aria-live="polite">
+      <p class="calc-kicker">Você precisa de</p>
+      <p class="calc-big"><b data-out="ppd">9</b></p>
+      <p class="calc-unit" data-out="ppd-unit">páginas por dia</p>
+      <div class="shelf" data-shelf="meta" role="img" aria-label="12 livros"></div>
+      <p class="calc-sub" data-out="meta-sub">Uns 18 min por dia, no seu ritmo.</p>
+    </div>
+    <div class="calc-row">
+      <div class="calc-top"><label for="calc-goal">Livros em 2027</label><output for="calc-goal" data-out="goal">12</output></div>
+      <input type="range" id="calc-goal" data-in="goal" min="1" max="60" step="1" value="12">
+    </div>
+  </div>
+  <details class="calc-conta">
+    <summary><span data-out="conta">Livros de 250 páginas, a 30 páginas por hora</span><b>Mudar</b></summary>
+    <div class="calc-row">
+      <p class="calc-top"><span>Páginas por livro</span></p>
+      <div class="seg" role="group" aria-label="Páginas por livro" data-pick="pages"><button type="button" data-v="150" aria-pressed="false">150</button><button type="button" data-v="250" aria-pressed="false">250</button><button type="button" data-v="400" aria-pressed="false">400</button></div>
+    </div>
+    <div class="calc-row">
+      <p class="calc-top"><span>Seu ritmo, em páginas por hora</span></p>
+      <div class="seg" role="group" aria-label="Páginas por hora" data-pick="pace"><button type="button" data-v="20" aria-pressed="false">20</button><button type="button" data-v="30" aria-pressed="false">30</button><button type="button" data-v="45" aria-pressed="false">45</button></div>
+      <p class="calc-hint">Leia 10 minutos e conte as páginas. Vezes 6 é o seu ritmo.</p>
+    </div>
+  </details>
+  <p class="calc-share" data-share></p>
+  <p class="calc-credit"><a data-credit href="https://muroapp.com.br/meta-de-leitura/" target="_blank" rel="noopener">Calculadora de leitura do Muro</a></p>
+</section>
+</body>
+</html>
