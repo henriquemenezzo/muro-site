@@ -55,6 +55,10 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://muroapp.com.br/como/trocar-o-celular-por-livros/"/>
   </url>
   <url>
+    <loc>https://muroapp.com.br/como/voltar-a-ler/</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
     <loc>https://muroapp.com.br/desafio-de-leitura/</loc>
     <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://muroapp.com.br/desafio-de-leitura/"/>
@@ -112,6 +116,10 @@
     <lastmod>2026-12-04</lastmod>
   </url>
   <url>
+    <loc>https://muroapp.com.br/quantas-paginas-por-hora/</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
     <loc>https://muroapp.com.br/como/tempo-de-uso-nao-funciona/</loc>
     <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://muroapp.com.br/como/tempo-de-uso-nao-funciona/"/>
@@ -120,7 +128,7 @@
   </url>
   <url>
     <loc>https://muroapp.com.br/blog/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://muroapp.com.br/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://muroapp.com.br/en/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://muroapp.com.br/blog/"/>
