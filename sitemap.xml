@@ -40,6 +40,21 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://muroapp.com.br/como/bloquear-tiktok/"/>
   </url>
   <url>
+    <loc>https://muroapp.com.br/como/criar-habito-de-leitura/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://muroapp.com.br/como/parar-de-mexer-no-celular/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://muroapp.com.br/como/trocar-o-celular-por-livros/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://muroapp.com.br/como/trocar-o-celular-por-livros/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://muroapp.com.br/en/how/read-instead-of-scrolling/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://muroapp.com.br/como/trocar-o-celular-por-livros/"/>
+  </url>
+  <url>
     <loc>https://muroapp.com.br/desafio-de-leitura/</loc>
     <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://muroapp.com.br/desafio-de-leitura/"/>
@@ -68,6 +83,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://muroapp.com.br/como/bloquear-tiktok/"/>
   </url>
   <url>
+    <loc>https://muroapp.com.br/en/how/read-instead-of-scrolling/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://muroapp.com.br/como/trocar-o-celular-por-livros/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://muroapp.com.br/en/how/read-instead-of-scrolling/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://muroapp.com.br/como/trocar-o-celular-por-livros/"/>
+  </url>
+  <url>
     <loc>https://muroapp.com.br/en/reading-challenge/</loc>
     <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://muroapp.com.br/desafio-de-leitura/"/>
@@ -82,6 +104,10 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://muroapp.com.br/como/tempo-de-uso-nao-funciona/"/>
   </url>
   <url>
+    <loc>https://muroapp.com.br/livros/classicos-gratis/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
     <loc>https://muroapp.com.br/meta-de-leitura/</loc>
     <lastmod>2026-12-04</lastmod>
   </url>
@@ -94,14 +120,14 @@
   </url>
   <url>
     <loc>https://muroapp.com.br/blog/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://muroapp.com.br/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://muroapp.com.br/en/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://muroapp.com.br/blog/"/>
   </url>
   <url>
     <loc>https://muroapp.com.br/en/blog/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://muroapp.com.br/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://muroapp.com.br/en/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://muroapp.com.br/blog/"/>
