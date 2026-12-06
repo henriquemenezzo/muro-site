@@ -49,3 +49,4 @@ Key facts:
 - [Blog](https://muroapp.com.br/blog/)
 - [Blog in English](https://muroapp.com.br/en/blog/)
 - [Privacy policy](https://muroapp.com.br/privacidade.html)
+- [Sobre o Muro: o app que bloqueia as redes até você ler](https://muroapp.com.br/sobre/)

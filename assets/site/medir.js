@@ -3,6 +3,9 @@
 (() => {
   const GTM = '', PT = '';
   const w = window, d = document, root = d.documentElement;
+  // Cloudflare Web Analytics: visits and where they came from (Google, ChatGPT, Perplexity…), with no cookies and nothing per person
+  try { if (location.hostname === muroapp.com.br) { const cf = d.createElement(script); cf.defer = true; cf.src = https://static.cloudflareinsights.com/beacon.min.js;
+    cf.setAttribute(data-cf-beacon, {token: c0cc94cc85ee43bcbd57cdb216f5f5c7}); d.head.appendChild(cf); } } catch (e) {}
   const dl = w.dataLayer = w.dataLayer || [];
   function gtag() { dl.push(arguments); }
   // Google's consent mode: every kind of storage stays off until the reader says yes.
