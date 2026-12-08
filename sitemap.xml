@@ -107,6 +107,27 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://muroapp.com.br/como/bloquear-tiktok/"/>
   </url>
   <url>
+    <loc>https://muroapp.com.br/en/books/moby-dick/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://muroapp.com.br/livros/moby-dick/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://muroapp.com.br/en/books/moby-dick/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://muroapp.com.br/livros/moby-dick/"/>
+  </url>
+  <url>
+    <loc>https://muroapp.com.br/en/books/pride-and-prejudice/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://muroapp.com.br/livros/orgulho-e-preconceito/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://muroapp.com.br/en/books/pride-and-prejudice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://muroapp.com.br/livros/orgulho-e-preconceito/"/>
+  </url>
+  <url>
+    <loc>https://muroapp.com.br/en/books/the-metamorphosis/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://muroapp.com.br/livros/a-metamorfose/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://muroapp.com.br/en/books/the-metamorphosis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://muroapp.com.br/livros/a-metamorfose/"/>
+  </url>
+  <url>
     <loc>https://muroapp.com.br/en/how/read-instead-of-scrolling/</loc>
     <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://muroapp.com.br/como/trocar-o-celular-por-livros/"/>
@@ -132,6 +153,13 @@
     <lastmod>2026-12-06</lastmod>
   </url>
   <url>
+    <loc>https://muroapp.com.br/livros/a-metamorfose/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://muroapp.com.br/livros/a-metamorfose/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://muroapp.com.br/en/books/the-metamorphosis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://muroapp.com.br/livros/a-metamorfose/"/>
+  </url>
+  <url>
     <loc>https://muroapp.com.br/livros/classicos-gratis/</loc>
     <lastmod>2026-12-05</lastmod>
   </url>
@@ -148,12 +176,26 @@
     <lastmod>2026-12-06</lastmod>
   </url>
   <url>
+    <loc>https://muroapp.com.br/livros/moby-dick/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://muroapp.com.br/livros/moby-dick/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://muroapp.com.br/en/books/moby-dick/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://muroapp.com.br/livros/moby-dick/"/>
+  </url>
+  <url>
     <loc>https://muroapp.com.br/livros/o-alienista/</loc>
     <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://muroapp.com.br/livros/o-cortico/</loc>
     <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://muroapp.com.br/livros/orgulho-e-preconceito/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://muroapp.com.br/livros/orgulho-e-preconceito/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://muroapp.com.br/en/books/pride-and-prejudice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://muroapp.com.br/livros/orgulho-e-preconceito/"/>
   </url>
   <url>
     <loc>https://muroapp.com.br/livros/quincas-borba/</loc>
@@ -180,14 +222,14 @@
   </url>
   <url>
     <loc>https://muroapp.com.br/blog/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://muroapp.com.br/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://muroapp.com.br/en/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://muroapp.com.br/blog/"/>
   </url>
   <url>
     <loc>https://muroapp.com.br/en/blog/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://muroapp.com.br/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://muroapp.com.br/en/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://muroapp.com.br/blog/"/>
