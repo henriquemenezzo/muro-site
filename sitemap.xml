@@ -26,8 +26,16 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://muroapp.com.br/como/bloquear-redes-para-estudar/"/>
   </url>
   <url>
+    <loc>https://muroapp.com.br/como/app-para-nao-mexer-no-celular/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
     <loc>https://muroapp.com.br/como/bloquear-apps-android/</loc>
     <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://muroapp.com.br/como/bloquear-apps-iphone/</loc>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://muroapp.com.br/como/bloquear-instagram/</loc>
@@ -35,6 +43,10 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://muroapp.com.br/como/bloquear-instagram/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://muroapp.com.br/en/how/block-instagram/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://muroapp.com.br/como/bloquear-instagram/"/>
+  </url>
+  <url>
+    <loc>https://muroapp.com.br/como/bloquear-redes-sociais-a-noite/</loc>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://muroapp.com.br/como/bloquear-tiktok/</loc>
@@ -62,6 +74,10 @@
   <url>
     <loc>https://muroapp.com.br/como/parar-de-mexer-no-celular/</loc>
     <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://muroapp.com.br/como/parar-de-usar-o-tiktok/</loc>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://muroapp.com.br/como/trocar-o-celular-por-livros/</loc>
@@ -238,7 +254,7 @@
   </url>
   <url>
     <loc>https://muroapp.com.br/blog/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://muroapp.com.br/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://muroapp.com.br/en/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://muroapp.com.br/blog/"/>
