@@ -6,9 +6,9 @@ title: "How long does it take to read The Metamorphosis by Kafka?"
 description: "The Metamorphosis by Franz Kafka is about 22,000 words in English: an hour and a half of straight reading, around 2h40 with breaks, or about 10 days at 15 minutes a day. What it's about and where to read it free."
 publicado: 2026-12-08
 estado: aprovado
-capa: livro2-metamorfose.webp
-capa_alt: "The Metamorphosis cover, black and white with Franz Kafka's portrait."
-og: livro2-metamorfose-og.jpg
+capa: v3-en-metamorfose.webp
+capa_alt: "Cover: "How long does it take to read The Metamorphosis?", with the title on the left and the image on the right."
+og: v3-en-metamorfose-og.jpg
 campanha: site-en-metamorphosis
 schema: livro
 livro_nome: The Metamorphosis

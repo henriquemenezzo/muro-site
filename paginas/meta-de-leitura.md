@@ -5,9 +5,9 @@ title: "Calculadora de leitura: quantos livros cabem no seu ano"
 description: "Calculadora grátis: quantos livros por ano caberiam no seu tempo nas redes, e quantas páginas por dia pede a sua meta de 2027."
 publicado: 2026-12-04
 estado: aprovado
-capa: meta-de-leitura-2.webp
-capa_alt: "\"3 h por dia\" em letras grandes e, embaixo, uma estante com 131 lombadas de livro, que começa no ícone do Instagram."
-og: meta-de-leitura-2-og.jpg
+capa: v3-meta-leitura.webp
+capa_alt: "Capa: "Quantos livros cabem no seu ano", com o título à esquerda e a imagem à direita."
+og: v3-meta-leitura-og.jpg
 campanha: site-meta-de-leitura
 ---
 

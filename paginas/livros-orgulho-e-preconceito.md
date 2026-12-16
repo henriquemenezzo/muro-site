@@ -6,9 +6,9 @@ title: "Orgulho e Preconceito: quanto tempo leva pra ler e do que trata"
 description: "Orgulho e Preconceito, de Jane Austen, tem cerca de 122 mil palavras: umas 8h30 lendo direto, umas 15 horas com pausas, ou um mês com 30 minutos por dia. Do que trata, personagens e onde ler o original de graça."
 publicado: 2026-12-08
 estado: aprovado
-capa: livro2-orgulho.webp
-capa_alt: "Capa de Orgulho e Preconceito, de Jane Austen, em preto e branco com o retrato da autora."
-og: livro2-orgulho-og.jpg
+capa: v3-l-orgulho.webp
+capa_alt: "Capa: "Orgulho e Preconceito", com o título à esquerda e a imagem à direita."
+og: v3-l-orgulho-og.jpg
 campanha: site-orgulho-e-preconceito
 schema: livro
 livro_nome: Orgulho e Preconceito

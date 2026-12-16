@@ -6,9 +6,9 @@ title: "How long does it take to read Pride and Prejudice?"
 description: "Pride and Prejudice by Jane Austen is about 122,000 words: around 8.5 hours of straight reading, about 15 with breaks, or a month at 30 minutes a day. What it's about, the characters, and where to read it free."
 publicado: 2026-12-08
 estado: aprovado
-capa: livro2-orgulho.webp
-capa_alt: "Pride and Prejudice cover, black and white with Jane Austen's portrait."
-og: livro2-orgulho-og.jpg
+capa: v3-en-orgulho.webp
+capa_alt: "Cover: "How long does it take to read Pride and Prejudice?", with the title on the left and the image on the right."
+og: v3-en-orgulho-og.jpg
 campanha: site-en-pride-and-prejudice
 schema: livro
 livro_nome: Pride and Prejudice

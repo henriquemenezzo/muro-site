@@ -6,9 +6,9 @@ title: "How to block social media while you study (iPhone and Android)"
 description: "How to block Instagram, TikTok and the rest while you study: iPhone Downtime, Android Focus mode, step by step, and an app that only unlocks after you read."
 publicado: 2026-12-04
 estado: aprovado
-capa: study.webp
-capa_alt: "Two iPhones: Muro choosing the social apps to keep away, and today's reading done."
-og: study-og.jpg
+capa: v3-en-study.webp
+capa_alt: "Cover: "How to block social media while you study", with the title on the left and the image on the right."
+og: v3-en-study-og.jpg
 campanha: site-en-how-block-social-media-to-study
 howto: on-iphone-with-downtime, on-android-with-focus-mode
 ---

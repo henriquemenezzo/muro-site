@@ -5,10 +5,10 @@ title: "Como ler antes de dormir em vez de mexer no celular"
 description: "Como trocar o celular por um livro antes de dormir: o que ler à noite, papel ou tela, quanto tempo, como tirar o celular da cama e um jeito de as redes só abrirem depois das páginas do dia."
 publicado: 2026-12-12
 estado: aprovado
+capa: v3-dormir.webp
+capa_alt: "Capa: "Como ler antes de dormir em vez de mexer no celular", com o título à esquerda e a imagem à direita."
+og: v3-dormir-og.jpg
 campanha: site-ler-antes-de-dormir
-capa: noite-bloqueio.webp
-capa_alt: "Os ícones do Instagram, do TikTok e do YouTube sobre um fundo azul-noite."
-og: noite-bloqueio-og.jpg
 ---
 
 # Como ler antes de dormir em vez de mexer no celular

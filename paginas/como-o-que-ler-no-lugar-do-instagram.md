@@ -5,10 +5,10 @@ title: "O que ler quando der vontade de abrir o Instagram"
 description: "Textos curtos pra ler nos minutos em que você abriria o Instagram: contos, crônicas, poemas e capítulos que cabem em 5 a 10 minutos, todos de graça, e como deixar eles mais perto que o feed."
 publicado: 2026-12-12
 estado: aprovado
+capa: v3-no-lugar-instagram.webp
+capa_alt: "Capa: "O que ler quando der vontade de abrir o Instagram", com o título à esquerda e a imagem à direita."
+og: v3-no-lugar-instagram-og.jpg
 campanha: site-ler-no-lugar-do-instagram
-capa: ponte-instagram.webp
-capa_alt: "Uma seta do ícone do Instagram para o ícone do Muro."
-og: ponte-instagram-og.jpg
 ---
 
 # O que ler quando der vontade de abrir o Instagram

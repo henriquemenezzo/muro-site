@@ -5,10 +5,10 @@ title: "Muro ou Opal: qual app escolher pra bloquear as redes sociais?"
 description: "A diferença entre o Opal e o Muro: um bloqueia por horário e sessão de foco, o outro só libera os apps depois de você ler. Como cada um funciona, em que língua, quanto custa e pra quem serve cada um."
 publicado: 2026-12-08
 estado: aprovado
+capa: v3-c-opal.webp
+capa_alt: "Capa: "Muro ou Opal?", com o título à esquerda e a imagem à direita."
+og: v3-c-opal-og.jpg
 campanha: site-muro-vs-opal
-capa: comp-opal.webp
-capa_alt: "Os ícones do Muro e do Opal lado a lado."
-og: comp-opal-og.jpg
 ---
 
 # Muro ou Opal?

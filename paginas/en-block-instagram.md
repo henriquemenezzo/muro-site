@@ -6,9 +6,9 @@ title: "How to block Instagram for a while (iPhone and Android)"
 description: "How to block Instagram for a while without deleting your account: the built-in limits on iPhone and Android, step by step, why they tend to fail, and a way that only unlocks after you read."
 publicado: 2026-12-03
 estado: aprovado
-capa: block-instagram-2.webp
-capa_alt: "Two Muro screens: choosing the apps to keep away until you read, and today's reading done."
-og: block-instagram-2-og.jpg
+capa: v3-en-instagram.webp
+capa_alt: "Cover: "How to block Instagram for a while", with the title on the left and the image on the right."
+og: v3-en-instagram-og.jpg
 howto: on-iphone-with-screen-time, on-android-with-digital-wellbeing, with-muro-instagram-comes-back-when-you-read
 campanha: site-en-how-block-instagram
 ---

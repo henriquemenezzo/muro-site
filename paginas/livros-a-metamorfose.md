@@ -6,9 +6,9 @@ title: "A Metamorfose, de Kafka: quanto tempo leva pra ler e do que trata"
 description: "A Metamorfose, de Franz Kafka, tem cerca de 22 mil palavras: uma hora e meia lendo direto, umas 2h40 com pausas, ou uns 10 dias com 15 minutos por dia. Do que trata, por que ainda incomoda e onde ler."
 publicado: 2026-12-08
 estado: aprovado
-capa: livro2-metamorfose.webp
-capa_alt: "Capa de A Metamorfose, de Franz Kafka, em preto e branco com o retrato do autor."
-og: livro2-metamorfose-og.jpg
+capa: v3-l-metamorfose.webp
+capa_alt: "Capa: "A Metamorfose", com o título à esquerda e a imagem à direita."
+og: v3-l-metamorfose-og.jpg
 campanha: site-a-metamorfose
 schema: livro
 livro_nome: A Metamorfose

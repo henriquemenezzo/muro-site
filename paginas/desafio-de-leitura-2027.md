@@ -6,9 +6,9 @@ title: "Desafio de leitura 2027: 12 temas, um livro por mês"
 description: "Um tema por mês pra ler 12 livros em 2027: a lista completa, quantas páginas por dia isso pede (9) e como não largar o desafio em fevereiro."
 publicado: 2026-12-04
 estado: aprovado
-capa: desafio-de-leitura.webp
-capa_alt: "Dois iPhones com o Muro: a estante de clássicos grátis e o calendário de dias seguidos lendo."
-og: desafio-de-leitura-og.jpg
+capa: v3-desafio.webp
+capa_alt: "Capa: "Desafio de leitura 2027", com o título à esquerda e a imagem à direita."
+og: v3-desafio-og.jpg
 campanha: site-desafio-de-leitura
 howto: como-funciona
 ---

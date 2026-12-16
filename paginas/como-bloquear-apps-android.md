@@ -5,11 +5,11 @@ title: "Como bloquear apps no Android (sem apagar nada)"
 description: "Como bloquear apps no Android por um tempo: Timer do app, Modo foco e Modo hora de dormir do Bem-estar digital, o caminho na Samsung, passo a passo, e um jeito que só libera depois de ler."
 publicado: 2026-12-08
 estado: aprovado
+capa: v3-android.webp
+capa_alt: "Capa: "Como bloquear apps no Android", com o título à esquerda e a imagem à direita."
+og: v3-android-og.jpg
 campanha: site-como-bloquear-apps-android
 howto: com-o-timer-do-app, com-o-modo-foco
-capa: android-bloqueio.webp
-capa_alt: "Os ícones do Bem-estar digital do Android e do Muro lado a lado."
-og: android-bloqueio-og.jpg
 ---
 
 # Como bloquear apps no Android

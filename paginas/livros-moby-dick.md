@@ -6,9 +6,9 @@ title: "Moby Dick: quanto tempo leva pra ler, do que trata e como não desistir"
 description: "Moby Dick, de Herman Melville, tem cerca de 208 mil palavras: umas 14h30 lendo direto, mais de 25 horas com pausas, ou 3 meses com 20 minutos por dia. Do que trata, os capítulos que dá pra ler rápido e onde ler o original de graça."
 publicado: 2026-12-08
 estado: aprovado
-capa: livro2-moby-dick.webp
-capa_alt: "Capa de Moby Dick, de Herman Melville, em preto e branco com o retrato do autor."
-og: livro2-moby-dick-og.jpg
+capa: v3-l-moby.webp
+capa_alt: "Capa: "Moby Dick", com o título à esquerda e a imagem à direita."
+og: v3-l-moby-og.jpg
 campanha: site-moby-dick
 schema: livro
 livro_nome: Moby Dick

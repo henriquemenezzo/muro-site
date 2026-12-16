@@ -5,9 +5,9 @@ title: "Quincas Borba: quanto tempo leva pra ler, do que trata e onde ler gráti
 description: "Quincas Borba, de Machado de Assis, tem cerca de 75 mil palavras: umas 5h15 lendo direto, umas 10 horas com pausas. Do que trata, personagens, o \"ao vencedor, as batatas\" e onde ler de graça."
 publicado: 2026-12-06
 estado: aprovado
-capa: livro2-quincas-borba.webp
-capa_alt: "Capa ilustrada de Quincas Borba, de Machado de Assis, da Coleção Muro."
-og: livro2-quincas-borba-og.jpg
+capa: v3-l-quincas.webp
+capa_alt: "Capa: "Quincas Borba", com o título à esquerda e a imagem à direita."
+og: v3-l-quincas-og.jpg
 campanha: site-quincas-borba
 schema: livro
 livro_nome: Quincas Borba

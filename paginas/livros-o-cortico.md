@@ -5,9 +5,9 @@ title: "O Cortiço: quanto tempo leva pra ler, do que trata e onde ler grátis"
 description: "O Cortiço, de Aluísio Azevedo, tem cerca de 79 mil palavras: umas 5h30 lendo direto, umas 10 horas com pausas. Do que trata, personagens, por que o cortiço é o personagem principal e onde ler de graça."
 publicado: 2026-12-07
 estado: aprovado
-capa: livro2-o-cortico.webp
-capa_alt: "Capa ilustrada de O Cortiço, de Aluísio Azevedo, da Coleção Muro."
-og: livro2-o-cortico-og.jpg
+capa: v3-l-cortico.webp
+capa_alt: "Capa: "O Cortiço", com o título à esquerda e a imagem à direita."
+og: v3-l-cortico-og.jpg
 campanha: site-o-cortico
 schema: livro
 livro_nome: O Cortiço

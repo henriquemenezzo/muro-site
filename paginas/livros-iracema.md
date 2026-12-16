@@ -5,9 +5,9 @@ title: "Iracema: quanto tempo leva pra ler, do que trata e onde ler grátis"
 description: "Iracema, de José de Alencar, tem cerca de 22 mil palavras: uma hora e meia lendo direto, umas 2h40 com pausas, ou 11 dias com 15 minutos por dia. Do que trata, personagens, o anagrama de América e onde ler de graça."
 publicado: 2026-12-07
 estado: aprovado
-capa: livro2-iracema.webp
-capa_alt: "Capa ilustrada de Iracema, de José de Alencar, da Coleção Muro."
-og: livro2-iracema-og.jpg
+capa: v3-l-iracema.webp
+capa_alt: "Capa: "Iracema", com o título à esquerda e a imagem à direita."
+og: v3-l-iracema-og.jpg
 campanha: site-iracema
 schema: livro
 livro_nome: Iracema

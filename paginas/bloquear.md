@@ -5,10 +5,10 @@ title: "Bloquear redes sociais e apps no celular: todos os guias"
 description: "Todos os guias do Muro pra bloquear Instagram, TikTok, YouTube e outros apps no iPhone e no Android: passo a passo, por que os limites falham, comparação de apps de bloqueio e um jeito que só libera depois de ler."
 publicado: 2026-12-10
 estado: aprovado
+capa: v3-bloquear.webp
+capa_alt: "Capa: "Bloquear redes sociais e apps no celular", com o título à esquerda e a imagem à direita."
+og: v3-bloquear-og.jpg
 campanha: site-bloquear-hub
-capa: hub-bloquear.webp
-capa_alt: "Os ícones do Instagram, TikTok, YouTube e Muro lado a lado."
-og: hub-bloquear-og.jpg
 ---
 
 # Bloquear redes sociais e apps no celular

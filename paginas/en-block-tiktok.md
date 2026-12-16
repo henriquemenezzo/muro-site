@@ -6,9 +6,9 @@ title: "How to block TikTok on your phone (iPhone and Android)"
 description: "How to block TikTok for a while without deleting your account: the built-in limits on iPhone, Android and TikTok itself, step by step, and a way that only unlocks after you read."
 publicado: 2026-12-04
 estado: aprovado
-capa: block-tiktok.webp
-capa_alt: "Two iPhones: a home screen with TikTok, and Muro choosing TikTok and other social apps to keep away until today's reading is done."
-og: block-tiktok-og.jpg
+capa: v3-en-tiktok.webp
+capa_alt: "Cover: "How to block TikTok on your phone", with the title on the left and the image on the right."
+og: v3-en-tiktok-og.jpg
 campanha: site-en-how-block-tiktok
 howto: on-iphone-with-screen-time, on-android-with-digital-wellbeing, with-muro-tiktok-comes-back-when-you-read
 ---

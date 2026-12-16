@@ -5,9 +5,9 @@ title: "Como diminuir o tempo de tela no iPhone (o que funciona de verdade)"
 description: "Como diminuir o tempo de tela no iPhone: ver onde as horas vão, Tempo Inativo, limites de apps, Foco, escala de cinza e notificações, passo a passo, e o que pôr no lugar pra não voltar tudo em uma semana."
 publicado: 2026-12-06
 estado: aprovado
-capa: tempo-de-tela.webp
-capa_alt: "Dois iPhones: a tela inicial com as redes sociais, e a tela do Muro no lugar do Instagram, pedindo 3 páginas para liberar."
-og: tempo-de-tela-og.jpg
+capa: v3-tempo-de-tela.webp
+capa_alt: "Capa: "Como diminuir o tempo de tela no iPhone", com o título à esquerda e a imagem à direita."
+og: v3-tempo-de-tela-og.jpg
 campanha: site-diminuir-tempo-de-tela-iphone
 howto: os-ajustes-do-iphone
 ---

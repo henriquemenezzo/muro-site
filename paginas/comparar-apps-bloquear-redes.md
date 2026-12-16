@@ -5,9 +5,9 @@ title: "Apps pra bloquear redes sociais: Opal, one sec, ScreenZen, Tempo de Uso 
 description: "Comparação honesta dos apps que bloqueiam Instagram e TikTok: Opal, one sec, ScreenZen, o Tempo de Uso do iPhone, o Bem-estar digital do Android e o Muro. Como cada um bloqueia, quanto custa e pra quem serve."
 publicado: 2026-12-06
 estado: aprovado
-capa: comp-apps.webp
-capa_alt: "Os ícones do Opal, one sec, ScreenZen, Tempo de Uso e Muro lado a lado."
-og: comp-apps-og.jpg
+capa: v3-c-apps.webp
+capa_alt: "Capa: "Apps pra bloquear redes sociais, comparados", com o título à esquerda e a imagem à direita."
+og: v3-c-apps-og.jpg
 campanha: site-comparar-apps-bloquear
 ---
 

@@ -5,10 +5,10 @@ title: "10 livros pra quem não consegue largar o celular"
 description: "Livros curtos, rápidos e difíceis de largar pra quem perdeu a concentração com o celular: clássicos de graça, capítulos curtos e histórias que prendem como uma série."
 publicado: 2026-12-12
 estado: aprovado
+capa: v3-nao-larga.webp
+capa_alt: "Capa: "10 livros pra quem não consegue largar o celular", com o título à esquerda e a imagem à direita."
+og: v3-nao-larga-og.jpg
 campanha: site-livros-nao-larga-celular
-capa: livro2-dom-casmurro.webp
-capa_alt: "Capa ilustrada de Dom Casmurro, de Machado de Assis, da Coleção Muro."
-og: livro2-dom-casmurro-og.jpg
 ---
 
 # 10 livros pra quem não consegue largar o celular

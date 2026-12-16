@@ -6,10 +6,10 @@ title: "Como bloquear o TikTok no celular (iPhone e Android)"
 description: "Como bloquear o TikTok no celular por um tempo, sem apagar a conta: o limite do iPhone, do Android e do próprio TikTok, passo a passo, e um jeito que só libera depois de ler."
 publicado: 2026-12-04
 estado: aprovado
+capa: v3-tiktok.webp
+capa_alt: "Capa: "Como bloquear o TikTok no celular", com o título à esquerda e a imagem à direita."
+og: v3-tiktok-og.jpg
 atualizado: 2026-12-09
-capa: bloquear-tiktok.webp
-capa_alt: "Dois iPhones: a tela inicial com o TikTok e o Muro escolhendo o TikTok e outras redes pra guardar até a leitura do dia."
-og: bloquear-tiktok-og.jpg
 campanha: site-como-bloquear-tiktok
 howto: no-iphone-com-o-tempo-de-uso, no-android-com-o-bem-estar-digital, com-o-muro-o-tiktok-volta-quando-voce-le
 ---

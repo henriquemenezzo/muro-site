@@ -5,10 +5,10 @@ title: "App pra não mexer no celular: 5 tipos e qual escolher"
 description: "Os tipos de app que ajudam a não mexer no celular: limite de tempo, pausa antes de abrir, bloqueio por horário, planta virtual e bloquear até ler. Como cada um funciona e pra quem serve."
 publicado: 2026-12-10
 estado: aprovado
+capa: v3-app-nao-mexer.webp
+capa_alt: "Capa: "App pra não mexer no celular", com o título à esquerda e a imagem à direita."
+og: v3-app-nao-mexer-og.jpg
 campanha: site-app-nao-mexer-celular
-capa: comp-apps.webp
-capa_alt: "Os ícones do Opal, one sec, ScreenZen, Tempo de Uso e Muro lado a lado."
-og: comp-apps-og.jpg
 ---
 
 # App pra não mexer no celular

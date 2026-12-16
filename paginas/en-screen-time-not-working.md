@@ -6,9 +6,9 @@ title: "iPhone Screen Time not working? How to get rid of \"Ignore Limit\""
 description: "Why iPhone Screen Time limits don't block, what to check when the limit never shows up, and how to remove the Ignore Limit button. Plus a way to block apps that only unlocks when you read."
 publicado: 2026-12-03
 estado: aprovado
-capa: screen-time-3.webp
-capa_alt: "The iPhone Screen Time icon next to the Muro icon."
-og: screen-time-3-og.jpg
+capa: v3-en-screen-time.webp
+capa_alt: "Cover: "Screen Time not working?", with the title on the left and the image on the right."
+og: v3-en-screen-time-og.jpg
 howto: when-the-limit-never-shows-up
 campanha: site-en-how-screen-time
 ---

@@ -5,9 +5,9 @@ title: "Dom Casmurro: quanto tempo leva pra ler, do que trata e onde ler grátis
 description: "Dom Casmurro, de Machado de Assis, tem cerca de 65 mil palavras: umas 4h40 lendo direto, umas 8h30 com pausas, ou um mês com 15 minutos por dia. Do que trata, personagens, a dúvida sobre Capitu e onde ler de graça."
 publicado: 2026-12-06
 estado: aprovado
-capa: livro2-dom-casmurro.webp
-capa_alt: "Capa ilustrada de Dom Casmurro, de Machado de Assis, da Coleção Muro."
-og: livro2-dom-casmurro-og.jpg
+capa: v3-l-domcasmurro.webp
+capa_alt: "Capa: "Dom Casmurro", com o título à esquerda e a imagem à direita."
+og: v3-l-domcasmurro-og.jpg
 campanha: site-dom-casmurro
 schema: livro
 livro_nome: Dom Casmurro

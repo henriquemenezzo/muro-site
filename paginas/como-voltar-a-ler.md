@@ -5,9 +5,9 @@ title: "Como voltar a ler depois de muito tempo sem abrir um livro"
 description: "Como voltar a ler quando a cabeça não para no livro: por que a concentração some, o primeiro livro certo, metas de 10 minutos, o celular fora do caminho e um plano de 2 semanas pra voltar a gostar de ler."
 publicado: 2026-12-06
 estado: aprovado
-capa: voltar-a-ler.webp
-capa_alt: "Dois iPhones com o Muro: os clássicos grátis para começar e uma página aberta no fundo de papel."
-og: voltar-a-ler-og.jpg
+capa: v3-voltar.webp
+capa_alt: "Capa: "Como voltar a ler", com o título à esquerda e a imagem à direita."
+og: v3-voltar-og.jpg
 campanha: site-voltar-a-ler
 howto: o-plano-de-2-semanas
 ---

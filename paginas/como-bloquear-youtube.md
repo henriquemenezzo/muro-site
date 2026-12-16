@@ -5,11 +5,11 @@ title: "Como bloquear o YouTube no celular (iPhone e Android)"
 description: "Como bloquear o YouTube e o Shorts no celular por um tempo: o limite do iPhone e do Android, os lembretes do próprio YouTube, passo a passo, e um jeito que só libera depois de ler."
 publicado: 2026-12-08
 estado: aprovado
+capa: v3-youtube.webp
+capa_alt: "Capa: "Como bloquear o YouTube no celular", com o título à esquerda e a imagem à direita."
+og: v3-youtube-og.jpg
 campanha: site-como-bloquear-youtube
 howto: no-iphone-com-o-tempo-de-uso, no-android-com-o-bem-estar-digital
-capa: icone-youtube.webp
-capa_alt: "O ícone do YouTube."
-og: icone-youtube-og.jpg
 ---
 
 # Como bloquear o YouTube no celular

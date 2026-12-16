@@ -5,9 +5,9 @@ title: "Como parar de mexer no celular toda hora (iPhone e Android)"
 description: "Por que a mão vai sozinha no celular e o que fazer em cada caso: notificações, tela em preto e branco, redes fora da tela inicial, passo a passo no iPhone e no Android, e o que pôr no lugar."
 publicado: 2026-12-05
 estado: aprovado
-capa: parar-de-mexer.webp
-capa_alt: "Dois iPhones: a tela inicial com as redes sociais, e a tela do Muro no lugar do Instagram, pedindo 3 páginas para liberar."
-og: parar-de-mexer-og.jpg
+capa: v3-parar-de-mexer.webp
+capa_alt: "Capa: "Como parar de mexer no celular toda hora", com o título à esquerda e a imagem à direita."
+og: v3-parar-de-mexer-og.jpg
 campanha: site-parar-de-mexer-no-celular
 howto: no-iphone, no-android
 ---
