@@ -6,9 +6,9 @@ title: "Como trocar o celular por livros (sem depender de força de vontade)"
 description: "Um plano pra trocar o celular por livros em 4 semanas: os momentos do dia em que a troca funciona, onde deixar o livro, quantas páginas começar e o que fazer quando o feed puxa."
 publicado: 2026-12-05
 estado: aprovado
-capa: v3-trocar.webp
-capa_alt: "Capa: "Como trocar o celular por livros", com o título à esquerda e a imagem à direita."
-og: v3-trocar-og.jpg
+capa: v4-trocar.webp
+capa_alt: "Capa: "Como trocar o celular por livros"."
+og: v4-trocar-og.jpg
 campanha: site-trocar-celular-por-livros
 howto: o-plano-de-4-semanas
 ---

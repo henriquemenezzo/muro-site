@@ -5,9 +5,9 @@ title: "Como parar de usar o TikTok (sem apagar a conta)"
 description: "Como parar de usar tanto o TikTok: o limite do próprio app, o bloqueio do iPhone e do Android, tirar do caminho, o que fazer com o tempo que sobra e um jeito que só libera depois de ler."
 publicado: 2026-12-10
 estado: aprovado
-capa: v3-parar-tiktok.webp
-capa_alt: "Capa: "Como parar de usar o TikTok", com o título à esquerda e a imagem à direita."
-og: v3-parar-tiktok-og.jpg
+capa: v4-parar-tiktok.webp
+capa_alt: "Capa: "Como parar de usar o TikTok"."
+og: v4-parar-tiktok-og.jpg
 campanha: site-parar-de-usar-tiktok
 ---
 

@@ -6,9 +6,9 @@ title: "Como bloquear as redes sociais pra estudar (iPhone e Android)"
 description: "Como bloquear Instagram, TikTok e as outras redes na hora de estudar: o Tempo Inativo do iPhone, o Modo foco do Android, passo a passo, e um app que só libera depois que você lê."
 publicado: 2026-12-04
 estado: aprovado
-capa: v3-estudar.webp
-capa_alt: "Capa: "Como bloquear as redes sociais pra estudar", com o título à esquerda e a imagem à direita."
-og: v3-estudar-og.jpg
+capa: v4-estudar.webp
+capa_alt: "Capa: "Como bloquear as redes sociais pra estudar"."
+og: v4-estudar-og.jpg
 atualizado: 2026-12-09
 campanha: site-como-bloquear-redes-para-estudar
 howto: no-iphone-com-o-tempo-inativo, no-android-com-o-modo-foco

@@ -5,9 +5,9 @@ title: "Como bloquear as redes sociais à noite (e dormir na hora)"
 description: "Como bloquear Instagram, TikTok e YouTube à noite no iPhone e no Android: Tempo Inativo, Modo hora de dormir, passo a passo, o carregador fora do quarto e um jeito de trocar o feed por leitura antes de dormir."
 publicado: 2026-12-10
 estado: aprovado
-capa: v3-noite.webp
-capa_alt: "Capa: "Como bloquear as redes sociais à noite", com o título à esquerda e a imagem à direita."
-og: v3-noite-og.jpg
+capa: v4-noite.webp
+capa_alt: "Capa: "Como bloquear as redes sociais à noite"."
+og: v4-noite-og.jpg
 campanha: site-bloquear-redes-a-noite
 howto: no-iphone-com-o-tempo-inativo, no-android-com-o-modo-hora-de-dormir
 ---

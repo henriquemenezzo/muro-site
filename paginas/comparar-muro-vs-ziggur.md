@@ -5,9 +5,9 @@ title: "Muro ou Ziggur: qual app de leitura escolher?"
 description: "A diferença entre o Ziggur e o Muro: um bloqueia as distrações durante a sessão de leitura, com timer; o outro bloqueia as redes antes, até você ler, e conta as páginas sozinho. Como cada um funciona e pra quem serve."
 publicado: 2026-12-08
 estado: aprovado
-capa: v3-c-ziggur.webp
-capa_alt: "Capa: "Muro ou Ziggur?", com o título à esquerda e a imagem à direita."
-og: v3-c-ziggur-og.jpg
+capa: v4-c-ziggur.webp
+capa_alt: "Capa: "Muro ou Ziggur?"."
+og: v4-c-ziggur-og.jpg
 campanha: site-muro-vs-ziggur
 ---
 

@@ -6,9 +6,9 @@ description: "Calculadora grátis: quantas páginas ler por dia pra bater sua me
 publicado: 2026-12-04
 estado: aprovado
 atualizado: 2026-12-16
-capa: v3-meta-leitura.webp
-capa_alt: "Capa: "Quantos livros cabem no seu ano", com o título à esquerda e a imagem à direita."
-og: v3-meta-leitura-og.jpg
+capa: v4-meta-leitura.webp
+capa_alt: "Capa: "Quantos livros cabem no seu ano"."
+og: v4-meta-leitura-og.jpg
 campanha: site-meta-de-leitura
 ---
 

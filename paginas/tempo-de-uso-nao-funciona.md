@@ -6,9 +6,9 @@ title: "O Tempo de Uso do iPhone não funciona? Como tirar o \"Ignorar Limite\""
 description: "Por que o limite do Tempo de Uso do iPhone não bloqueia, o que conferir quando ele nem aparece e como tirar o botão Ignorar Limite. E um jeito de bloquear que só libera quando você lê."
 publicado: 2026-12-03
 estado: aprovado
-capa: v3-tempo-nao-funciona.webp
-capa_alt: "Capa: "O Tempo de Uso não funciona?", com o título à esquerda e a imagem à direita."
-og: v3-tempo-nao-funciona-og.jpg
+capa: v4-tempo-nao-funciona.webp
+capa_alt: "Capa: "O Tempo de Uso não funciona?"."
+og: v4-tempo-nao-funciona-og.jpg
 atualizado: 2026-12-09
 howto: quando-o-limite-nem-aparece
 campanha: site-como-tempo-de-uso

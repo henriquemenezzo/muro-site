@@ -5,9 +5,9 @@ title: "Sobre o Muro: o app que bloqueia as redes até você ler"
 description: "O que é o Muro, como o bloqueio funciona no iPhone e no Android, quanto custa, o que vem de graça, privacidade e quem faz. Os fatos, num lugar só."
 publicado: 2026-12-06
 estado: aprovado
-capa: v3-sobre.webp
-capa_alt: "Capa: "Sobre o Muro", com o título à esquerda e a imagem à direita."
-og: v3-sobre-og.jpg
+capa: v4-sobre.webp
+capa_alt: "Capa: "Sobre o Muro"."
+og: v4-sobre-og.jpg
 lista: nao
 schema: sobre
 campanha: site-sobre

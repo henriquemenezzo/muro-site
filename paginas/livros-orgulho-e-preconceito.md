@@ -7,9 +7,9 @@ description: "Orgulho e Preconceito tem entre 300 e 450 páginas, conforme a edi
 publicado: 2026-12-08
 estado: aprovado
 atualizado: 2026-12-16
-capa: v3-l-orgulho.webp
-capa_alt: "Capa: "Orgulho e Preconceito", com o título à esquerda e a imagem à direita."
-og: v3-l-orgulho-og.jpg
+capa: v4-l-orgulho.webp
+capa_alt: "Capa: "Orgulho e Preconceito"."
+og: v4-l-orgulho-og.jpg
 campanha: site-orgulho-e-preconceito
 schema: livro
 livro_nome: Orgulho e Preconceito

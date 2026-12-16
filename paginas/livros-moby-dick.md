@@ -7,9 +7,9 @@ description: "Moby Dick tem entre 500 e 700 páginas, conforme a edição (208 m
 publicado: 2026-12-08
 estado: aprovado
 atualizado: 2026-12-16
-capa: v3-l-moby.webp
-capa_alt: "Capa: "Moby Dick", com o título à esquerda e a imagem à direita."
-og: v3-l-moby-og.jpg
+capa: v4-l-moby.webp
+capa_alt: "Capa: "Moby Dick"."
+og: v4-l-moby-og.jpg
 campanha: site-moby-dick
 schema: livro
 livro_nome: Moby Dick

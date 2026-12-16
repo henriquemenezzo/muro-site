@@ -5,9 +5,9 @@ title: "Meta de leitura no iPhone: como configurar e como bater todo dia"
 description: "Como pôr uma meta de leitura no iPhone com o app Livros (minutos por dia e livros por ano), o que ela conta e o que não conta, e um jeito de bater a meta que segura as redes sociais até você ler."
 publicado: 2026-12-06
 estado: aprovado
-capa: v3-meta-iphone.webp
-capa_alt: "Capa: "Meta de leitura no iPhone", com o título à esquerda e a imagem à direita."
-og: v3-meta-iphone-og.jpg
+capa: v4-meta-iphone.webp
+capa_alt: "Capa: "Meta de leitura no iPhone"."
+og: v4-meta-iphone-og.jpg
 campanha: site-meta-de-leitura-iphone
 howto: no-app-livros-da-apple
 ---

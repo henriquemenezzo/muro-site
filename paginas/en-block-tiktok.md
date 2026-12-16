@@ -7,9 +7,9 @@ description: "How to block TikTok on your phone, step by step: the app limits on
 publicado: 2026-12-04
 estado: aprovado
 atualizado: 2026-12-16
-capa: v3-en-tiktok.webp
-capa_alt: "Cover: "How to block TikTok on your phone", with the title on the left and the image on the right."
-og: v3-en-tiktok-og.jpg
+capa: v4-en-tiktok.webp
+capa_alt: "Cover: "How to block TikTok on your phone"."
+og: v4-en-tiktok-og.jpg
 campanha: site-en-how-block-tiktok
 howto: on-iphone-with-screen-time, on-android-with-digital-wellbeing, with-muro-tiktok-comes-back-when-you-read
 ---

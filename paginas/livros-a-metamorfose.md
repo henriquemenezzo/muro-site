@@ -7,9 +7,9 @@ description: "A Metamorfose tem entre 70 e 100 páginas, conforme a edição (22
 publicado: 2026-12-08
 estado: aprovado
 atualizado: 2026-12-16
-capa: v3-l-metamorfose.webp
-capa_alt: "Capa: "A Metamorfose", com o título à esquerda e a imagem à direita."
-og: v3-l-metamorfose-og.jpg
+capa: v4-l-metamorfose.webp
+capa_alt: "Capa: "A Metamorfose"."
+og: v4-l-metamorfose-og.jpg
 campanha: site-a-metamorfose
 schema: livro
 livro_nome: A Metamorfose

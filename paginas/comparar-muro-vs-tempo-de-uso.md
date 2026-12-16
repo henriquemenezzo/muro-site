@@ -5,9 +5,9 @@ title: "Muro ou Tempo de Uso: qual segura melhor o Instagram?"
 description: "A diferença entre o limite do Tempo de Uso do iPhone e o bloqueio do Muro: como cada um bloqueia, o botão Ignorar Limite, o que libera os apps, quanto custa e quando o Tempo de Uso já basta."
 publicado: 2026-12-07
 estado: aprovado
-capa: v3-c-tempo.webp
-capa_alt: "Capa: "Muro ou Tempo de Uso?", com o título à esquerda e a imagem à direita."
-og: v3-c-tempo-og.jpg
+capa: v4-c-tempo.webp
+capa_alt: "Capa: "Muro ou Tempo de Uso?"."
+og: v4-c-tempo-og.jpg
 campanha: site-muro-vs-tempo-de-uso
 ---
 

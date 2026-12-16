@@ -6,9 +6,9 @@ description: "O Cortiço tem entre 250 e 300 páginas, conforme a edição (79 m
 publicado: 2026-12-07
 estado: aprovado
 atualizado: 2026-12-16
-capa: v3-l-cortico.webp
-capa_alt: "Capa: "O Cortiço", com o título à esquerda e a imagem à direita."
-og: v3-l-cortico-og.jpg
+capa: v4-l-cortico.webp
+capa_alt: "Capa: "O Cortiço"."
+og: v4-l-cortico-og.jpg
 campanha: site-o-cortico
 schema: livro
 livro_nome: O Cortiço

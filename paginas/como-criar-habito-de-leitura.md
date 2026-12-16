@@ -5,9 +5,9 @@ title: "Como criar o hábito de leitura: um método que aguenta dia ruim"
 description: "Como criar o hábito de ler todo dia: a meta mínima, a hora e o lugar fixos, a regra de nunca falhar dois dias, quantas páginas começar e quanto tempo leva até ficar automático."
 publicado: 2026-12-05
 estado: aprovado
-capa: v3-habito.webp
-capa_alt: "Capa: "Como criar o hábito de leitura", com o título à esquerda e a imagem à direita."
-og: v3-habito-og.jpg
+capa: v4-habito.webp
+capa_alt: "Capa: "Como criar o hábito de leitura"."
+og: v4-habito-og.jpg
 campanha: site-criar-habito-de-leitura
 howto: o-metodo-em-5-passos
 ---

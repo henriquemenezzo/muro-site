@@ -5,9 +5,9 @@ title: "Como bloquear apps no iPhone (sem apagar nada)"
 description: "Como bloquear apps no iPhone por um tempo: Limites de Apps, Tempo Inativo e modos de Foco, passo a passo, como tirar o botão Ignorar Limite e um jeito que só libera depois de ler."
 publicado: 2026-12-10
 estado: aprovado
-capa: v3-iphone.webp
-capa_alt: "Capa: "Como bloquear apps no iPhone", com o título à esquerda e a imagem à direita."
-og: v3-iphone-og.jpg
+capa: v4-iphone.webp
+capa_alt: "Capa: "Como bloquear apps no iPhone"."
+og: v4-iphone-og.jpg
 campanha: site-como-bloquear-apps-iphone
 howto: com-os-limites-de-apps, com-o-tempo-inativo
 ---

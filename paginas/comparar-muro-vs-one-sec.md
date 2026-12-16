@@ -5,9 +5,9 @@ title: "Muro ou one sec: qual app escolher pra largar o Instagram?"
 description: "A diferença entre o one sec e o Muro: um te faz respirar antes de abrir o app, o outro só libera depois de ler. Como cada um funciona, quanto custa e pra quem serve cada um."
 publicado: 2026-12-07
 estado: aprovado
-capa: v3-c-onesec.webp
-capa_alt: "Capa: "Muro ou one sec?", com o título à esquerda e a imagem à direita."
-og: v3-c-onesec-og.jpg
+capa: v4-c-onesec.webp
+capa_alt: "Capa: "Muro ou one sec?"."
+og: v4-c-onesec-og.jpg
 campanha: site-muro-vs-one-sec
 ---
 

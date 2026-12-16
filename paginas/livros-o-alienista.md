@@ -6,9 +6,9 @@ description: "O Alienista tem entre 60 e 100 páginas, conforme a edição (16.5
 publicado: 2026-12-06
 estado: aprovado
 atualizado: 2026-12-16
-capa: v3-l-alienista.webp
-capa_alt: "Capa: "O Alienista", com o título à esquerda e a imagem à direita."
-og: v3-l-alienista-og.jpg
+capa: v4-l-alienista.webp
+capa_alt: "Capa: "O Alienista"."
+og: v4-l-alienista-og.jpg
 campanha: site-o-alienista
 schema: livro
 livro_nome: O Alienista

@@ -7,9 +7,9 @@ description: "How to block Instagram on your phone for a while, without deleting
 publicado: 2026-12-03
 estado: aprovado
 atualizado: 2026-12-16
-capa: v3-en-instagram.webp
-capa_alt: "Cover: "How to block Instagram for a while", with the title on the left and the image on the right."
-og: v3-en-instagram-og.jpg
+capa: v4-en-instagram.webp
+capa_alt: "Cover: "How to block Instagram for a while"."
+og: v4-en-instagram-og.jpg
 howto: on-iphone-with-screen-time, on-android-with-digital-wellbeing, with-muro-instagram-comes-back-when-you-read
 campanha: site-en-how-block-instagram
 ---

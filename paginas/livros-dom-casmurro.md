@@ -6,9 +6,9 @@ description: "Dom Casmurro tem entre 200 e 260 páginas, conforme a edição (65
 publicado: 2026-12-06
 estado: aprovado
 atualizado: 2026-12-16
-capa: v3-l-domcasmurro.webp
-capa_alt: "Capa: "Dom Casmurro", com o título à esquerda e a imagem à direita."
-og: v3-l-domcasmurro-og.jpg
+capa: v4-l-domcasmurro.webp
+capa_alt: "Capa: "Dom Casmurro"."
+og: v4-l-domcasmurro-og.jpg
 campanha: site-dom-casmurro
 schema: livro
 livro_nome: Dom Casmurro

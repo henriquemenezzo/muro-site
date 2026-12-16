@@ -6,9 +6,9 @@ title: "How to read instead of scrolling (without relying on willpower)"
 description: "A 4-week plan to swap your phone for books: the moments of the day where the swap works, where to keep the book, how many pages to start with, and an app that unlocks your social apps only after you read."
 publicado: 2026-12-05
 estado: aprovado
-capa: v3-en-read-instead.webp
-capa_alt: "Cover: "How to read instead of scrolling", with the title on the left and the image on the right."
-og: v3-en-read-instead-og.jpg
+capa: v4-en-read-instead.webp
+capa_alt: "Cover: "How to read instead of scrolling"."
+og: v4-en-read-instead-og.jpg
 campanha: site-en-read-instead-of-scrolling
 howto: the-4-week-plan
 ---

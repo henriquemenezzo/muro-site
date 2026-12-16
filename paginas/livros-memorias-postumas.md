@@ -6,9 +6,9 @@ description: "Memórias Póstumas de Brás Cubas tem entre 200 e 250 páginas, c
 publicado: 2026-12-06
 estado: aprovado
 atualizado: 2026-12-16
-capa: v3-l-brascubas.webp
-capa_alt: "Capa: "Memórias Póstumas de Brás Cubas", com o título à esquerda e a imagem à direita."
-og: v3-l-brascubas-og.jpg
+capa: v4-l-brascubas.webp
+capa_alt: "Capa: "Memórias Póstumas de Brás Cubas"."
+og: v4-l-brascubas-og.jpg
 campanha: site-memorias-postumas
 schema: livro
 livro_nome: Memórias Póstumas de Brás Cubas

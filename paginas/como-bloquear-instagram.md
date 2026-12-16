@@ -6,9 +6,9 @@ title: "Como bloquear o Instagram por um tempo (iPhone e Android)"
 description: "Como bloquear o Instagram por um tempo sem apagar a conta: o limite do próprio iPhone e do Android, passo a passo, por que ele costuma falhar e um jeito que só libera depois de ler."
 publicado: 2026-12-03
 estado: aprovado
-capa: v3-instagram.webp
-capa_alt: "Capa: "Como bloquear o Instagram por um tempo", com o título à esquerda e a imagem à direita."
-og: v3-instagram-og.jpg
+capa: v4-instagram.webp
+capa_alt: "Capa: "Como bloquear o Instagram por um tempo"."
+og: v4-instagram-og.jpg
 atualizado: 2026-12-09
 howto: no-iphone-com-o-tempo-de-uso, no-android-com-o-bem-estar-digital, com-o-muro-o-instagram-volta-quando-voce-le
 campanha: site-como-bloquear-instagram

@@ -5,9 +5,9 @@ title: "Livros clássicos grátis: onde ler de graça e dentro da lei"
 description: "Onde ler livros clássicos de graça e sem pirataria: os acervos públicos (MEC Livros, Wikisource, Domínio Público, Gutenberg), como saber se um livro é domínio público e 12 clássicos curtos pra começar."
 publicado: 2026-12-05
 estado: aprovado
-capa: v3-classicos.webp
-capa_alt: "Capa: "Livros clássicos grátis", com o título à esquerda e a imagem à direita."
-og: v3-classicos-og.jpg
+capa: v4-classicos.webp
+capa_alt: "Capa: "Livros clássicos grátis"."
+og: v4-classicos-og.jpg
 campanha: site-classicos-gratis
 howto: como-ler-no-celular
 ---
