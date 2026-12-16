@@ -1,10 +1,11 @@
 ---
 url: muroapp.com.br/livros/memorias-postumas-de-bras-cubas
 lang: pt
-title: "Memórias Póstumas de Brás Cubas: quanto tempo leva pra ler e onde ler grátis"
-description: "Memórias Póstumas de Brás Cubas, de Machado de Assis, tem cerca de 61 mil palavras: umas 4h20 lendo direto, umas 8 horas com pausas, ou um mês com 15 minutos por dia. Do que trata, personagens, por que é tão moderno e onde ler de graça."
+title: "Memórias Póstumas de Brás Cubas: quantas páginas tem e quanto tempo leva pra ler"
+description: "Memórias Póstumas de Brás Cubas tem entre 200 e 250 páginas, conforme a edição (61 mil palavras). Dá umas 8 horas com pausas. Quanto tempo por dia, do que trata e onde ler de graça."
 publicado: 2026-12-06
 estado: aprovado
+atualizado: 2026-12-16
 capa: v3-l-brascubas.webp
 capa_alt: "Capa: "Memórias Póstumas de Brás Cubas", com o título à esquerda e a imagem à direita."
 og: v3-l-brascubas-og.jpg
@@ -18,6 +19,8 @@ livro_ano: 1881
 # Memórias Póstumas de Brás Cubas
 
 **Machado de Assis, 1881. Um defunto conta a própria vida, sem medo de mais nada. E ri de todo mundo, inclusive de você.**
+
+*Resposta curta: Memórias Póstumas de Brás Cubas tem entre 200 e 250 páginas, conforme a edição. Lendo com as pausas normais, são umas 8 horas.*
 
 O livro já começa com uma dedicatória "ao verme que primeiro roeu as frias carnes do meu cadáver". Dá pra ter uma ideia do tom. Brás Cubas morreu, não deve mais nada a ninguém, e resolve contar a vida dele com uma sinceridade que nenhum vivo teria coragem de ter.
 

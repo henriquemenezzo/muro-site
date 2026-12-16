@@ -3,9 +3,10 @@ url: muroapp.com.br/en/how/block-tiktok
 lang: en
 par: muroapp.com.br/como/bloquear-tiktok
 title: "How to block TikTok on your phone (iPhone and Android)"
-description: "How to block TikTok for a while without deleting your account: the built-in limits on iPhone, Android and TikTok itself, step by step, and a way that only unlocks after you read."
+description: "How to block TikTok on your phone, step by step: the app limits on iPhone and Android, TikTok's own screen time limit, and a block that only unlocks after you read. No need to delete your account."
 publicado: 2026-12-04
 estado: aprovado
+atualizado: 2026-12-16
 capa: v3-en-tiktok.webp
 capa_alt: "Cover: "How to block TikTok on your phone", with the title on the left and the image on the right."
 og: v3-en-tiktok-og.jpg

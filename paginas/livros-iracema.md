@@ -1,10 +1,11 @@
 ---
 url: muroapp.com.br/livros/iracema
 lang: pt
-title: "Iracema: quanto tempo leva pra ler, do que trata e onde ler grátis"
-description: "Iracema, de José de Alencar, tem cerca de 22 mil palavras: uma hora e meia lendo direto, umas 2h40 com pausas, ou 11 dias com 15 minutos por dia. Do que trata, personagens, o anagrama de América e onde ler de graça."
+title: "Iracema: quantas páginas tem e quanto tempo leva pra ler"
+description: "Iracema tem entre 100 e 150 páginas, conforme a edição (22 mil palavras). Dá umas 2h40 com pausas. Quanto tempo por dia, do que trata e onde ler de graça."
 publicado: 2026-12-07
 estado: aprovado
+atualizado: 2026-12-16
 capa: v3-l-iracema.webp
 capa_alt: "Capa: "Iracema", com o título à esquerda e a imagem à direita."
 og: v3-l-iracema-og.jpg
@@ -18,6 +19,8 @@ livro_ano: 1865
 # Iracema
 
 **José de Alencar, 1865. A virgem dos lábios de mel, um guerreiro português, e o nascimento do Ceará contado como um poema.**
+
+*Resposta curta: Iracema tem entre 100 e 150 páginas, conforme a edição. Lendo com as pausas normais, são umas 2h40.*
 
 *Iracema* tem fama de leitura obrigatória chata. Mas é curto, e quando você lê sem pressa, percebe que quase toda frase é uma imagem: o cabelo "mais negro que a asa da graúna", o mel, a jandaia, o mar. É mais perto de um poema longo do que de um romance.
 

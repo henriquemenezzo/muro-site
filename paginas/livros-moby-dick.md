@@ -2,10 +2,11 @@
 url: muroapp.com.br/livros/moby-dick
 lang: pt
 par: muroapp.com.br/en/books/moby-dick
-title: "Moby Dick: quanto tempo leva pra ler, do que trata e como não desistir"
-description: "Moby Dick, de Herman Melville, tem cerca de 208 mil palavras: umas 14h30 lendo direto, mais de 25 horas com pausas, ou 3 meses com 20 minutos por dia. Do que trata, os capítulos que dá pra ler rápido e onde ler o original de graça."
+title: "Moby Dick: quantas páginas tem e quanto tempo leva pra ler"
+description: "Moby Dick tem entre 500 e 700 páginas, conforme a edição (208 mil palavras). Dá mais de 25 horas com pausas. Quanto tempo por dia, do que trata e onde ler de graça."
 publicado: 2026-12-08
 estado: aprovado
+atualizado: 2026-12-16
 capa: v3-l-moby.webp
 capa_alt: "Capa: "Moby Dick", com o título à esquerda e a imagem à direita."
 og: v3-l-moby-og.jpg
@@ -19,6 +20,8 @@ livro_ano: 1851
 # Moby Dick
 
 **Herman Melville, 1851. Um capitão obcecado por uma baleia branca, e um dos livros mais começados e menos terminados do mundo.**
+
+*Resposta curta: Moby Dick tem entre 500 e 700 páginas, conforme a edição. Lendo com as pausas normais, são mais de 25 horas.*
 
 Todo mundo conhece a primeira frase, "Call me Ishmael" ("Me chamem de Ismael"). Bem menos gente chegou na última. *Moby Dick* é enorme, tem capítulos inteiros sobre a anatomia das baleias, e é fácil largar no meio.
 

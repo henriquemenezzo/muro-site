@@ -1,10 +1,11 @@
 ---
 url: muroapp.com.br/meta-de-leitura
 lang: pt
-title: "Calculadora de leitura: quantos livros cabem no seu ano"
-description: "Calculadora grátis: quantos livros por ano caberiam no seu tempo nas redes, e quantas páginas por dia pede a sua meta de 2027."
+title: "Quantas páginas ler por dia? Calculadora de leitura grátis"
+description: "Calculadora grátis: quantas páginas ler por dia pra bater sua meta de livros em 2027, e quantos livros caberiam no seu tempo nas redes. Resultado na hora."
 publicado: 2026-12-04
 estado: aprovado
+atualizado: 2026-12-16
 capa: v3-meta-leitura.webp
 capa_alt: "Capa: "Quantos livros cabem no seu ano", com o título à esquerda e a imagem à direita."
 og: v3-meta-leitura-og.jpg

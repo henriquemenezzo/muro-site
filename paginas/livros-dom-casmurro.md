@@ -1,10 +1,11 @@
 ---
 url: muroapp.com.br/livros/dom-casmurro
 lang: pt
-title: "Dom Casmurro: quanto tempo leva pra ler, do que trata e onde ler grátis"
-description: "Dom Casmurro, de Machado de Assis, tem cerca de 65 mil palavras: umas 4h40 lendo direto, umas 8h30 com pausas, ou um mês com 15 minutos por dia. Do que trata, personagens, a dúvida sobre Capitu e onde ler de graça."
+title: "Dom Casmurro: quantas páginas tem e quanto tempo leva pra ler"
+description: "Dom Casmurro tem entre 200 e 260 páginas, conforme a edição (65 mil palavras). Dá umas 8h30 com pausas. Quanto tempo por dia, do que trata e onde ler de graça."
 publicado: 2026-12-06
 estado: aprovado
+atualizado: 2026-12-16
 capa: v3-l-domcasmurro.webp
 capa_alt: "Capa: "Dom Casmurro", com o título à esquerda e a imagem à direita."
 og: v3-l-domcasmurro-og.jpg
@@ -18,6 +19,8 @@ livro_ano: 1899
 # Dom Casmurro
 
 **Machado de Assis, 1899. Capitu traiu ou não traiu? Mais de cem anos depois, ninguém fechou a questão.**
+
+*Resposta curta: Dom Casmurro tem entre 200 e 260 páginas, conforme a edição. Lendo com as pausas normais, são umas 8h30.*
 
 Tem livro que a escola estraga. *Dom Casmurro* costuma ser um deles: lido às pressas, pra prova, com a pergunta pronta. Mas lido sem pressa, é outra coisa. É um homem velho e amargo tentando provar pra você que tem razão, e deixando escapar, sem querer, todos os motivos pra você duvidar dele.
 

@@ -1,10 +1,11 @@
 ---
 url: muroapp.com.br/livros/o-cortico
 lang: pt
-title: "O Cortiço: quanto tempo leva pra ler, do que trata e onde ler grátis"
-description: "O Cortiço, de Aluísio Azevedo, tem cerca de 79 mil palavras: umas 5h30 lendo direto, umas 10 horas com pausas. Do que trata, personagens, por que o cortiço é o personagem principal e onde ler de graça."
+title: "O Cortiço: quantas páginas tem e quanto tempo leva pra ler"
+description: "O Cortiço tem entre 250 e 300 páginas, conforme a edição (79 mil palavras). Dá umas 10 horas com pausas. Quanto tempo por dia, do que trata e onde ler de graça."
 publicado: 2026-12-07
 estado: aprovado
+atualizado: 2026-12-16
 capa: v3-l-cortico.webp
 capa_alt: "Capa: "O Cortiço", com o título à esquerda e a imagem à direita."
 og: v3-l-cortico-og.jpg
@@ -18,6 +19,8 @@ livro_ano: 1890
 # O Cortiço
 
 **Aluísio Azevedo, 1890. Um português que só pensa em enriquecer, um cortiço cheio de gente, e o Rio de Janeiro do fim do século XIX visto de perto demais.**
+
+*Resposta curta: O Cortiço tem entre 250 e 300 páginas, conforme a edição. Lendo com as pausas normais, são umas 10 horas.*
 
 *O Cortiço* tem fama de livro de vestibular, e é. Mas é também um dos livros mais vivos da literatura brasileira: barulhento, cheio de cheiro, de briga, de festa e de lavadeira cantando no varal. O personagem principal não é uma pessoa. É o próprio cortiço.
 

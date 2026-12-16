@@ -2,10 +2,11 @@
 url: muroapp.com.br/livros/orgulho-e-preconceito
 lang: pt
 par: muroapp.com.br/en/books/pride-and-prejudice
-title: "Orgulho e Preconceito: quanto tempo leva pra ler e do que trata"
-description: "Orgulho e Preconceito, de Jane Austen, tem cerca de 122 mil palavras: umas 8h30 lendo direto, umas 15 horas com pausas, ou um mês com 30 minutos por dia. Do que trata, personagens e onde ler o original de graça."
+title: "Orgulho e Preconceito: quantas páginas tem e quanto tempo leva pra ler"
+description: "Orgulho e Preconceito tem entre 300 e 450 páginas, conforme a edição (122 mil palavras). Dá umas 15 horas com pausas. Quanto tempo por dia, do que trata e onde ler de graça."
 publicado: 2026-12-08
 estado: aprovado
+atualizado: 2026-12-16
 capa: v3-l-orgulho.webp
 capa_alt: "Capa: "Orgulho e Preconceito", com o título à esquerda e a imagem à direita."
 og: v3-l-orgulho-og.jpg
@@ -19,6 +20,8 @@ livro_ano: 1813
 # Orgulho e Preconceito
 
 **Jane Austen, 1813. Uma moça que fala o que pensa, um homem rico e insuportável, e o romance que inventou metade das comédias românticas.**
+
+*Resposta curta: Orgulho e Preconceito tem entre 300 e 450 páginas, conforme a edição. Lendo com as pausas normais, são umas 15 horas.*
 
 Se você viu o filme de 2005 ou a série da BBC, já conhece a história. Mas o livro é mais engraçado do que qualquer adaptação. Austen tem um humor seco, quase de stand-up, e a Elizabeth Bennet é uma das personagens mais espertas da literatura.
 

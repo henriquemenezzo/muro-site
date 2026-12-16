@@ -1,10 +1,11 @@
 ---
 url: muroapp.com.br/livros/quincas-borba
 lang: pt
-title: "Quincas Borba: quanto tempo leva pra ler, do que trata e onde ler grátis"
-description: "Quincas Borba, de Machado de Assis, tem cerca de 75 mil palavras: umas 5h15 lendo direto, umas 10 horas com pausas. Do que trata, personagens, o \"ao vencedor, as batatas\" e onde ler de graça."
+title: "Quincas Borba: quantas páginas tem e quanto tempo leva pra ler"
+description: "Quincas Borba tem entre 250 e 320 páginas, conforme a edição (75 mil palavras). Dá umas 10 horas com pausas. Quanto tempo por dia, do que trata e onde ler de graça."
 publicado: 2026-12-06
 estado: aprovado
+atualizado: 2026-12-16
 capa: v3-l-quincas.webp
 capa_alt: "Capa: "Quincas Borba", com o título à esquerda e a imagem à direita."
 og: v3-l-quincas-og.jpg
@@ -18,6 +19,8 @@ livro_ano: 1891
 # Quincas Borba
 
 **Machado de Assis, 1891. Um professor do interior herda uma fortuna, vai pro Rio de Janeiro, e todo mundo em volta dele sabe exatamente o que fazer com ela.**
+
+*Resposta curta: Quincas Borba tem entre 250 e 320 páginas, conforme a edição. Lendo com as pausas normais, são umas 10 horas.*
 
 Se você leu *Memórias Póstumas de Brás Cubas*, já conhece o Quincas Borba: o mendigo que virou filósofo. Aqui ele morre logo no começo e deixa tudo pro amigo Rubião, com uma condição esquisita, e uma frase que virou ditado: "ao vencedor, as batatas".
 

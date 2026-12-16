@@ -1,10 +1,11 @@
 ---
 url: muroapp.com.br/livros/o-alienista
 lang: pt
-title: "O Alienista: quanto tempo leva pra ler, do que trata e onde ler grátis"
-description: "O Alienista, de Machado de Assis, tem cerca de 16.500 palavras: uns 70 minutos lendo direto, umas 2 horas com pausas, ou 8 dias com 15 minutos por dia. Do que trata, personagens, por que ainda funciona e onde ler de graça."
+title: "O Alienista: quantas páginas tem e quanto tempo leva pra ler"
+description: "O Alienista tem entre 60 e 100 páginas, conforme a edição (16.500 palavras). Dá umas 2 horas com pausas. Quanto tempo por dia, do que trata e onde ler de graça."
 publicado: 2026-12-06
 estado: aprovado
+atualizado: 2026-12-16
 capa: v3-l-alienista.webp
 capa_alt: "Capa: "O Alienista", com o título à esquerda e a imagem à direita."
 og: v3-l-alienista-og.jpg
@@ -18,6 +19,8 @@ livro_ano: 1882
 # O Alienista
 
 **Machado de Assis, 1882. Um médico decide internar a cidade inteira. E dá pra ler numa tarde.**
+
+*Resposta curta: O Alienista tem entre 60 e 100 páginas, conforme a edição. Lendo com as pausas normais, são umas 2 horas.*
 
 Se você quer voltar a ler, ou quer finalmente ler Machado de Assis sem encarar um romance de 300 páginas, *O Alienista* é por onde eu começaria. É curto, é engraçado, e tem um final que faz você querer voltar pra primeira página.
 

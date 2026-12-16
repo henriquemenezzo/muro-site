@@ -2,10 +2,11 @@
 url: muroapp.com.br/en/how/block-instagram
 lang: en
 par: muroapp.com.br/como/bloquear-instagram
-title: "How to block Instagram for a while (iPhone and Android)"
-description: "How to block Instagram for a while without deleting your account: the built-in limits on iPhone and Android, step by step, why they tend to fail, and a way that only unlocks after you read."
+title: "How to block Instagram on your phone (iPhone and Android)"
+description: "How to block Instagram on your phone for a while, without deleting your account: the built-in app limits on iPhone and Android, step by step, why they fail, and a block that only unlocks after you read."
 publicado: 2026-12-03
 estado: aprovado
+atualizado: 2026-12-16
 capa: v3-en-instagram.webp
 capa_alt: "Cover: "How to block Instagram for a while", with the title on the left and the image on the right."
 og: v3-en-instagram-og.jpg
