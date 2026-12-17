@@ -5,9 +5,9 @@ title: "10 livros pra quem não consegue largar o celular"
 description: "Livros curtos, rápidos e difíceis de largar pra quem perdeu a concentração com o celular: clássicos de graça, capítulos curtos e histórias que prendem como uma série."
 publicado: 2026-12-12
 estado: aprovado
-capa: v4-nao-larga.webp
+capa: v5-nao-larga.webp
 capa_alt: "Capa: "10 livros pra quem não consegue largar o celular"."
-og: v4-nao-larga-og.jpg
+og: v5-nao-larga-og.jpg
 campanha: site-livros-nao-larga-celular
 ---
 

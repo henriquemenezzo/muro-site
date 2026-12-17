@@ -6,9 +6,9 @@ title: "2027 reading challenge: 12 prompts, one book a month"
 description: "One prompt a month to read 12 books in 2027: the full list, how many pages a day it takes (9), and how not to drop the challenge by February."
 publicado: 2026-12-04
 estado: aprovado
-capa: v4-en-desafio.webp
+capa: v5-en-desafio.webp
 capa_alt: "Cover: "The 2027 reading challenge"."
-og: v4-en-desafio-og.jpg
+og: v5-en-desafio-og.jpg
 campanha: site-en-reading-challenge
 howto: how-it-works
 ---

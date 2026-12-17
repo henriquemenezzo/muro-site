@@ -6,9 +6,9 @@ title: "How long does it take to read Moby-Dick? (And how to actually finish it)
 description: "Moby-Dick by Herman Melville is about 208,000 words: around 14.5 hours of straight reading, over 25 with breaks, or 3 months at 20 minutes a day. What it's about, which chapters you can skim, and where to read it free."
 publicado: 2026-12-08
 estado: aprovado
-capa: v4-en-moby.webp
+capa: v5-en-moby.webp
 capa_alt: "Cover: "How long does it take to read Moby-Dick?"."
-og: v4-en-moby-og.jpg
+og: v5-en-moby-og.jpg
 campanha: site-en-moby-dick
 schema: livro
 livro_nome: Moby-Dick

@@ -6,9 +6,9 @@ description: "Quincas Borba tem entre 250 e 320 páginas, conforme a edição (7
 publicado: 2026-12-06
 estado: aprovado
 atualizado: 2026-12-16
-capa: v4-l-quincas.webp
+capa: v5-l-quincas.webp
 capa_alt: "Capa: "Quincas Borba"."
-og: v4-l-quincas-og.jpg
+og: v5-l-quincas-og.jpg
 campanha: site-quincas-borba
 schema: livro
 livro_nome: Quincas Borba

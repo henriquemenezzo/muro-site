@@ -7,9 +7,9 @@ description: "Pride and Prejudice by Jane Austen is about 122,000 words: around 
 publicado: 2026-12-08
 estado: aprovado
 atualizado: 2026-12-16
-capa: v4-en-orgulho.webp
+capa: v5-en-orgulho.webp
 capa_alt: "Cover: "How long does it take to read Pride and Prejudice?"."
-og: v4-en-orgulho-og.jpg
+og: v5-en-orgulho-og.jpg
 campanha: site-en-pride-and-prejudice
 schema: livro
 livro_nome: Pride and Prejudice

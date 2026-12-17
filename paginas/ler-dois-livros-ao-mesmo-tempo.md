@@ -5,9 +5,9 @@ title: "Ler dois livros ao mesmo tempo é bom ou atrapalha?"
 description: "Ler mais de um livro ao mesmo tempo funciona quando os livros são bem diferentes e cada um tem seu momento. Quando ajuda, quando atrapalha e uma combinação simples pra testar."
 publicado: 2026-12-06
 estado: aprovado
-capa: v4-dois-livros.webp
+capa: v5-dois-livros.webp
 capa_alt: "Capa: "Ler dois livros ao mesmo tempo é bom ou atrapalha?"."
-og: v4-dois-livros-og.jpg
+og: v5-dois-livros-og.jpg
 campanha: site-ler-dois-livros
 ---
 

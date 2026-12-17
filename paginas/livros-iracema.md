@@ -6,9 +6,9 @@ description: "Iracema tem entre 100 e 150 páginas, conforme a edição (22 mil 
 publicado: 2026-12-07
 estado: aprovado
 atualizado: 2026-12-16
-capa: v4-l-iracema.webp
+capa: v5-l-iracema.webp
 capa_alt: "Capa: "Iracema"."
-og: v4-l-iracema-og.jpg
+og: v5-l-iracema-og.jpg
 campanha: site-iracema
 schema: livro
 livro_nome: Iracema
