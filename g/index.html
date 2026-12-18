@@ -120,5 +120,23 @@
     document.querySelectorAll('[data-play]').forEach(function (a) { a.href += '&hl=en'; });
   }
 </script>
+<script>
+// A group invitation shared from the app (E2): /g/?<code>&utm_source=convite&utm_content=<place>. The store buttons carry
+// that on: the App Store as ct=convite-<place>, Google Play as utm_source=convite&utm_content=<place>, which the Android
+// app reads on its first launch. Set after the site's medir.js (deferred), which would otherwise write its own campaign.
+document.addEventListener('DOMContentLoaded', function () {
+  var q = new URLSearchParams(location.search);
+  if (q.get('utm_source') !== 'convite') return;
+  var place = (q.get('utm_content') || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').slice(0, 24);
+  var ct = 'convite' + (place ? '-' + place : '');
+  document.querySelectorAll('[data-store]').forEach(function (a) {
+    var u = new URL(a.href); u.searchParams.set('pt', '129355256'); u.searchParams.set('ct', ct); u.searchParams.set('mt', '8'); a.href = u.toString();
+  });
+  document.querySelectorAll('[data-play]').forEach(function (a) {
+    var u = new URL(a.href), r = new URLSearchParams({ utm_source: 'convite' }); if (place) r.set('utm_content', place);
+    u.searchParams.set('referrer', r.toString()); a.href = u.toString();
+  });
+});
+</script>
 </body>
 </html>

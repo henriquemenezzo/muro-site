@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Liga de dezembro · Muro</title>
+<title>A liga do mês · Muro</title>
 <!-- The App Store event "Liga de dezembro": muroapp.com.br/liga. With Muro on
      the phone, iOS opens the league in the app (universal link:
      .well-known/apple-app-site-association). Without it, this page. -->
-<meta name="description" content="A liga do Muro recomeça em 1º de dezembro. Cada página lida vale pontos, e os primeiros do mês sobem de divisão.">
+<meta name="description" content="A liga do Muro recomeça todo dia 1º. Cada página lida vale pontos, e os primeiros do mês sobem de divisão.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Muro">
 <meta property="og:locale" content="pt_BR">
-<meta property="og:title" content="Liga de dezembro · Muro">
-<meta property="og:description" content="A liga do Muro recomeça em 1º de dezembro. Cada página lida vale pontos, e os primeiros do mês sobem de divisão.">
+<meta property="og:title" content="A liga do mês · Muro">
+<meta property="og:description" content="A liga do Muro recomeça todo dia 1º. Cada página lida vale pontos, e os primeiros do mês sobem de divisão.">
 <meta property="og:image" content="https://muroapp.com.br/assets/previas/site.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
@@ -86,9 +86,9 @@
   <main>
     <!-- Opened without Muro (or on a computer). -->
     <section data-view="group">
-      <h1><span lang="pt-BR">A liga recomeça em 1º de dezembro</span><span lang="en">The league starts over on December 1</span></h1>
+      <h1><span lang="pt-BR">A liga recomeça todo dia 1º</span><span lang="en">The league starts over on the 1st of every month</span></h1>
       <p class="lede"><span lang="pt-BR">Cada página lida vale pontos, e os primeiros do mês sobem de divisão. Baixe o Muro e toque no link de novo: a liga abre no app.</span><span lang="en">Every page you read scores points, and the month’s top readers move up a division. Get Muro, then tap the link again: the league opens in the app.</span></p>
-      <a class="store" data-store href="https://apps.apple.com/br/app/id6808436578"><span lang="pt-BR">Baixar na App Store</span><span lang="en">Download on the App Store</span></a>
+      <a class="store" data-store data-ct="site-liga" href="https://apps.apple.com/br/app/id6808436578?pt=129355256&amp;ct=site-liga&amp;mt=8"><span lang="pt-BR">Baixar na App Store</span><span lang="en">Download on the App Store</span></a>
       <p class="aside"><span lang="pt-BR">Já tem o Muro? Abra este link no iPhone e a liga abre no app.</span><span lang="en">Already have Muro? Open this link on your iPhone and the league opens in the app.</span></p>
     </section>
 
@@ -108,9 +108,28 @@
   root.lang = saved || (/^pt/i.test(navigator.language || '') ? 'pt-BR' : 'en');
   root.setAttribute('data-show', 'group');
   if (root.lang === 'en') {
-    document.title = 'December League · Muro';
-    document.querySelector('[data-store]').href = 'https://apps.apple.com/us/app/id6808436578';
+    document.title = 'The monthly league · Muro';
+    var s0 = document.querySelector('[data-store]'); s0.href = s0.href.replace('/br/app/', '/us/app/');
   }
+</script>
+<script>
+// Android: the store is Google Play (this link is also the app's on Android, which opens it when Muro is there).
+if (/Android/i.test(navigator.userAgent)) {
+  var a = document.querySelector('[data-store]'), en = document.documentElement.lang === 'en';
+  a.href = 'https://play.google.com/store/apps/details?id=com.riklima.muro.android&referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-liga' + (en ? '&hl=en' : '');
+  a.setAttribute('data-ct', 'site-liga');
+  a.querySelectorAll('span').forEach(function (s) { s.textContent = s.lang === 'en' ? 'Get it on Google Play' : 'Baixar no Google Play'; });
+  // the store's version (12) doesn't open /liga yet: for whoever has Muro, a button that opens the app by its package
+  // (no app: Chrome falls back to Google Play). From the version that handles /liga on, the plain link opens it too.
+  var open = document.createElement('a'); open.className = 'store alt'; open.setAttribute('data-open', '');
+  open.href = 'intent://muroapp.com.br/liga#Intent;scheme=https;package=com.riklima.muro.android;S.browser_fallback_url=' + encodeURIComponent(a.href) + ';end';
+  open.textContent = en ? 'Open Muro' : 'Abrir o Muro';
+  open.style.cssText = 'display:block;margin:12px auto 0;width:max-content;background:#2b2b2b;color:#eee';
+  a.parentNode.insertBefore(open, a.nextSibling);
+  // the Android app opens these links only from version 13 on: until then, the honest line is "open the app"
+  document.querySelectorAll('.aside span').forEach(function (s) { s.textContent = s.lang === 'en' ? 'Already have Muro? Tap Open Muro.' : 'Já tem o Muro? Toque em Abrir o Muro.'; });
+  document.querySelectorAll('.lede span').forEach(function (s) { s.innerHTML = s.innerHTML.replace('Baixe o Muro e toque no link de novo: a liga abre no app.', 'Baixe o Muro e entre na liga pelo app.').replace('Get Muro, then tap the link again: the league opens in the app.', 'Get Muro and join the league in the app.'); });
+}
 </script>
 </body>
 </html>

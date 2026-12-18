@@ -88,7 +88,7 @@
     <section data-view="group">
       <h1><span lang="pt-BR">Ache qualquer palavra no livro inteiro</span><span lang="en">Find any word in the whole book</span></h1>
       <p class="lede"><span lang="pt-BR">Toque na lupa, embaixo do Aa, e o resultado abre a página com a palavra marcada. Baixe o Muro e toque no link de novo: a busca abre no app.</span><span lang="en">Tap the magnifying glass under Aa, and the result opens the page with the word marked. Get Muro, then tap the link again: the search opens in the app.</span></p>
-      <a class="store" data-store href="https://apps.apple.com/br/app/id6808436578"><span lang="pt-BR">Baixar na App Store</span><span lang="en">Download on the App Store</span></a>
+      <a class="store" data-store data-ct="site-buscar" href="https://apps.apple.com/br/app/id6808436578?pt=129355256&amp;ct=site-buscar&amp;mt=8"><span lang="pt-BR">Baixar na App Store</span><span lang="en">Download on the App Store</span></a>
       <p class="aside"><span lang="pt-BR">Já tem o Muro? Abra este link no iPhone e a busca abre no livro que você está lendo.</span><span lang="en">Already have Muro? Open this link on your iPhone and the search opens in the book you’re reading.</span></p>
     </section>
 
@@ -109,8 +109,20 @@
   root.setAttribute('data-show', 'group');
   if (root.lang === 'en') {
     document.title = 'Search Your Book · Muro';
-    document.querySelector('[data-store]').href = 'https://apps.apple.com/us/app/id6808436578';
+    var s0 = document.querySelector('[data-store]'); s0.href = s0.href.replace('/br/app/', '/us/app/');
   }
+</script>
+<script>
+// Android: the store is Google Play (this link is also the app's on Android, which opens it when Muro is there).
+if (/Android/i.test(navigator.userAgent)) {
+  var a = document.querySelector('[data-store]'), en = document.documentElement.lang === 'en';
+  a.href = 'https://play.google.com/store/apps/details?id=com.riklima.muro.android&referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-buscar' + (en ? '&hl=en' : '');
+  a.setAttribute('data-ct', 'site-buscar');
+  a.querySelectorAll('span').forEach(function (s) { s.textContent = s.lang === 'en' ? 'Get it on Google Play' : 'Baixar no Google Play'; });
+  // the Android app opens these links only from version 13 on: until then, the honest line is "open the app"
+  document.querySelectorAll('.aside span').forEach(function (s) { s.textContent = s.lang === 'en' ? 'Already have Muro? Just open the app.' : 'Já tem o Muro? É só abrir o app.'; });
+  document.querySelectorAll('.lede span').forEach(function (s) { s.innerHTML = s.innerHTML.replace('Baixe o Muro e toque no link de novo: a liga abre no app.', 'Baixe o Muro e entre na liga pelo app.').replace('Get Muro, then tap the link again: the league opens in the app.', 'Get Muro and join the league in the app.'); });
+}
 </script>
 </body>
 </html>
