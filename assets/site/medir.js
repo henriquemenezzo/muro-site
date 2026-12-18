@@ -1,7 +1,7 @@
 // Muro · what the site measures. Written to /assets/site/medir.js by fonte/lojas.py, from fonte/config.py: edit there.
 // Everything runs in its own scope: no name here can clash with one an app's built-in browser adds to the page.
 (() => {
-  const GTM = '', PT = '';
+  const GTM = '', PT = '129355256';
   const w = window, d = document, root = d.documentElement;
   // Cloudflare Web Analytics: visits and where they came from (Google, ChatGPT, Perplexity…), with no cookies and nothing per person
   try { if (location.hostname === 'muroapp.com.br') { const cf = d.createElement('script'); cf.defer = true; cf.src = 'https://static.cloudflareinsights.com/beacon.min.js';
