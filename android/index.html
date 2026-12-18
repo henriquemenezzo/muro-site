@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Muro para Android: bloqueie o Instagram até ler · Muro</title>
+<meta name="description" content="O Muro no Android bloqueia o Instagram, o TikTok e os apps que você escolher até você ler as páginas do dia. Grátis no Google Play.">
+<link rel="canonical" href="https://muroapp.com.br/android/">
+<link rel="alternate" hreflang="pt-BR" href="https://muroapp.com.br/android/">
+<link rel="alternate" hreflang="en" href="https://muroapp.com.br/en/android/">
+<link rel="alternate" hreflang="x-default" href="https://muroapp.com.br/android/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Muro">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://muroapp.com.br/android/">
+<meta property="og:title" content="Muro para Android: bloqueie o Instagram até ler">
+<meta property="og:description" content="O Muro no Android bloqueia o Instagram, o TikTok e os apps que você escolher até você ler as páginas do dia. Grátis no Google Play.">
+<meta property="og:image" content="https://muroapp.com.br/assets/previas/android.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="As folhas do logo do Muro ao lado do título “Muro no Android.”">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#101010">
+<link rel="icon" href="/assets/muro.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+  :root{
+    --night:#101010;
+    --paper:#f4f4f4;
+    --sheet:#ffffff;
+    --ink:#141414;
+    --ink-soft:#616161;
+    --rule:#ececec;
+    --light:#eeeeee;
+    --light-soft:#9b9b9b;
+    --serif:Charter,"Bitstream Charter","Iowan Old Style",Georgia,serif;
+    --sans:"Helvetica Neue",Helvetica,Arial,sans-serif;
+    --side:max(24px,env(safe-area-inset-left),env(safe-area-inset-right));
+    /* the page grows with the screen: 1120 on a laptop, up to 2200 on a big monitor */
+    --maxw:clamp(1120px,86vw,2200px);
+    --gap-sec:clamp(112px,12vw,260px);
+    --gap-in:clamp(32px,3vw,64px);
+    /* the reading text: 17 px on a laptop, growing with the page on a big monitor */
+    --fs:clamp(17px,1.18vw,26px);
+    /* where the section list rests, and where a title lands when you jump to it */
+    --stick:clamp(32px,3vw,64px);
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;background:var(--night);scroll-behavior:smooth}
+  body{margin:0;background:var(--night);color:var(--light);font-family:var(--sans);
+       font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  h1,h2{margin:0;font-family:var(--serif);font-weight:400;text-wrap:balance}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  /* one language at a time: the script at the end picks it, from the link, the last choice or Portuguese */
+  html[lang="pt-BR"] [lang="en"],html[lang="en"] [lang="pt-BR"]{display:none}
+  /* a link to #pt or #en opens the page at its very top, icon and title in view */
+  section{scroll-margin-top:100vh}
+
+  .bar{display:flex;align-items:center;justify-content:center;max-width:calc(var(--maxw) + 2 * var(--side));margin:0 auto;padding:clamp(28px,2.2vw,52px) var(--side)}
+  .brand{display:flex;align-items:center;gap:.5em;font-size:clamp(18px,1.25vw,30px);font-weight:500;text-decoration:none}
+  .brand:focus-visible{outline:2px solid var(--light);outline-offset:6px;border-radius:24%}
+  /* the app icon as it sits on the home screen: rounded square, a soft shadow,
+     and a glass edge like the iOS 26 icons, a thin rim catching the light at the top left and again at the bottom right */
+  .appicon{position:relative;display:block;aspect-ratio:1;border-radius:22.5%;
+       box-shadow:0 10px 28px rgba(0,0,0,.45),0 2px 6px rgba(0,0,0,.3)}
+  .appicon img{display:block;width:100%;height:100%;border-radius:inherit}
+  .appicon::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.5px;pointer-events:none;
+       background:linear-gradient(145deg,rgba(255,255,255,.6),rgba(255,255,255,.1) 34%,rgba(255,255,255,.04) 62%,rgba(255,255,255,.32));
+       -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;
+       mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
+  .appicon::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+       background:linear-gradient(170deg,rgba(255,255,255,.13),rgba(255,255,255,.03) 38%,rgba(255,255,255,0) 55%)}
+  .bar .appicon{width:clamp(64px,5.2vw,144px);box-shadow:0 10px 26px rgba(0,0,0,.45),0 2px 6px rgba(0,0,0,.3)}
+
+  /* the title on the night, in Charter thinned by an outline in the night's own colour */
+  .head{text-align:center;padding:clamp(20px,2.2vw,52px) var(--side) clamp(56px,5.6vw,128px)}
+  h1{font-size:clamp(40px,4.4vw,112px);line-height:1.04;letter-spacing:-.022em;-webkit-text-stroke:.018em var(--night)}
+  h1 em{font-style:italic}
+  .updated{margin:clamp(14px,1.2vw,28px) 0 0;color:var(--light-soft);font-size:clamp(14px,1vw,24px)}
+
+  /* the paper comes up over the night, like the app's own sheets */
+  .paper{position:relative;background:var(--paper);color:var(--ink);border-radius:32px 32px 0 0}
+  /* the list of sections on the left, the text on the right, in the 4 : 7 split of the home's questions; the edges are the
+     home's inner line (--maxw less 24 px a side, where its last card and its footer sit), so list and footer share one edge */
+  .doc{max-width:calc(var(--maxw) - 48px + 2 * var(--side));margin:0 auto;padding:clamp(56px,5.6vw,128px) var(--side) clamp(88px,8vw,180px);
+       display:block}
+  .toc{position:sticky;top:var(--stick);max-height:calc(100vh - 2 * var(--stick));overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none}
+  .toc::-webkit-scrollbar{display:none}
+  .toc ol{list-style:none;margin:0;padding:0}
+  .toc a{display:block;padding:.34em 0;max-width:24em;color:var(--ink-soft);text-decoration:none;
+       font-size:clamp(14px,.95vw,21px);line-height:1.36;transition:color .2s}
+  .toc a:hover,.toc a[aria-current]{color:var(--ink)}
+  .toc a:focus-visible{outline:2px solid var(--ink);outline-offset:2px;border-radius:4px}
+
+  /* the reading measure: about 68 characters a line */
+  .text{max-width:33em;font-size:var(--fs);line-height:1.6;overflow-wrap:break-word}
+  .text .lede{margin:0;font-family:var(--serif);font-size:clamp(20px,1.6vw,38px);line-height:1.42;letter-spacing:-.006em;
+       -webkit-text-stroke:.012em var(--paper);text-wrap:pretty}
+  .text h2{margin:clamp(56px,5vw,120px) 0 clamp(14px,1.1vw,26px);font-size:clamp(24px,1.95vw,46px);line-height:1.16;letter-spacing:-.012em;
+       -webkit-text-stroke:.016em var(--paper);scroll-margin-top:var(--stick)}
+  .text p{margin:0 0 1em;text-wrap:pretty}
+  .text p.soft{margin-top:2.4em;color:var(--ink-soft)}
+  .text ul,.text ol{margin:0 0 1em;padding-left:1.3em}
+  .text li{margin:0 0 .55em;padding-left:.2em;text-wrap:pretty}
+  .text li::marker{color:var(--ink-soft)}
+  .text strong{font-weight:600}
+  .text a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--ink);text-decoration-thickness:1px;text-underline-offset:.22em;overflow-wrap:anywhere}
+  .text a:hover{text-decoration-thickness:2px}
+  .text a:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:3px}
+
+  footer{background:var(--paper);color:var(--ink-soft);font-size:clamp(14px,.9vw,21px);padding:clamp(16px,1.6vw,36px) var(--side) clamp(40px,3.5vw,80px)}
+  footer > div{max-width:calc(var(--maxw) - 48px);margin:0 auto;display:flex;justify-content:space-between;gap:16px}
+  footer a{color:var(--ink-soft);text-decoration:none}
+  footer a:hover,footer a[aria-current]{color:var(--ink)}
+  footer nav{display:flex;gap:20px;flex-wrap:wrap}
+  .lang{all:unset;cursor:pointer;color:var(--ink-soft)}
+  .lang:hover{color:var(--ink)}
+  footer a:focus-visible,.lang:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:3px}
+
+  /* a phone: one column, no list */
+  @media (max-width:860px){
+    .doc{display:block;padding-top:48px;padding-bottom:96px}
+    .toc{display:none}
+    .text{margin:0 auto}
+    footer > div{flex-direction:column;gap:12px}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.toc a{transition:none}}
+
+  .text{margin:0 auto}
+  .sub{max-width:30em;margin:clamp(14px,1.2vw,28px) auto 0;color:var(--light-soft);font-size:clamp(16px,1.15vw,26px);line-height:1.45;text-wrap:balance}
+  /* the stores, as on the home */
+  .stores{display:inline-grid;grid-template-columns:1fr 1fr;gap:clamp(10px,.7vw,16px);margin-top:clamp(28px,2.4vw,56px)}
+  .stores.one{grid-template-columns:1fr}
+  .store{display:flex;align-items:center;justify-content:center;gap:.62em;padding:.56em 1.25em .56em 1em;border-radius:999px;white-space:nowrap;
+       background:var(--light);color:var(--night);text-decoration:none;font-size:clamp(16px,1.1vw,26px);transition:background .2s}
+  .store:hover{background:#fff}
+  .store:focus-visible{outline:2px solid var(--light);outline-offset:3px}
+  .store svg{width:1.32em;height:1.32em;flex:none;fill:currentColor}
+  .store span{display:flex;flex-direction:column;align-items:flex-start;text-align:left}
+  .store small{font-size:.66em;line-height:1.15;color:#4a4a4a}
+  .store b{font-size:1em;line-height:1.15;font-weight:500;letter-spacing:-.01em}
+  .store.alt{background:#2b2b2b;color:var(--light)}
+  .store.alt:hover{background:#333}
+  .store.alt small{color:#9b9b9b}
+  .other{margin:16px 0 0;color:var(--light-soft);font-size:clamp(14px,1vw,22px)}
+  .other a{color:var(--light);text-underline-offset:.22em}
+  /* the store's own pictures, raw, in a row that slides on a phone */
+  .shots{display:flex;gap:clamp(12px,1.2vw,24px);max-width:calc(var(--maxw) - 48px);margin:0 auto;padding:0 var(--side) clamp(48px,4vw,96px);
+       overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;justify-content:center}
+  .shots::-webkit-scrollbar{display:none}
+  .shots img,.shots a{flex:1 1 0;min-width:0;max-width:330px}
+  .shots img{width:100%;height:auto;border-radius:clamp(14px,1.2vw,24px);scroll-snap-align:center;background:#111}
+  .paper .shots{padding-top:clamp(48px,4vw,96px)}
+  @media (max-width:860px){.shots{justify-content:flex-start;padding-left:24px;padding-right:24px}.shots img,.shots a{flex:none;width:62vw;max-width:none}}
+  /* the facts: label and value, one per line */
+  .facts{margin:0 0 1em;display:grid;grid-template-columns:minmax(8em,auto) 1fr;gap:.55em 1.4em}
+  .facts dt{color:var(--ink-soft)}
+  .facts dd{margin:0}
+  @media (max-width:520px){.facts{grid-template-columns:1fr;gap:.1em}.facts dd{margin-bottom:.7em}}
+  /* downloads: quiet pills on the paper */
+  .dl{display:flex;flex-wrap:wrap;gap:10px;margin:.4em 0 1.2em}
+  .dl a{display:inline-flex;align-items:center;gap:.5em;padding:.5em 1em;border-radius:999px;background:#e7e7e7;color:var(--ink);text-decoration:none;font-size:.9em}
+  .dl a:hover{background:#dcdcdc}
+  .dl a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+  .logos{margin:.6em 0 1em}.logos img{width:120px;height:120px}
+  .logos figure{margin:0;display:flex;flex-direction:column;gap:8px;font-size:.8em;color:var(--ink-soft)}
+  .logos .tile{width:120px;height:120px;border-radius:24px;display:grid;place-items:center}
+  .logos .tile img{width:84px;height:84px}
+  .quote{margin:1.2em 0;padding:0 0 0 1em;border-left:2px solid #d6d6d6;font-family:var(--serif);font-size:1.08em}
+  .text .lede + p{margin-top:1.1em}
+  .steps{counter-reset:s;list-style:none;padding:0 !important}
+  .steps li{counter-increment:s;position:relative;padding-left:2.2em !important;margin-bottom:1em !important}
+  .steps li::before{content:counter(s);position:absolute;left:0;top:.05em;width:1.5em;height:1.5em;border-radius:50%;background:#e4e4e4;
+       font-size:.85em;display:grid;place-items:center;color:var(--ink)}
+  .pitch{display:grid;grid-template-columns:1fr 1fr;gap:1.4em;margin:.4em 0 1em}
+  .pitch div{background:#ebebeb;border-radius:18px;padding:1.1em 1.2em}
+  .pitch h3{margin:0 0 .5em;font:400 1.12em/1.2 var(--serif)}
+  .pitch ul{margin:0}
+  @media (max-width:640px){.pitch{grid-template-columns:1fr}}
+  .form{display:grid;gap:.7em;margin:.6em 0 1em;max-width:30em}
+  .form label{display:grid;gap:.25em;font-size:.85em;color:var(--ink-soft)}
+  .form input,.form textarea{font:inherit;font-size:1rem;color:var(--ink);background:#fff;border:0;border-radius:12px;padding:.7em .9em;box-shadow:inset 0 0 0 1px #dedede}
+  .form input:focus-visible,.form textarea:focus-visible{outline:2px solid var(--ink);outline-offset:1px}
+  .form button{justify-self:start;font:inherit;font-size:.95em;border:0;border-radius:999px;padding:.7em 1.3em;background:var(--ink);color:#fff;cursor:pointer}
+  .form button:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+  .copy{all:unset;cursor:pointer;font-size:.8em;color:var(--ink-soft);margin-left:.6em}
+  .copy:hover{color:var(--ink)}
+  .copy:focus-visible{outline:2px solid var(--ink);outline-offset:2px;border-radius:3px}
+</style>
+<script src="/assets/site/medir.js" defer></script>
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="/"><span class="appicon"><img src="/assets/home/img/icone.webp" alt="" width="256" height="256"></span><span class="sr">Voltar ao Muro</span></a>
+</header>
+<main>
+  <div class="head">
+    <h1><em>Muro</em> no Android</h1>
+    <p class="sub">Bloqueie o Instagram, o TikTok e o que mais te distrai até ler as páginas do dia.</p>
+    <div class="stores one"><a class="store" data-ct="site-android-topo" href="https://play.google.com/store/apps/details?id=com.riklima.muro.android&amp;referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dsite-android-topo"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924z"/><path fill="#34A853" d="M13.544 10.989l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973z"/><path fill="#FBBC04" d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594z"/><path fill="#EA4335" d="M13.544 13.056l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span><small>Disponível no</small><b>Google Play</b></span></a></div>
+    <p class="other">Tem iPhone? <a data-ct="site-android-topo" href="https://apps.apple.com/br/app/id6808436578?pt=129355256&amp;ct=site-android-topo&amp;mt=8">Baixe na App Store</a></p>
+  </div>
+  <div class="paper">
+    <div class="shots"><img src="/assets/site/android/pt-2.webp" alt="Bloqueie os apps que te viciam: Instagram, TikTok, YouTube e X com cadeado" width="656" height="1311" loading="lazy" decoding="async"><img src="/assets/site/android/pt-1.webp" alt="Leia mais, role menos: um livro aberto no Muro" width="656" height="1311" loading="lazy" decoding="async"><img src="/assets/site/android/pt-5.webp" alt="Grife, anote e guarde o que importa" width="656" height="1311" loading="lazy" decoding="async"><img src="/assets/site/android/pt-7.webp" alt="Uma liga de leitores, todo mês" width="656" height="1311" loading="lazy" decoding="async"></div>
+    <div class="doc"><div class="text">
+      <p class="lede">É o mesmo Muro do iPhone: você escolhe os apps que te puxam pro celular e quantas páginas quer ler por dia. Até ler, eles ficam fechados. Leu, abriu.</p>
+
+      <h2>Como o bloqueio funciona no Android</h2>
+      <p>No Android não existe um Tempo de Uso como o da Apple, então o <span translate="no">Muro</span> pede quatro permissões do próprio sistema e explica cada uma antes de abrir a tela de ajustes:</p>
+      <ul>
+        <li><strong>Acesso ao uso</strong>, pra saber qual app veio pra frente. Nunca o que acontece dentro dele.</li>
+        <li><strong>Sobrepor a outros apps</strong>, pra mostrar a tela do <span translate="no">Muro</span> por cima do app que está esperando a sua leitura.</li>
+        <li><strong>Notificações</strong>, porque o Android exige um aviso fixo enquanto o Foco está ligado. Ele mostra quantas páginas faltam.</li>
+        <li><strong>Sempre ativo</strong>, fora da economia de bateria, pra o Android não fechar o Foco durante a noite.</li>
+      </ul>
+      <p>A lista dos apps que você escolheu fica só no seu celular. Não vai pra sua conta nem pro servidor.</p>
+
+      <h2>Xiaomi, Redmi, POCO e Samsung</h2>
+      <p>Alguns celulares fecham apps por conta própria pra economizar bateria. Nos Xiaomi, Redmi e POCO, o <span translate="no">Muro</span> também pede pra entrar no <strong>Início automático</strong>. Sem isso, o bloqueio pode sumir de um dia pro outro. Nos Samsung, confira em Configurações › Bateria que o <span translate="no">Muro</span> não está em <strong>Apps em suspensão</strong>. Se o bloqueio parar, abra o <span translate="no">Muro</span> uma vez e ele volta a segurar os apps.</p>
+
+      <h2>iPhone e Android na mesma conta</h2>
+      <p>Com uma conta, seus livros, notas, grifos e a sua ofensiva vão junto quando você troca de celular, de iPhone pra Android ou o contrário. Entre com o e-mail ou com o Google.</p>
+
+      <h2>Quanto custa</h2>
+      <p>Ler é grátis. O bloqueio dos apps faz parte do Premium: R$ 24,90 por mês ou R$ 149,90 por ano, pago pelo Google Play. Você ganha 3 dias de Foco sem precisar de cartão e, depois, mais 7 dias grátis pela loja. Cancela quando quiser no próprio Google Play.</p>
+
+      <h2>Perguntas</h2>
+      <p><strong>Funciona no meu celular?</strong><br>Funciona do Android 8 em diante.</p>
+      <p><strong>O <span translate="no">Muro</span> vê o que eu faço nos apps?</strong><br>Não. Ele só sabe qual app está aberto na tela, pra saber se é um dos que você bloqueou.</p>
+      <p><strong>E se eu precisar de um app antes de ler?</strong><br>Na tela do <span translate="no">Muro</span>, peça uma pausa de 15, 30 ou 60 minutos. Você não perde a ofensiva.</p>
+      <p><strong>Quais livros eu consigo ler?</strong><br>Seis clássicos já vêm de graça no app, e você abre os seus em PDF ou EPUB.</p>
+      <p class="soft">Os detalhes de cada permissão estão na <a href="/privacidade.html#pt-foco-no-android">Política de Privacidade</a>.</p>
+    </div></div>
+
+  </div>
+</main>
+<footer>
+  <div>
+    <span translate="no">Muro</span>
+    <nav aria-label="Rodapé">
+      <a href="/blog/">Blog</a>
+      <a href="/privacidade.html">Privacidade</a>
+      <a href="/termos.html">Termos de Uso</a>
+      <a href="/imprensa/">Imprensa</a>
+      <a href="/criadores/">Criadores</a>
+      <a href="/en/android/" hreflang="en">English</a>
+    </nav>
+  </div>
+</footer>
+<script>
+{ // the partner form: nothing is sent from the page; it opens an e-mail, filled in, to send from the person's own mail
+  const f = document.querySelector('[data-form]');
+  if (f) f.addEventListener('submit', e => {
+    e.preventDefault(); const d = new FormData(f), en = document.documentElement.lang === 'en';
+    const body = [...d.entries()].map(([k, v]) => k + ': ' + v).join('\n');
+    location.href = 'mailto:' + f.dataset.form + '?subject=' + encodeURIComponent((en ? 'Muro partnership: ' : 'Parceria Muro: ') + (d.get(en ? 'Profile' : 'Perfil') || '')) + '&body=' + encodeURIComponent(body);
+  });
+}
+{ // "Copiar": copies the text of the block it sits in (press texts)
+  document.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click', async () => {
+    const t = document.getElementById(b.dataset.copy).innerText.trim();
+    try { await navigator.clipboard.writeText(t); const o = b.textContent; b.textContent = b.dataset.done; setTimeout(() => b.textContent = o, 1600); } catch (e) {}
+  }));
+}
+</script>
+</body>
+</html>

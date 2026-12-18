@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Creators: partner with Muro · Muro</title>
+<meta name="description" content="For creators who talk about reading more and scrolling less: Premium, your own code with a free month for followers, and commission on every subscription.">
+<link rel="canonical" href="https://muroapp.com.br/en/creators/">
+<link rel="alternate" hreflang="pt-BR" href="https://muroapp.com.br/criadores/">
+<link rel="alternate" hreflang="en" href="https://muroapp.com.br/en/creators/">
+<link rel="alternate" hreflang="x-default" href="https://muroapp.com.br/criadores/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Muro">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://muroapp.com.br/en/creators/">
+<meta property="og:title" content="Creators: partner with Muro · Muro">
+<meta property="og:description" content="For creators who talk about reading more and scrolling less: Premium, your own code with a free month for followers, and commission on every subscription.">
+<meta property="og:image" content="https://muroapp.com.br/assets/previas/creators-en.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="The leaves of the Muro logo beside the title “For creators.”">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#101010">
+<link rel="icon" href="/assets/muro.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+  :root{
+    --night:#101010;
+    --paper:#f4f4f4;
+    --sheet:#ffffff;
+    --ink:#141414;
+    --ink-soft:#616161;
+    --rule:#ececec;
+    --light:#eeeeee;
+    --light-soft:#9b9b9b;
+    --serif:Charter,"Bitstream Charter","Iowan Old Style",Georgia,serif;
+    --sans:"Helvetica Neue",Helvetica,Arial,sans-serif;
+    --side:max(24px,env(safe-area-inset-left),env(safe-area-inset-right));
+    /* the page grows with the screen: 1120 on a laptop, up to 2200 on a big monitor */
+    --maxw:clamp(1120px,86vw,2200px);
+    --gap-sec:clamp(112px,12vw,260px);
+    --gap-in:clamp(32px,3vw,64px);
+    /* the reading text: 17 px on a laptop, growing with the page on a big monitor */
+    --fs:clamp(17px,1.18vw,26px);
+    /* where the section list rests, and where a title lands when you jump to it */
+    --stick:clamp(32px,3vw,64px);
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;background:var(--night);scroll-behavior:smooth}
+  body{margin:0;background:var(--night);color:var(--light);font-family:var(--sans);
+       font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  h1,h2{margin:0;font-family:var(--serif);font-weight:400;text-wrap:balance}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  /* one language at a time: the script at the end picks it, from the link, the last choice or Portuguese */
+  html[lang="pt-BR"] [lang="en"],html[lang="en"] [lang="pt-BR"]{display:none}
+  /* a link to #pt or #en opens the page at its very top, icon and title in view */
+  section{scroll-margin-top:100vh}
+
+  .bar{display:flex;align-items:center;justify-content:center;max-width:calc(var(--maxw) + 2 * var(--side));margin:0 auto;padding:clamp(28px,2.2vw,52px) var(--side)}
+  .brand{display:flex;align-items:center;gap:.5em;font-size:clamp(18px,1.25vw,30px);font-weight:500;text-decoration:none}
+  .brand:focus-visible{outline:2px solid var(--light);outline-offset:6px;border-radius:24%}
+  /* the app icon as it sits on the home screen: rounded square, a soft shadow,
+     and a glass edge like the iOS 26 icons, a thin rim catching the light at the top left and again at the bottom right */
+  .appicon{position:relative;display:block;aspect-ratio:1;border-radius:22.5%;
+       box-shadow:0 10px 28px rgba(0,0,0,.45),0 2px 6px rgba(0,0,0,.3)}
+  .appicon img{display:block;width:100%;height:100%;border-radius:inherit}
+  .appicon::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.5px;pointer-events:none;
+       background:linear-gradient(145deg,rgba(255,255,255,.6),rgba(255,255,255,.1) 34%,rgba(255,255,255,.04) 62%,rgba(255,255,255,.32));
+       -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;
+       mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
+  .appicon::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+       background:linear-gradient(170deg,rgba(255,255,255,.13),rgba(255,255,255,.03) 38%,rgba(255,255,255,0) 55%)}
+  .bar .appicon{width:clamp(64px,5.2vw,144px);box-shadow:0 10px 26px rgba(0,0,0,.45),0 2px 6px rgba(0,0,0,.3)}
+
+  /* the title on the night, in Charter thinned by an outline in the night's own colour */
+  .head{text-align:center;padding:clamp(20px,2.2vw,52px) var(--side) clamp(56px,5.6vw,128px)}
+  h1{font-size:clamp(40px,4.4vw,112px);line-height:1.04;letter-spacing:-.022em;-webkit-text-stroke:.018em var(--night)}
+  h1 em{font-style:italic}
+  .updated{margin:clamp(14px,1.2vw,28px) 0 0;color:var(--light-soft);font-size:clamp(14px,1vw,24px)}
+
+  /* the paper comes up over the night, like the app's own sheets */
+  .paper{position:relative;background:var(--paper);color:var(--ink);border-radius:32px 32px 0 0}
+  /* the list of sections on the left, the text on the right, in the 4 : 7 split of the home's questions; the edges are the
+     home's inner line (--maxw less 24 px a side, where its last card and its footer sit), so list and footer share one edge */
+  .doc{max-width:calc(var(--maxw) - 48px + 2 * var(--side));margin:0 auto;padding:clamp(56px,5.6vw,128px) var(--side) clamp(88px,8vw,180px);
+       display:block}
+  .toc{position:sticky;top:var(--stick);max-height:calc(100vh - 2 * var(--stick));overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none}
+  .toc::-webkit-scrollbar{display:none}
+  .toc ol{list-style:none;margin:0;padding:0}
+  .toc a{display:block;padding:.34em 0;max-width:24em;color:var(--ink-soft);text-decoration:none;
+       font-size:clamp(14px,.95vw,21px);line-height:1.36;transition:color .2s}
+  .toc a:hover,.toc a[aria-current]{color:var(--ink)}
+  .toc a:focus-visible{outline:2px solid var(--ink);outline-offset:2px;border-radius:4px}
+
+  /* the reading measure: about 68 characters a line */
+  .text{max-width:33em;font-size:var(--fs);line-height:1.6;overflow-wrap:break-word}
+  .text .lede{margin:0;font-family:var(--serif);font-size:clamp(20px,1.6vw,38px);line-height:1.42;letter-spacing:-.006em;
+       -webkit-text-stroke:.012em var(--paper);text-wrap:pretty}
+  .text h2{margin:clamp(56px,5vw,120px) 0 clamp(14px,1.1vw,26px);font-size:clamp(24px,1.95vw,46px);line-height:1.16;letter-spacing:-.012em;
+       -webkit-text-stroke:.016em var(--paper);scroll-margin-top:var(--stick)}
+  .text p{margin:0 0 1em;text-wrap:pretty}
+  .text p.soft{margin-top:2.4em;color:var(--ink-soft)}
+  .text ul,.text ol{margin:0 0 1em;padding-left:1.3em}
+  .text li{margin:0 0 .55em;padding-left:.2em;text-wrap:pretty}
+  .text li::marker{color:var(--ink-soft)}
+  .text strong{font-weight:600}
+  .text a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--ink);text-decoration-thickness:1px;text-underline-offset:.22em;overflow-wrap:anywhere}
+  .text a:hover{text-decoration-thickness:2px}
+  .text a:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:3px}
+
+  footer{background:var(--paper);color:var(--ink-soft);font-size:clamp(14px,.9vw,21px);padding:clamp(16px,1.6vw,36px) var(--side) clamp(40px,3.5vw,80px)}
+  footer > div{max-width:calc(var(--maxw) - 48px);margin:0 auto;display:flex;justify-content:space-between;gap:16px}
+  footer a{color:var(--ink-soft);text-decoration:none}
+  footer a:hover,footer a[aria-current]{color:var(--ink)}
+  footer nav{display:flex;gap:20px;flex-wrap:wrap}
+  .lang{all:unset;cursor:pointer;color:var(--ink-soft)}
+  .lang:hover{color:var(--ink)}
+  footer a:focus-visible,.lang:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:3px}
+
+  /* a phone: one column, no list */
+  @media (max-width:860px){
+    .doc{display:block;padding-top:48px;padding-bottom:96px}
+    .toc{display:none}
+    .text{margin:0 auto}
+    footer > div{flex-direction:column;gap:12px}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.toc a{transition:none}}
+
+  .text{margin:0 auto}
+  .sub{max-width:30em;margin:clamp(14px,1.2vw,28px) auto 0;color:var(--light-soft);font-size:clamp(16px,1.15vw,26px);line-height:1.45;text-wrap:balance}
+  /* the stores, as on the home */
+  .stores{display:inline-grid;grid-template-columns:1fr 1fr;gap:clamp(10px,.7vw,16px);margin-top:clamp(28px,2.4vw,56px)}
+  .stores.one{grid-template-columns:1fr}
+  .store{display:flex;align-items:center;justify-content:center;gap:.62em;padding:.56em 1.25em .56em 1em;border-radius:999px;white-space:nowrap;
+       background:var(--light);color:var(--night);text-decoration:none;font-size:clamp(16px,1.1vw,26px);transition:background .2s}
+  .store:hover{background:#fff}
+  .store:focus-visible{outline:2px solid var(--light);outline-offset:3px}
+  .store svg{width:1.32em;height:1.32em;flex:none;fill:currentColor}
+  .store span{display:flex;flex-direction:column;align-items:flex-start;text-align:left}
+  .store small{font-size:.66em;line-height:1.15;color:#4a4a4a}
+  .store b{font-size:1em;line-height:1.15;font-weight:500;letter-spacing:-.01em}
+  .store.alt{background:#2b2b2b;color:var(--light)}
+  .store.alt:hover{background:#333}
+  .store.alt small{color:#9b9b9b}
+  .other{margin:16px 0 0;color:var(--light-soft);font-size:clamp(14px,1vw,22px)}
+  .other a{color:var(--light);text-underline-offset:.22em}
+  /* the store's own pictures, raw, in a row that slides on a phone */
+  .shots{display:flex;gap:clamp(12px,1.2vw,24px);max-width:calc(var(--maxw) - 48px);margin:0 auto;padding:0 var(--side) clamp(48px,4vw,96px);
+       overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;justify-content:center}
+  .shots::-webkit-scrollbar{display:none}
+  .shots img,.shots a{flex:1 1 0;min-width:0;max-width:330px}
+  .shots img{width:100%;height:auto;border-radius:clamp(14px,1.2vw,24px);scroll-snap-align:center;background:#111}
+  .paper .shots{padding-top:clamp(48px,4vw,96px)}
+  @media (max-width:860px){.shots{justify-content:flex-start;padding-left:24px;padding-right:24px}.shots img,.shots a{flex:none;width:62vw;max-width:none}}
+  /* the facts: label and value, one per line */
+  .facts{margin:0 0 1em;display:grid;grid-template-columns:minmax(8em,auto) 1fr;gap:.55em 1.4em}
+  .facts dt{color:var(--ink-soft)}
+  .facts dd{margin:0}
+  @media (max-width:520px){.facts{grid-template-columns:1fr;gap:.1em}.facts dd{margin-bottom:.7em}}
+  /* downloads: quiet pills on the paper */
+  .dl{display:flex;flex-wrap:wrap;gap:10px;margin:.4em 0 1.2em}
+  .dl a{display:inline-flex;align-items:center;gap:.5em;padding:.5em 1em;border-radius:999px;background:#e7e7e7;color:var(--ink);text-decoration:none;font-size:.9em}
+  .dl a:hover{background:#dcdcdc}
+  .dl a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+  .logos{margin:.6em 0 1em}.logos img{width:120px;height:120px}
+  .logos figure{margin:0;display:flex;flex-direction:column;gap:8px;font-size:.8em;color:var(--ink-soft)}
+  .logos .tile{width:120px;height:120px;border-radius:24px;display:grid;place-items:center}
+  .logos .tile img{width:84px;height:84px}
+  .quote{margin:1.2em 0;padding:0 0 0 1em;border-left:2px solid #d6d6d6;font-family:var(--serif);font-size:1.08em}
+  .text .lede + p{margin-top:1.1em}
+  .steps{counter-reset:s;list-style:none;padding:0 !important}
+  .steps li{counter-increment:s;position:relative;padding-left:2.2em !important;margin-bottom:1em !important}
+  .steps li::before{content:counter(s);position:absolute;left:0;top:.05em;width:1.5em;height:1.5em;border-radius:50%;background:#e4e4e4;
+       font-size:.85em;display:grid;place-items:center;color:var(--ink)}
+  .pitch{display:grid;grid-template-columns:1fr 1fr;gap:1.4em;margin:.4em 0 1em}
+  .pitch div{background:#ebebeb;border-radius:18px;padding:1.1em 1.2em}
+  .pitch h3{margin:0 0 .5em;font:400 1.12em/1.2 var(--serif)}
+  .pitch ul{margin:0}
+  @media (max-width:640px){.pitch{grid-template-columns:1fr}}
+  .form{display:grid;gap:.7em;margin:.6em 0 1em;max-width:30em}
+  .form label{display:grid;gap:.25em;font-size:.85em;color:var(--ink-soft)}
+  .form input,.form textarea{font:inherit;font-size:1rem;color:var(--ink);background:#fff;border:0;border-radius:12px;padding:.7em .9em;box-shadow:inset 0 0 0 1px #dedede}
+  .form input:focus-visible,.form textarea:focus-visible{outline:2px solid var(--ink);outline-offset:1px}
+  .form button{justify-self:start;font:inherit;font-size:.95em;border:0;border-radius:999px;padding:.7em 1.3em;background:var(--ink);color:#fff;cursor:pointer}
+  .form button:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+  .copy{all:unset;cursor:pointer;font-size:.8em;color:var(--ink-soft);margin-left:.6em}
+  .copy:hover{color:var(--ink)}
+  .copy:focus-visible{outline:2px solid var(--ink);outline-offset:2px;border-radius:3px}
+</style>
+<script src="/assets/site/medir.js" defer></script>
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="/en/"><span class="appicon"><img src="/assets/home/img/icone.webp" alt="" width="256" height="256"></span><span class="sr">Back to Muro</span></a>
+</header>
+<main>
+  <div class="head">
+    <h1><em>Creators</em></h1>
+    <p class="sub">Tell people who want to read more and scroll less about Muro, and earn from every subscription.</p>
+    
+  </div>
+  <div class="paper">
+    <div class="doc"><div class="text">
+      <p class="lede"><span translate="no">Muro</span> is a reading app for people who want to swap screen time for books. The apps you choose, like Instagram and TikTok, stay blocked until you read your pages for the day. Read, and they’re back.</p>
+      <p>If your audience wants to put the phone down, focus better or read more, we’d love to do it with you.</p>
+
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li><strong>You use Muro for real.</strong> We give you Premium so you can read with it before you talk about it.</li>
+        <li><strong>You get your own code and page</strong>, like muroapp.com.br/<em>yourname</em>. Whoever comes through them gets <strong>one month free on the yearly plan</strong>.</li>
+        <li><strong>You show it when it fits</strong>: a reel, stories, your monthly reading wrap-up. Muro makes a card of your reading day, straight to your story.</li>
+        <li><strong>You get 20% of every paid subscription</strong> that comes from your code, every month, for 12 months.</li>
+      </ol>
+
+      <div class="pitch">
+        <div><h3>What Muro offers</h3><ul>
+          <li>Premium for you</li>
+          <li>A code and a page with your name</li>
+          <li>A free month for your community</li>
+          <li>20% of every paid subscription, for 12 months</li>
+          <li>A group for your community in the app, if it fits</li></ul></div>
+        <div><h3>What we ask</h3><ul>
+          <li>Use the app before talking about it</li>
+          <li>Show it when it fits your content</li>
+          <li>No fixed script</li>
+          <li>No posting quota</li></ul></div>
+      </div>
+
+      <h2>For communities and clubs</h2>
+      <p>Book clubs, study groups and projects can have their own group in <span translate="no">Muro</span>, with a weekly ranking of who read the most. For a project, the commission can go to it.</p>
+      <p>An idea to start with: a 7-day reading challenge, you and your followers sharing each reading day on your stories.</p>
+
+      <h2>How the code works</h2>
+      <p><strong>On iPhone</strong>, your page opens the App Store’s redeem screen with the code filled in. <strong>On Android</strong>, people type the code in Google Play when subscribing (payment method › Redeem code). On both, the free month is for people who haven’t subscribed yet.</p>
+      <p>Only paid subscriptions count: someone who used the free month and cancelled isn’t part of the commission.</p>
+
+      <h2>Assets</h2>
+      <p>Real screens from the app, no frame and no mockup. Use them your way, in your own style.</p>
+    </div></div>
+    <div class="shots"><a href="/assets/criadores/01-capa-do-livro.png" download><img src="/assets/criadores/01-capa-do-livro.webp" alt="A book open in Muro" width="600" height="1305" loading="lazy" decoding="async"></a><a href="/assets/criadores/02-lendo.png" download><img src="/assets/criadores/02-lendo.webp" alt="Reading, with the page ring" width="600" height="1305" loading="lazy" decoding="async"></a><a href="/assets/criadores/04-leitura-de-hoje-feita.png" download><img src="/assets/criadores/04-leitura-de-hoje-feita.webp" alt="Today’s reading done" width="600" height="1305" loading="lazy" decoding="async"></a><a href="/assets/criadores/06-foco-pausa.png" download><img src="/assets/criadores/06-foco-pausa.webp" alt="Focus: asking for a break" width="600" height="1305" loading="lazy" decoding="async"></a></div>
+    <div class="doc" style="padding-top:0"><div class="text">
+      <div class="dl">
+        <a href="/assets/criadores/muro-telas.zip" download>Download the 6 screens and the icon (.zip)</a>
+        <a href="/en/press/">Logo and store screenshots</a>
+      </div>
+      <p>We’ll send screen recordings (opening a book, hitting the goal, Focus unlocking the apps) once you’re in.</p>
+
+      <h2>Want in?</h2>
+      <p>Message <a href="https://www.instagram.com/muro.app/">@muro.app</a> on Instagram, or fill this in: it opens a ready e-mail for you to send.</p>
+      <p>Have a big audience or do paid partnerships? Tell us in the form and we’ll talk about a proposal.</p>
+      <form class="form" data-form="henrique-lima-neves@hotmail.com">
+        <input type="hidden" name="Source" value="parceiro-criadores">
+        <label>Your name<input name="Name" autocomplete="name" required></label>
+        <label>Your profile (@ or link)<input name="Profile" required></label>
+        <label>What you talk about, and to whom<textarea name="Content" rows="3"></textarea></label>
+        <button type="submit">Open the e-mail</button>
+      </form>
+    </div></div>
+
+  </div>
+</main>
+<footer>
+  <div>
+    <span translate="no">Muro</span>
+    <nav aria-label="Footer">
+      <a href="/en/blog/">Blog</a>
+      <a href="/privacidade.html#en">Privacy</a>
+      <a href="/termos.html#en">Terms</a>
+      <a href="/en/press/">Press</a>
+      <a href="/en/creators/" aria-current="page">Creators</a>
+      <a href="/criadores/" hreflang="pt-BR">Português</a>
+    </nav>
+  </div>
+</footer>
+<script>
+{ // the partner form: nothing is sent from the page; it opens an e-mail, filled in, to send from the person's own mail
+  const f = document.querySelector('[data-form]');
+  if (f) f.addEventListener('submit', e => {
+    e.preventDefault(); const d = new FormData(f), en = document.documentElement.lang === 'en';
+    const body = [...d.entries()].map(([k, v]) => k + ': ' + v).join('\n');
+    location.href = 'mailto:' + f.dataset.form + '?subject=' + encodeURIComponent((en ? 'Muro partnership: ' : 'Parceria Muro: ') + (d.get(en ? 'Profile' : 'Perfil') || '')) + '&body=' + encodeURIComponent(body);
+  });
+}
+{ // "Copiar": copies the text of the block it sits in (press texts)
+  document.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click', async () => {
+    const t = document.getElementById(b.dataset.copy).innerText.trim();
+    try { await navigator.clipboard.writeText(t); const o = b.textContent; b.textContent = b.dataset.done; setTimeout(() => b.textContent = o, 1600); } catch (e) {}
+  }));
+}
+</script>
+</body>
+</html>

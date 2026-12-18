@@ -19,6 +19,42 @@
     <loc>https://muroapp.com.br/termos.html</loc>
   </url>
   <url>
+    <loc>https://muroapp.com.br/android/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://muroapp.com.br/android/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://muroapp.com.br/en/android/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://muroapp.com.br/android/"/>
+  </url>
+  <url>
+    <loc>https://muroapp.com.br/en/android/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://muroapp.com.br/android/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://muroapp.com.br/en/android/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://muroapp.com.br/android/"/>
+  </url>
+  <url>
+    <loc>https://muroapp.com.br/imprensa/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://muroapp.com.br/imprensa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://muroapp.com.br/en/press/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://muroapp.com.br/imprensa/"/>
+  </url>
+  <url>
+    <loc>https://muroapp.com.br/en/press/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://muroapp.com.br/imprensa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://muroapp.com.br/en/press/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://muroapp.com.br/imprensa/"/>
+  </url>
+  <url>
+    <loc>https://muroapp.com.br/criadores/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://muroapp.com.br/criadores/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://muroapp.com.br/en/creators/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://muroapp.com.br/criadores/"/>
+  </url>
+  <url>
+    <loc>https://muroapp.com.br/en/creators/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://muroapp.com.br/criadores/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://muroapp.com.br/en/creators/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://muroapp.com.br/criadores/"/>
+  </url>
+  <url>
     <loc>https://muroapp.com.br/como/bloquear-redes-para-estudar/</loc>
     <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://muroapp.com.br/como/bloquear-redes-para-estudar/"/>
