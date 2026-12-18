@@ -33,7 +33,11 @@ MONTHS = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', '
 SAME_AS = [f'https://apps.apple.com/app/id{lojas.C.APP_ID}', f'https://play.google.com/store/apps/details?id={lojas.C.PLAY_ID}', 'https://www.wikidata.org/wiki/Q142407328']
 ORG = lambda: {'@type': 'Organization', 'name': 'Muro', 'url': SITE + '/', 'logo': {'@type': 'ImageObject', 'url': SITE + '/apple-touch-icon.png'}, 'sameAs': SAME_AS}
 
-FIXED = [('/', None), ('/en/', None), ('/privacidade.html', None), ('/termos.html', None)]
+FIXED = [('/', None), ('/en/', None), ('/privacidade.html', None), ('/termos.html', None),
+         # made by paginas_noite.py (Dev Web, 6/dez; live 18/dez), in pairs
+         ('/android/', None), ('/en/android/', None), ('/imprensa/', None), ('/en/press/', None), ('/criadores/', None), ('/en/creators/', None)]
+FIXED_PAIRS = {'/': '/en/', '/en/': '/', '/android/': '/en/android/', '/en/android/': '/android/',
+               '/imprensa/': '/en/press/', '/en/press/': '/imprensa/', '/criadores/': '/en/creators/', '/en/creators/': '/criadores/'}
 
 
 def front(text):
@@ -635,14 +639,14 @@ def llms_txt(root, cards):
         out += [f"- [{c['meta_title']}]({SITE}{c['url']}): {c['desc']}" for c in mine]
         out.append('')
     out += ['## Links', '', f'- [Site (Portuguese)]({SITE}/)', f'- [Site (English)]({SITE}/en/)', f'- [Blog]({SITE}/blog/)',
-            f'- [Blog in English]({SITE}/en/blog/)', f'- [Privacy policy]({SITE}/privacidade.html)']
+            f'- [Blog in English]({SITE}/en/blog/)', f'- [Privacy policy]({SITE}/privacidade.html)', f'- [Press kit: facts, logo, screenshots]({SITE}/en/press/)', f'- [Muro on Android]({SITE}/en/android/)']
     out += [f"- [{c['meta_title']}]({SITE}{c['url']})" for c in cards if not c['lista'] and not c['draft']] + ['']
     open(os.path.join(root, 'llms.txt'), 'w').write('\n'.join(out))
 
 
 def site_files(root, pages, pairs=None):
     urls = [(u, m) for u, m in FIXED] + [(u, m) for u, m in pages]
-    alt = {'/': '/en/', '/en/': '/'}
+    alt = FIXED_PAIRS
     live = {u for u, _ in urls}
     # (pt, en) pairs whose both halves are published: each lists both, x-default = the Portuguese
     pal = {}
@@ -657,7 +661,7 @@ def site_files(root, pages, pairs=None):
         x.append(f'    <loc>{SITE}{u}</loc>')
         if mod: x.append(f'    <lastmod>{mod}</lastmod>')
         if u in alt or u in pal:
-            pt, en = pal.get(u, ('/', '/en/'))
+            pt, en = pal.get(u) or ((alt[u], u) if u.startswith('/en/') else (u, alt[u]))
             for lang, href in (('pt-BR', pt), ('en', en), ('x-default', pt)):
                 x.append(f'    <xhtml:link rel="alternate" hreflang="{lang}" href="{SITE}{href}"/>')
         x.append('  </url>')

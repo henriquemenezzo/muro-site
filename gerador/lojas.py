@@ -14,7 +14,8 @@ import config as C
 
 # The pages of the Web session. /<parceiro>/ (iOS, via gerar.py) and .well-known/ are never touched.
 OWN = ['index.html', 'en/index.html', 'privacidade.html', 'termos.html', 'excluir-conta.html',
-       'foco/index.html', 'liga/index.html', 'buscar/index.html', 'g/index.html', '404.html']
+       'foco/index.html', 'liga/index.html', 'buscar/index.html', 'g/index.html', '404.html',
+       'android/index.html', 'en/android/index.html', 'imprensa/index.html', 'en/press/index.html', 'criadores/index.html', 'en/creators/index.html']
 
 # utm_medium by the first word of the campaign (METRICS §4)
 MEDIUM = {'site': 'web', 'parceiro': 'criador', 'instagram': 'social', 'tiktok': 'social',
