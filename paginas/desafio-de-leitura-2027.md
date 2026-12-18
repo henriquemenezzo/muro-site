@@ -2,37 +2,64 @@
 url: muroapp.com.br/desafio-de-leitura
 lang: pt
 par: muroapp.com.br/en/reading-challenge
-title: "Desafio de leitura 2027: 12 temas, um livro por mês"
-description: "Um tema por mês pra ler 12 livros em 2027: a lista completa, quantas páginas por dia isso pede (9) e como não largar o desafio em fevereiro."
+title: "Desafio de janeiro: 31 dias lendo antes do feed"
+description: "Um desafio de leitura de 31 dias: algumas páginas por dia antes de abrir o Instagram, valendo na Liga de janeiro do Muro. Começa em 1º de janeiro."
 publicado: 2026-12-04
+atualizado: 2026-12-18
 estado: aprovado
 capa: v5-desafio.webp
-capa_alt: "Capa: "Desafio de leitura 2027"."
+capa_alt: "Capa: "Desafio de janeiro"."
 og: v5-desafio-og.jpg
-campanha: site-desafio-de-leitura
+campanha: desafio-site
 howto: como-funciona
 ---
 
-# Desafio de leitura 2027
+# Desafio de janeiro: 31 dias lendo antes do feed
 
-**Doze temas, um por mês. A meta é um livro por mês, e pra isso bastam 9 páginas por dia.**
+**De 1º a 31 de janeiro, você lê algumas páginas por dia antes de abrir as redes. Cada página conta na Liga de janeiro do Muro, que começa do zero na virada do ano.**
 
 Todo janeiro é igual. A gente promete que esse ano vai ler mais, compra dois livros, lê umas trinta páginas do primeiro… e em fevereiro ele já virou peso de porta.
 
-E você não tá sozinho nessa. Em 2024, pela primeira vez, a maioria dos brasileiros passou três meses sem ler nem um pedaço de livro: 53 %, segundo a pesquisa Retratos da Leitura no Brasil. A média de livros lidos por ano caiu pra 3,96, a mais baixa desde que a pesquisa começou.
+E você não tá sozinho nessa. Em 2024, pela primeira vez, a maioria dos brasileiros passou três meses sem ler nem um pedaço de livro: 53 %, segundo a pesquisa Retratos da Leitura no Brasil.
 
-Pra mim, quase ninguém para de ler porque decidiu. O livro fica pra depois, e o depois vira o celular. Por isso eu gosto de desafio com tema: quando a vontade de ler aparece, você já sabe qual é o próximo livro. Não perde aquela meia hora escolhendo e desistindo.
+Pra mim, quase ninguém para de ler porque decidiu. O livro fica pra depois, e o depois vira o celular. Por isso esse desafio não é sobre ler mais livros. É sobre a ordem: primeiro umas páginas, depois o feed. Durante 31 dias.
 
 ## Como funciona
 
-O desafio de leitura (tem gente que chama de desafio literário) é só uma lista de temas pro ano. Esse tem doze:
+1. **Escolha a sua meta do dia.** Umas poucas páginas já valem. Com 9 por dia você termina um livro de 250 páginas no mês.
+2. **Leia antes de abrir as redes.** No Muro, os apps que você escolher ficam bloqueados até você ler as páginas do dia. Leu, liberou.
+3. **Cada página conta na Liga de janeiro.** A liga do Muro zera à meia-noite de 1º de janeiro. Você disputa com leitores de ritmo parecido, e os primeiros do mês sobem de divisão.
+4. **Dia perdido não zera o desafio.** Volta no dia seguinte. A regra que importa é nunca passar dois dias seguidos sem ler.
 
-1. **Um tema por mês.** Vale qualquer livro que caiba no tema: de papel, e-book, PDF ou audiolivro.
-2. **A meta é um livro por mês.** Doze no ano.
-3. **Leia 9 páginas por dia.** Com livros de 250 páginas, é o que fecha a conta.
-4. **Mês que não fechou não zera nada.** O tema seguinte começa no dia 1, e o livro atrasado pode terminar junto.
+## Começar hoje
 
-## Os 12 temas de 2027
+O desafio começa em 1º de janeiro, mas o hábito começa antes. Baixe o Muro, escolha a meta e leia os primeiros dias de treino. Na virada, a liga zera e todo mundo começa igual.
+
+Pra entrar na liga, crie uma conta grátis no app. Ler é grátis, e a liga também. O bloqueio dos apps faz parte do Premium, e os primeiros 3 dias são por nossa conta, sem cartão.
+
+{{lojas}}
+
+## Quanto dá pra ler em um mês
+
+Com livros de 250 páginas:
+
+| Páginas por dia | Páginas em janeiro | Livros no mês |
+|---|---|---|
+| 5 | 155 | mais de meio livro |
+| 9 | 279 | um livro |
+| 15 | 465 | quase dois |
+| 30 | 930 | quase quatro |
+
+Dez páginas por dia dão uns vinte minutos. Quer fazer a conta com o seu ritmo? A [calculadora de leitura](/meta-de-leitura/) faz isso em dois toques.
+
+## O que ler em janeiro
+
+Um livro curto. Terminar o primeiro rápido dá aquele gás. Algumas ideias que já vêm de graça no Muro:
+
+- *O Alienista*, de Machado de Assis, umas 100 páginas.
+- *Sobre a brevidade da vida*, de Sêneca, que parece escrito pra quem vive no celular.
+
+E se quiser continuar depois de janeiro, aqui vai um tema por mês pro resto do ano:
 
 | Mês | Tema | Uma ideia pra começar |
 |---|---|---|
@@ -49,74 +76,31 @@ O desafio de leitura (tem gente que chama de desafio literário) é só uma list
 | Novembro | Um autor ou uma autora negra | o mês da Consciência Negra |
 | Dezembro | Releia um livro de que você gostou | ele vai ser outro |
 
-Janeiro é curto de propósito. Terminar o primeiro livro rápido dá aquele gás pro resto do ano.
+## Como não desistir na segunda semana
 
-## Quantos livros dá pra ler em um ano
-
-A conta é mais simples do que parece. Com livros de 250 páginas:
-
-| Páginas por dia | Páginas no ano | Livros no ano |
-|---|---|---|
-| 5 | 1.825 | cerca de 7 |
-| 9 | 3.285 | cerca de 13 |
-| 10 | 3.650 | cerca de 14 |
-| 20 | 7.300 | cerca de 29 |
-| 30 | 10.950 | cerca de 43 |
-
-Olha a linha do 10. Dez páginas por dia, que dá uns vinte minutos, viram 14 livros no ano. É mais que três vezes a média brasileira. Ler um pouco todo dia rende muito mais do que ler muito de vez em quando.
-
-Quer fazer a conta com o seu ritmo e o tamanho dos seus livros? A [calculadora de leitura](/meta-de-leitura/) faz isso em dois toques.
-
-## Como não desistir em fevereiro
-
-A maioria das metas de leitura morre nas primeiras semanas. E quase sempre pelos mesmos motivos:
-
-- **A meta é grande demais.** "Ler 50 livros" anima em janeiro e já tá perdida em março. Começa pequeno e aumenta quando ficar fácil. Tem um método pra isso em [como criar o hábito de leitura](/como/criar-habito-de-leitura/).
+- **A meta é grande demais.** Começa pequeno e aumenta quando ficar fácil. Tem um método pra isso em [como criar o hábito de leitura](/como/criar-habito-de-leitura/).
 - **Não tem hora certa.** Escolhe um momento que já existe no seu dia: o café da manhã, o ônibus, os dez minutos antes de dormir.
-- **O celular chega antes do livro.** Você abre o Instagram "só um minutinho" e o minutinho vira meia hora. Lê primeiro, rola o feed depois. Se precisar de ajuda com isso, tem um guia de [como bloquear o Instagram por um tempo](/como/bloquear-instagram/).
-- **O livro não tá funcionando.** Pode largar, sério. Um livro abandonado em fevereiro é melhor que um desafio abandonado em março.
-- **Ninguém tá vendo.** Ler junto com alguém, nem que seja só contar quantas páginas leu no dia, segura mais que qualquer lista.
-
-## Fazer o desafio com amigos
-
-Fica bem mais fácil quando tem mais gente na mesma. No Muro dá pra criar um **grupo de leitura**, de graça: cada página lida conta no ranking da semana do grupo. E todo mês tem a **liga**, em que quem mais lê sobe de divisão.
-
-Uma ideia pro grupo: cada um lê o livro que quiser dentro do tema do mês e, no último dia, conta em uma frase o que achou. Só isso.
-
-## Fazer o desafio no Muro
-
-O Muro é um app de leitura pra iPhone e Android que bloqueia os apps que você escolher até você ler as páginas do dia.
-
-1. Escolha quantas páginas quer ler por dia. Pro desafio, 9 bastam.
-2. Escolha o que bloquear: o Instagram, o TikTok ou o que mais te puxa.
-3. Abra o livro do mês. O Muro já vem com seis clássicos grátis, como *O Alienista* e *Sobre a brevidade da vida*, e abre os seus PDFs e EPUBs.
-4. Leu as páginas, os apps voltam.
-
-Ler é grátis. O bloqueio faz parte do Premium, que você testa de graça antes de assinar.
-
-{{lojas}}
+- **O celular chega antes do livro.** É exatamente isso que o desafio resolve. Se quiser fazer sem app, tem um guia de [como bloquear o Instagram por um tempo](/como/bloquear-instagram/).
+- **O livro não tá funcionando.** Pode largar, sério. Troca e segue.
+- **Ninguém tá vendo.** Na liga, tem gente vendo. Chama um amigo pra entrar junto.
 
 ## Perguntas frequentes
 
-### Quantos livros por ano é uma boa meta?
+### Quando começa o desafio?
 
-Uma que você cumpre. Pra quem leu pouco nos últimos anos, 12 livros, um por mês, já é bastante. Pela conta acima, isso pede 9 páginas por dia.
+Em 1º de janeiro de 2027, quando a Liga de janeiro do Muro começa do zero. Termina em 31 de janeiro.
 
-### Quantas páginas por dia pra ler 12 livros no ano?
+### Quantas páginas por dia?
 
-Com livros de 250 páginas, 9 páginas por dia. Num ritmo de 30 páginas por hora, são uns 18 minutos.
+As que você conseguir todo dia. Com 9 páginas por dia, você lê um livro de 250 páginas em janeiro. Num ritmo de 30 páginas por hora, são uns 18 minutos.
 
-### Audiolivro conta?
+### Preciso pagar pra participar?
 
-Conta. O desafio é sobre ler mais histórias e ideias, não sobre o formato.
-
-### Preciso seguir a ordem dos temas?
-
-Não. A ordem só serve pra você não perder tempo escolhendo. Se em maio bater vontade do tema de outubro, troca.
+Não. Ler e a liga são grátis, só precisa de uma conta. O bloqueio dos apps é do Premium, e você testa 3 dias de graça.
 
 ### Preciso de um app pra fazer o desafio?
 
-Não. Uma folha de papel com os 12 temas colada na geladeira resolve. O Muro ajuda na parte mais difícil, que é ler antes de abrir as redes.
+Não. Um papel na geladeira com os 31 dias resolve. O Muro ajuda na parte mais difícil, que é ler antes de abrir as redes, e põe você numa liga com outros leitores.
 
 ## Fontes
 

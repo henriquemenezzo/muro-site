@@ -2,35 +2,59 @@
 url: muroapp.com.br/en/reading-challenge
 lang: en
 par: muroapp.com.br/desafio-de-leitura
-title: "2027 reading challenge: 12 prompts, one book a month"
-description: "One prompt a month to read 12 books in 2027: the full list, how many pages a day it takes (9), and how not to drop the challenge by February."
+title: "The January challenge: 31 days of reading before the feed"
+description: "A 31-day reading challenge: a few pages a day before you open Instagram, counting in Muro's January League. Starts January 1."
 publicado: 2026-12-04
+atualizado: 2026-12-18
 estado: aprovado
 capa: v5-en-desafio.webp
-capa_alt: "Cover: "The 2027 reading challenge"."
+capa_alt: "Cover: "The January challenge"."
 og: v5-en-desafio-og.jpg
-campanha: site-en-reading-challenge
+campanha: desafio-site-en
 howto: how-it-works
 ---
 
-# The 2027 reading challenge
+# The January challenge: 31 days of reading before the feed
 
-**Twelve prompts, one a month. The goal is a book a month, and that takes 9 pages a day.**
+**From January 1 to 31, you read a few pages a day before you open social media. Every page counts in Muro's January League, which starts from zero at New Year.**
 
 Every January goes the same way. You promise this is the year you read more, you buy two books, you get thirty pages into the first one… and by February it's propping a door open.
 
-I don't think most people stop reading because they decided to. The book gets put off, and "later" turns into the phone. That's why I like a challenge with prompts: when the urge to read shows up, you already know what's next. You don't lose half an hour choosing and then giving up.
+I don't think most people stop reading because they decided to. The book gets put off, and "later" turns into the phone. So this challenge isn't about reading more books. It's about the order: a few pages first, then the feed. For 31 days.
 
 ## How it works
 
-A reading challenge is just a list of prompts for the year. This one has twelve:
+1. **Pick your daily goal.** A few pages is enough. At 9 a day you finish a 250-page book in the month.
+2. **Read before you open social media.** In Muro, the apps you choose stay blocked until you read your pages for the day. Read, and they're back.
+3. **Every page counts in the January League.** Muro's league resets at midnight on January 1 (Brazil time). You compete with readers at a similar pace, and the month's top readers move up a division.
+4. **A missed day doesn't end the challenge.** Come back the next day. The rule that matters is never two days in a row without reading.
 
-1. **One prompt a month.** Any book that fits counts: paper, e-book, PDF or audiobook.
-2. **The goal is one book a month.** Twelve in the year.
-3. **Read 9 pages a day.** With 250-page books, that's what makes the math work.
-4. **A missed month doesn't reset anything.** The next prompt starts on the 1st, and the late book can finish alongside it.
+## Start today
 
-## The 12 prompts for 2027
+The challenge starts on January 1, but the habit starts before. Get Muro, pick your goal and use the last days of December as practice. At New Year, the league resets and everyone starts level.
+
+To join the league, create a free account in the app. Reading is free, and so is the league. Blocking apps is part of Premium, and the first 3 days are on us, no card needed.
+
+{{lojas}}
+
+## How much you can read in a month
+
+With 250-page books:
+
+| Pages a day | Pages in January | Books in the month |
+|---|---|---|
+| 5 | 155 | over half a book |
+| 9 | 279 | one book |
+| 15 | 465 | almost two |
+| 30 | 930 | almost four |
+
+Ten pages a day takes about twenty minutes.
+
+## What to read in January
+
+Something short. Finishing the first book fast gives you momentum. Two ideas: *The Alienist*, by Machado de Assis, about 100 pages, or Seneca's *On the Shortness of Life*, which reads as if it were written for people who live on their phones. Muro opens your own PDFs and EPUBs.
+
+And if you want to keep going after January, here's a prompt a month for the rest of the year:
 
 | Month | Prompt | An idea to start |
 |---|---|---|
@@ -47,69 +71,28 @@ A reading challenge is just a list of prompts for the year. This one has twelve:
 | November | A book by a Black author | whoever you've been meaning to read |
 | December | Reread a book you loved | it'll be a different book now |
 
-January is short on purpose. Finishing the first book fast gives you momentum for the rest of the year.
+## How not to quit in week two
 
-## How many books can you read in a year
-
-The math is simpler than it looks. With 250-page books:
-
-| Pages a day | Pages a year | Books a year |
-|---|---|---|
-| 5 | 1,825 | about 7 |
-| 9 | 3,285 | about 13 |
-| 10 | 3,650 | about 14 |
-| 20 | 7,300 | about 29 |
-| 30 | 10,950 | about 43 |
-
-Look at the 10 row. Ten pages a day, about twenty minutes, adds up to 14 books in a year. A little every day goes a lot further than a lot once in a while.
-
-## How not to quit by February
-
-Most reading goals die in the first few weeks. Almost always for the same reasons:
-
-- **The goal is too big.** "Read 50 books" feels great in January and is already lost by March. Start small and raise it once it's easy.
+- **The goal is too big.** Start small and raise it once it's easy.
 - **There's no set time.** Pick a moment that already exists in your day: breakfast, the bus, the ten minutes before bed.
-- **The phone gets there before the book.** You open Instagram "for a second" and the second turns into half an hour. Read first, scroll later. If you need help with that, here's [how to block Instagram for a while](/en/how/block-instagram/).
-- **The book isn't working.** Drop it, really. A book abandoned in February beats a challenge abandoned in March.
-- **Nobody's watching.** Reading alongside someone, even just telling them how many pages you read today, holds better than any list.
-
-## Doing it with friends
-
-It's a lot easier when other people are in it too. In Muro you can start a **reading group** for free: every page you read counts toward the group's weekly ranking. And every month there's the **league**, where the people who read most move up a division.
-
-An idea for the group: everyone reads whatever they like within the month's prompt, and on the last day each person sums up their book in one sentence. That's it.
-
-## Doing it in Muro
-
-Muro is a reading app for iPhone and Android that blocks the apps you choose until you read your pages for the day.
-
-1. Choose how many pages to read a day. For the challenge, 9 is enough.
-2. Choose what to block: Instagram, TikTok, or whatever pulls you in most.
-3. Open the month's book. Muro opens your PDFs and EPUBs.
-4. Read your pages, and your apps come back.
-
-Reading is free. Blocking is part of Premium, which you can try for free before you subscribe.
-
-{{lojas}}
+- **The phone gets there before the book.** That's exactly what this challenge fixes. To do it without an app, here's [how to block Instagram for a while](/en/how/block-instagram/).
+- **The book isn't working.** Drop it, really. Switch and keep going.
+- **Nobody's watching.** In the league, somebody is. Bring a friend.
 
 ## FAQ
 
-### How many books a year is a good goal?
+### When does the challenge start?
 
-One you'll hit. If you haven't read much in the last few years, 12 books, one a month, is plenty. By the math above, that's 9 pages a day.
+On January 1, 2027, when Muro's January League starts from zero. It ends on January 31.
 
-### How many pages a day to read 12 books a year?
+### How many pages a day?
 
-With 250-page books, 9 pages a day. At 30 pages an hour, that's about 18 minutes.
+As many as you can manage every day. At 9 pages a day, you read a 250-page book in January. At 30 pages an hour, that's about 18 minutes.
 
-### Do audiobooks count?
+### Do I have to pay?
 
-They do. The challenge is about taking in more stories and ideas, not about the format.
-
-### Do I have to follow the order?
-
-No. The order just saves you time choosing. If October's prompt is calling you in May, swap them.
+No. Reading and the league are free; you just need an account. Blocking apps is part of Premium, and you can try it free for 3 days.
 
 ### Do I need an app for this?
 
-No. A sheet of paper with the 12 prompts stuck on the fridge does the job. Muro helps with the hardest part, which is reading before you open social media.
+No. A sheet of paper on the fridge with 31 boxes does the job. Muro helps with the hardest part, reading before you open social media, and puts you in a league with other readers.
