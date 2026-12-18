@@ -18,7 +18,8 @@ OWN = ['index.html', 'en/index.html', 'privacidade.html', 'termos.html', 'exclui
 
 # utm_medium by the first word of the campaign (METRICS §4)
 MEDIUM = {'site': 'web', 'parceiro': 'criador', 'instagram': 'social', 'tiktok': 'social',
-          'linkedin': 'social', 'threads': 'social', 'youtube': 'social', 'imprensa': 'imprensa', 'diretorio': 'diretorio', 'anuncio': 'pago'}
+          'linkedin': 'social', 'threads': 'social', 'youtube': 'social', 'imprensa': 'imprensa', 'diretorio': 'diretorio', 'anuncio': 'pago',
+          'reddit': 'social', 'x': 'social', 'whatsapp': 'social', 'facebook': 'social', 'email': 'email', 'producthunt': 'diretorio', 'qr': 'offline'}
 
 CAMPAIGN = re.compile(r'^[a-z0-9]+(-[a-z0-9]+)*$')
 

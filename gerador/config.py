@@ -4,7 +4,7 @@
 
 # App Store provider token: App Store Connect → App Analytics → Campaigns (Henrique creates it).
 # Empty: the App Store links go out without campaign. Filled: every link carries pt + ct + mt=8.
-PT = ''
+PT = '129355256'
 
 # Google Tag Manager container, e.g. 'GTM-ABC1234' (Henrique creates the account and the container).
 # Empty: no Tag Manager and no cookie notice; the page events still queue in dataLayer, and nothing leaves the page.
