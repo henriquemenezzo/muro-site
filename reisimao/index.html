@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Desafio de janeiro: 31 dias lendo antes do feed, com o @reisimao.livros · Muro</title>
+<!-- A partner's link without an offer code yet (P6, 29/dez): made by fonte/gerador/parceiro_desafio.py.
+     When the partner has Apple and Play codes, add them to the app's parceiros.json and remake it with gerar.py. -->
+<meta name="description" content="Algumas páginas por dia antes de abrir as redes, valendo na Liga de janeiro do Muro. O Muro trava os apps que distraem até você bater a meta do dia.">
+<!-- For the people the partner sends, not for search. -->
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Muro">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://muroapp.com.br/reisimao">
+<meta property="og:title" content="Desafio de janeiro: 31 dias lendo antes do feed, com o @reisimao.livros">
+<meta property="og:description" content="Algumas páginas por dia antes de abrir as redes, valendo na Liga de janeiro do Muro. O Muro trava os apps que distraem até você bater a meta do dia.">
+<meta property="og:image" content="https://muroapp.com.br/assets/previas/parceiro-reisimao.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="As folhas do logo do Muro ao lado do título “31 dias antes do feed.”">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/muro.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+  :root{
+    --ground:#101010;
+    --ink:#eeeeee;
+    --muted:#9b9b9b;
+    --faint:#6f6f6f;
+    --well:rgba(238,238,238,.07);
+    --rule:rgba(238,238,238,.12);
+    --serif:Charter,"Bitstream Charter","Iowan Old Style",Georgia,serif;
+    --sans:"Helvetica Neue",Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--ground);color:var(--ink);
+       font-family:var(--sans);font-size:16px;line-height:1.65;
+       -webkit-font-smoothing:antialiased;min-height:100vh;display:flex;flex-direction:column}
+  .page{width:100%;max-width:800px;margin:0 auto;padding:0 24px;flex:1;display:flex;flex-direction:column}
+
+  header{padding:44px 0 0;text-align:center}
+  header a{display:inline-block}
+  header .mark{width:26px;height:42px;display:block}
+
+  main{flex:1;text-align:center;padding:72px 0 0}
+  h1{font-family:var(--serif);font-weight:400;font-size:clamp(32px,5.6vw,56px);
+     line-height:1.12;letter-spacing:-.01em;margin:0 auto;max-width:640px;text-wrap:balance;overflow-wrap:anywhere}
+  h1 em{font-style:italic}
+  .lede{color:var(--muted);font-size:clamp(15px,2vw,18px);max-width:500px;margin:20px auto 0;text-wrap:balance}
+
+  /* The code and the button: one object, the same width. */
+  .code{display:inline-flex;align-items:baseline;justify-content:center;gap:12px;margin:40px 0 0;padding:10px 20px;
+        width:min(100%,320px);min-height:48px;border-radius:12px;background:var(--well)}
+  .code .label{color:var(--muted);font-size:13px;letter-spacing:.04em}
+  .code .value{font-size:20px;font-weight:500;letter-spacing:.14em;font-variant-numeric:tabular-nums}
+
+  .store{display:block;width:min(100%,320px);margin:12px auto 0;padding:12px 24px;border-radius:999px;
+         background:var(--ink);color:var(--ground);font-size:15px;font-weight:500;
+         letter-spacing:.01em;text-decoration:none;min-height:48px;line-height:24px}
+  .store:hover{opacity:.88}
+  a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+
+  .fine{margin:16px auto 0;max-width:400px;color:var(--faint);font-size:13px;line-height:1.55;text-wrap:balance}
+
+  .more{margin:48px auto 0;max-width:420px;color:var(--muted);font-size:14px;text-wrap:balance}
+  .more p{margin:0}
+  .more p + p{margin-top:8px}
+  .more a{color:var(--ink)}
+
+  .qr{margin:40px auto 0;width:max-content;padding:12px;border-radius:12px;background:#fff;line-height:0}
+  .qr + .more{margin-top:20px}
+
+  footer{margin:96px 0 0;border-top:1px solid var(--rule);padding:28px 0 64px;
+         display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+  footer a{color:var(--muted);text-decoration:none}
+  footer a:hover{color:var(--ink)}
+
+  [data-view]{display:none}
+  html[data-show="ios"] [data-view~="ios"],
+  html[data-show="desktop"] [data-view~="desktop"],
+  html[data-show="android"] [data-view~="android"]{display:block}
+  html[data-show="ios"] .code[data-view~="ios"],html[data-show="desktop"] .code[data-view~="desktop"],
+  html[data-show="android"] .code[data-view~="android"]{display:inline-flex}
+  html[lang="pt-BR"] [lang="en"],html[lang="en"] [lang="pt-BR"]{display:none}
+</style>
+<style>.stores{display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:40px}.stores .store{margin:0}
+.store.alt{background:#2b2b2b;color:#eee}.more a{color:inherit}</style>
+<script src="/assets/site/medir.js" defer></script>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <a href="/" aria-label="Muro">
+      <svg class="mark" width="26" height="42" viewBox="0 0 26 42" fill="none" aria-hidden="true">
+        <path d="M19.2818 0.0157947L0.824219 5.79023C2.26783 12.6302 5.34065 26.3513 6.08308 26.5163C6.8255 26.6813 15.9477 24.8665 20.416 23.9384V0.943829C20.416 0.325054 19.9005 -0.0873241 19.2818 0.0157947Z" fill="#8C8C8C"/>
+        <path d="M24.0248 4.14023L6.28906 8.26482L15.5694 32.5999L24.3342 33.0124C24.9529 33.0124 25.2622 32.7031 25.2622 31.8781V5.06826C25.2622 4.55269 24.7466 4.03713 24.0248 4.14023Z" fill="#777777"/>
+        <path d="M19.4875 37.6527L15.9816 36.8277L3.19531 33.1156V7.95557L19.4875 10.3272C20.4155 10.5334 20.4155 11.1521 20.4155 11.6677V36.8277C20.4155 37.5495 20.003 37.6527 19.4875 37.6527Z" fill="#B8B8B8"/>
+        <path d="M14.7454 41.8805L0.824919 33.7344C0.103115 33.2188 0 32.7032 0 31.8783V6.40894C0 5.79019 0.721804 5.584 1.44361 5.89337L14.7454 13.7301C15.3641 14.0394 15.6735 14.555 15.7766 15.1737V40.7462C15.7766 41.5711 15.3641 42.2929 14.7454 41.8805Z" fill="#D9D9D9"/>
+      </svg>
+    </a>
+  </header>
+
+  <main>
+    <h1><span lang="pt-BR">31 dias lendo <em>antes do feed.</em></span><span lang="en">31 days of reading <em>before the feed.</em></span></h1>
+    <p class="lede"><span lang="pt-BR">Um convite do @reisimao.livros pro Desafio de janeiro do Muro: algumas páginas por dia antes de abrir as redes, valendo na Liga de janeiro. O Muro trava os apps que distraem até você bater a meta do dia.</span><span lang="en">An invitation from @reisimao.livros to Muro’s January challenge: a few pages a day before you open social media, counting in the January League. Muro keeps distracting apps locked until you reach the day’s goal.</span></p>
+
+    <div class="stores"><a class="store" data-ct="parceiro-reisimao" data-get href="https://apps.apple.com/br/app/id6808436578?pt=129355256&amp;ct=parceiro-reisimao&amp;mt=8"><span lang="pt-BR">Baixar na App Store</span><span lang="en">Download on the App Store</span></a><a class="store alt" data-ct="parceiro-reisimao" href="https://play.google.com/store/apps/details?id=com.riklima.muro.android&amp;referrer=utm_source%3Dparceiro%26utm_medium%3Dcriador%26utm_campaign%3Dparceiro-reisimao"><span lang="pt-BR">Baixar no Google Play</span><span lang="en">Get it on Google Play</span></a></div>
+    <p class="fine"><span lang="pt-BR">Ler é grátis, e a liga também. O bloqueio dos apps faz parte do Premium, com 3 dias grátis, sem cartão.</span><span lang="en">Reading is free, and so is the league. Blocking apps is part of Premium, with 3 free days, no card needed.</span></p>
+    <div class="more">
+      <p><a href="/desafio-de-leitura/"><span lang="pt-BR">Como funciona o desafio</span><span lang="en">How the challenge works</span></a></p>
+    </div>
+  </main>
+
+  <footer>
+    <a href="/">Muro</a>
+    <span><a href="/privacidade.html" lang="pt-BR">Privacidade</a><a href="/privacidade.html#en" lang="en">Privacy</a></span>
+  </footer>
+
+</div>
+<script>
+  // The language chosen on the site, or the browser's; on a phone, only its own store.
+  var root = document.documentElement;
+  var saved = null; try { saved = localStorage.getItem('muro.lang'); } catch (e) {}
+  root.lang = saved || (/^pt/i.test(navigator.language || '') ? 'pt-BR' : 'en');
+  var ua = navigator.userAgent || '';
+  var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var s = document.querySelectorAll('.stores .store');
+  if (ios) s[1].remove(); else if (/Android/.test(ua)) s[0].remove();
+  if (root.lang === 'en') {
+    document.title = 'The January challenge: 31 days of reading before the feed, with @reisimao.livros' + ' \u00b7 Muro';
+    var g = document.querySelector('[data-get]'); if (g) g.href = g.href.replace('/br/app/', '/us/app/');
+    document.querySelector('.more a').href = '/en/reading-challenge/';
+  }
+</script>
+</body>
+</html>
