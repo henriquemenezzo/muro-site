@@ -16,6 +16,9 @@ import config as C
 OWN = ['index.html', 'en/index.html', 'privacidade.html', 'termos.html', 'excluir-conta.html',
        'foco/index.html', 'liga/index.html', 'buscar/index.html', 'g/index.html', '404.html',
        'android/index.html', 'en/android/index.html', 'imprensa/index.html', 'en/press/index.html', 'criadores/index.html', 'en/creators/index.html']
+# partner pages without an offer code yet (gerador/parceiro_desafio.py, P6 of 29/dec)
+OWN += [f'{s}/index.html' for s in ('leitoroculto', 'carolfachinello', 'ocaradoslivros', 'filosofiaaforismo', 'reisimao',
+                                     'bookstagramdatay', 'compartilhandoleituras', 'oquevailerhoje', 'servinoreads')]
 
 # utm_medium by the first word of the campaign (METRICS §4)
 MEDIUM = {'site': 'web', 'parceiro': 'criador', 'instagram': 'social', 'tiktok': 'social',
