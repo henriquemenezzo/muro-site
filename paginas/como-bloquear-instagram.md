@@ -9,7 +9,7 @@ estado: aprovado
 capa: v4-instagram.webp
 capa_alt: "Capa: "Como bloquear o Instagram por um tempo"."
 og: v4-instagram-og.jpg
-atualizado: 2026-12-09
+atualizado: 2026-12-29
 howto: no-iphone-com-o-tempo-de-uso, no-android-com-o-bem-estar-digital, com-o-muro-o-instagram-volta-quando-voce-le
 campanha: site-como-bloquear-instagram
 ---
@@ -71,6 +71,11 @@ Pra mim, tem três motivos:
 - **A saída tá sempre perto.** Um botão, um código que você sabe, um ajuste que desliga.
 
 Por isso eu não colocaria a culpa em você. A regra é que é fraca. E ela fica mais forte quando tem alguma coisa no lugar: é disso que trata o guia de [como trocar o celular por livros](/como/trocar-o-celular-por-livros/).
+
+## O que conferir antes de baixar um app pra bloquear o Instagram
+
+Se o limite do próprio celular não deu conta, o próximo passo costuma ser um app. Pelas avaliações dos apps de bloqueio mais baixados, os problemas mais comuns são o preço, o bloqueio que para de funcionar depois de uma atualização e a configuração complicada. Antes de assinar, veja se dá pra testar de graça e se o app usa o bloqueio do próprio celular. Tem uma comparação lado a lado em [apps pra bloquear redes sociais, comparados](/comparar/apps-para-bloquear-redes-sociais/), e uma a uma em [Muro ou Opal](/comparar/muro-vs-opal/) e [Muro ou one sec](/comparar/muro-vs-one-sec/).
+
 
 ## Com o Muro: o Instagram volta quando você lê
 

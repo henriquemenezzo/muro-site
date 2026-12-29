@@ -9,7 +9,7 @@ estado: aprovado
 capa: v4-tempo-nao-funciona.webp
 capa_alt: "Capa: "O Tempo de Uso não funciona?"."
 og: v4-tempo-nao-funciona-og.jpg
-atualizado: 2026-12-09
+atualizado: 2026-12-29
 howto: quando-o-limite-nem-aparece
 campanha: site-como-tempo-de-uso
 ---
@@ -73,6 +73,10 @@ Comigo foi assim: eu ainda acordo com o celular na mão, mas quando abro o Insta
 Se quiser comparar direto, tem uma página só sobre isso: [Muro ou Tempo de Uso?](/comparar/muro-vs-tempo-de-uso/).
 
 {{lojas}}
+
+## E os apps de bloqueio, funcionam melhor?
+
+Alguns sim, outros têm os mesmos problemas: nas avaliações públicas dos apps mais baixados, as queixas mais comuns são preço, bloqueio que para depois de uma atualização e configuração difícil. No iPhone, os apps de bloqueio sérios usam o mesmo sistema do Tempo de Uso por baixo; a diferença está na regra de quando os apps voltam. Comparamos os principais em [apps pra bloquear redes sociais, comparados](/comparar/apps-para-bloquear-redes-sociais/) e, só com o Muro, em [Muro ou Tempo de Uso?](/comparar/muro-vs-tempo-de-uso/).
 
 ## Perguntas frequentes
 

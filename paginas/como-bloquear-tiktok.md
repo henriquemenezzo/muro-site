@@ -9,7 +9,7 @@ estado: aprovado
 capa: v4-tiktok.webp
 capa_alt: "Capa: "Como bloquear o TikTok no celular"."
 og: v4-tiktok-og.jpg
-atualizado: 2026-12-09
+atualizado: 2026-12-29
 campanha: site-como-bloquear-tiktok
 howto: no-iphone-com-o-tempo-de-uso, no-android-com-o-bem-estar-digital, com-o-muro-o-tiktok-volta-quando-voce-le
 ---
@@ -62,6 +62,10 @@ Pra mim, são três motivos:
 - **A saída tá sempre perto.** Um botão, um código que você sabe, um ajuste que desliga.
 
 Então, se você já desistiu de um limite antes, normal. Quase todo mundo desiste.
+
+## E se o bloqueio parar sozinho?
+
+É uma das reclamações mais comuns nas avaliações dos apps de bloqueio: depois de uma atualização, o bloqueio deixa de funcionar. No iPhone, o limite do Tempo de Uso às vezes some depois de atualizar o sistema; confira em **Ajustes › Tempo de Uso › Limites de Apps** se ele continua lá. No Android, algumas marcas, como Xiaomi e Samsung, fecham apps em segundo plano pra economizar bateria; deixe o app de bloqueio sem restrição de bateria. Mais detalhes em [como bloquear apps no Android](/como/bloquear-apps-android/) e [o Tempo de Uso não funciona?](/como/tempo-de-uso-nao-funciona/).
 
 ## Com o Muro: o TikTok volta quando você lê
 

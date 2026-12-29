@@ -5,6 +5,7 @@ title: "Apps pra bloquear redes sociais: Opal, one sec, ScreenZen, Tempo de Uso 
 description: "Comparação honesta dos apps que bloqueiam Instagram e TikTok: Opal, one sec, ScreenZen, o Tempo de Uso do iPhone, o Bem-estar digital do Android e o Muro. Como cada um bloqueia, quanto custa e pra quem serve."
 publicado: 2026-12-06
 estado: aprovado
+atualizado: 2026-12-29
 capa: v4-c-apps.webp
 capa_alt: "Capa: "Apps pra bloquear redes sociais, comparados"."
 og: v4-c-apps-og.jpg
@@ -75,6 +76,21 @@ A diferença dos outros é que o Muro não tira só. Ele põe alguma coisa no lu
 **Não use se:** você não quer ler, ou precisa bloquear sites no computador. Nesses casos, o Opal ou o ScreenZen servem melhor.
 
 {{lojas}}
+
+## O que as pessoas reclamam dos apps de bloqueio
+
+Lemos centenas de avaliações públicas na App Store e no Google Play dos apps desta página (Opal, one sec, ScreenZen e outros parecidos), de dezembro de 2026. As reclamações se repetem:
+
+- **Preço.** A assinatura é a queixa mais comum, principalmente quando o app pede pra pagar logo no primeiro uso.
+- **Para de bloquear.** Depois de uma atualização do celular ou do próprio app, o bloqueio deixa de funcionar sem avisar.
+- **Fácil de burlar.** Um botão, um ajuste ou uma desinstalação e pronto.
+- **Configuração difícil.** Muitas telas, permissões e horários antes de funcionar.
+- **Sem português.** Alguns apps só existem em inglês.
+
+Antes de assinar qualquer um, incluindo o Muro, vale conferir três coisas: se dá pra testar de graça, se o bloqueio usa o sistema do próprio celular (no iPhone, o Tempo de Uso da Apple, que é o mais estável) e o que acontece quando você quer sair. Nenhum app é impossível de burlar, e desconfie de quem promete isso.
+
+No Muro: ler é grátis e o bloqueio tem 3 dias de presente e mais 7 dias grátis pela loja antes de cobrar; no iPhone o bloqueio é o da Apple; e a saída existe de propósito, uma pausa de 15, 30 ou 60 minutos.
+
 
 ## Perguntas frequentes
 

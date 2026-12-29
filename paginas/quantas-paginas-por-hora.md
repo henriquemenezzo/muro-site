@@ -64,7 +64,7 @@ Com 30 páginas por hora, que é o ritmo real da maioria:
 | 300 páginas | 10 horas | 1 mês |
 | 500 páginas | uns 16h40 | 50 dias |
 
-Vinte minutos por dia parece pouco. Mas dá umas 10 páginas, e isso fecha uns 14 livros de 250 páginas num ano. Se quiser fazer a sua conta, tem a [calculadora de leitura](/meta-de-leitura/).
+Vinte minutos por dia parece pouco. Mas dá umas 10 páginas, e isso fecha uns 14 livros de 250 páginas num ano. Se quiser fazer a sua conta, tem a [calculadora de leitura](/meta-de-leitura/). E pra um livro específico, tem a [calculadora de quanto tempo leva pra ler](/quanto-tempo-leva-pra-ler/), com a tabela de 13 clássicos.
 
 ## Como medir o seu ritmo
 

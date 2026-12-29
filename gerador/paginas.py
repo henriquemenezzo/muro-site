@@ -88,6 +88,8 @@ def blocks(md, preview):
             flush(); i += 1; continue
         if l.strip() == '{{lojas}}':
             flush(); out.append(('stores', '')); i += 1; continue
+        if l.strip() == '{{tempo-livro}}':
+            flush(); out.append(('tempo', '')); i += 1; continue
         if l.strip() in ('{{calculadora}}', '{{incorporar}}'):
             flush(); out.append(('calc' if 'calc' in l else 'embed', '')); i += 1; continue
         m = re.match(r'^\[(print|vídeo|video|conferir)[^\]]*\]', l.strip())
@@ -156,6 +158,24 @@ def stores_html(ct, pitch, T=None):
 
 
 CSS = open(os.path.join(HERE, 'pagina.css')).read()
+
+# ——— "Quanto tempo leva pra ler": pages of your edition × your pace ({{tempo-livro}} in a page). Self-contained, no extra file.
+TEMPO_LIVRO = """<section class="tl" aria-label="Quanto tempo leva pra ler">
+<style>.tl{background:#f0f0f0;border-radius:18px;padding:22px 22px 18px;margin:28px 0;font-family:-apple-system,'Helvetica Neue',Arial,sans-serif}
+.tl label{display:block;font-size:14px;color:#555;margin:0 0 6px}.tl .row{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.tl input{font:inherit;font-size:20px;width:130px;padding:10px 12px;border:0;border-radius:12px;background:#fff}
+.tl .seg{display:flex;gap:6px}.tl .seg button{font:inherit;font-size:15px;border:0;border-radius:999px;padding:9px 14px;background:#fff;cursor:pointer}
+.tl .seg button[aria-pressed=true]{background:#141414;color:#fff}.tl .out{font-family:Charter,Georgia,serif;font-size:30px;line-height:1.2;margin:6px 0 4px}
+.tl .sub{font-size:14px;color:#555;margin:0}</style>
+<div class="row"><div><label for="tl-p">Páginas do seu livro</label><input id="tl-p" type="number" inputmode="numeric" min="1" max="3000" value="250"></div>
+<div><label>Seu ritmo</label><div class="seg" role="group" aria-label="Páginas por hora"><button type="button" data-v="20" aria-pressed="false">Devagar</button><button type="button" data-v="30" aria-pressed="true">Normal</button><button type="button" data-v="45" aria-pressed="false">Rápido</button></div></div></div>
+<p class="out" aria-live="polite" id="tl-o">umas 8h20</p><p class="sub" id="tl-s">Com 20 minutos por dia, você termina em 25 dias.</p>
+<script>(()=>{const p=document.getElementById('tl-p'),o=document.getElementById('tl-o'),s=document.getElementById('tl-s'),b=[...document.querySelectorAll('.tl .seg button')];let v=30;
+const h=m=>{m=Math.round(m);if(m<60)return m+' min';const H=Math.floor(m/60),M=Math.round((m%60)/10)*10;return M?H+'h'+String(M).padStart(2,'0'):H+'h'};
+const r=()=>{const n=Math.max(1,Math.min(3000,+p.value||0));const min=n/v*60;o.textContent='umas '+h(min);const d=Math.ceil(min/20);s.textContent='Com 20 minutos por dia, você termina em '+d+(d===1?' dia.':' dias.')};
+p.addEventListener('input',r);b.forEach(x=>x.addEventListener('click',()=>{v=+x.dataset.v;b.forEach(y=>y.setAttribute('aria-pressed',y===x));r()}));r();})();</script>
+</section>"""
+
 
 # ——— The reading calculator ({{calculadora}} in a page; {{incorporar}} shows the code for other sites) ———
 # Its script is /assets/site/meta.js (fonte/meta.js); the same card, alone, is <page>/embed/ for blogs.
@@ -402,6 +422,8 @@ def build(path, preview):
             body.append(stores_html(ct, pitch, T)); placed = True
         elif k == 'calc':
             body.append(calc_html()); tool = True
+        elif k == 'tempo':
+            body.append(TEMPO_LIVRO)
         elif k == 'embed':
             code = embed_code(url)
             body.append(f'<div class="snippet"><pre><code>{html.escape(code)}</code></pre><button type="button" data-copy>Copiar o código</button></div>')
