@@ -2,7 +2,7 @@
 url: muroapp.com.br/livros/a-metamorfose
 lang: pt
 par: muroapp.com.br/en/books/the-metamorphosis
-title: "A Metamorfose: quantas páginas tem e quanto tempo leva pra ler"
+title: "A Metamorfose tem quantas páginas? 70 a 100, umas 2h40 de leitura"
 description: "A Metamorfose tem entre 70 e 100 páginas, conforme a edição (22 mil palavras). Dá umas 2h40 com pausas. Quanto tempo por dia, do que trata e onde ler de graça."
 publicado: 2026-12-08
 estado: aprovado

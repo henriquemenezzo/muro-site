@@ -2,7 +2,7 @@
 url: muroapp.com.br/livros/moby-dick
 lang: pt
 par: muroapp.com.br/en/books/moby-dick
-title: "Moby Dick: quantas páginas tem e quanto tempo leva pra ler"
+title: "Moby Dick tem quantas páginas? 500 a 700, mais de 25 horas de leitura"
 description: "Moby Dick tem entre 500 e 700 páginas, conforme a edição (208 mil palavras). Dá mais de 25 horas com pausas. Quanto tempo por dia, do que trata e onde ler de graça."
 publicado: 2026-12-08
 estado: aprovado

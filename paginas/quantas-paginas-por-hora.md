@@ -1,8 +1,8 @@
 ---
 url: muroapp.com.br/quantas-paginas-por-hora
 lang: pt
-title: "Quantas páginas dá pra ler em uma hora? A conta, e o ritmo real de quem lê"
-description: "Quantas páginas uma pessoa lê por hora: a conta pela velocidade de leitura (cerca de 50 numa leitura leve), o ritmo real de quem lê no Muro (31, com pausas), tabela por tipo de livro e quanto tempo leva um livro de 200, 300 ou 500 páginas."
+title: "Quantas páginas dá pra ler em 1 hora? De 30 a 50 (com tabela)"
+description: "Entre 30 e 50 páginas por hora: cerca de 50 numa leitura leve e 31 no ritmo real de quem lê no Muro, com pausas. Tabela por tipo de livro e quanto leva um livro de 200, 300 ou 500 páginas."
 publicado: 2026-12-06
 estado: aprovado
 capa: v5-paginas-hora.webp

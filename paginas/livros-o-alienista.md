@@ -1,7 +1,7 @@
 ---
 url: muroapp.com.br/livros/o-alienista
 lang: pt
-title: "O Alienista: quantas páginas tem e quanto tempo leva pra ler"
+title: "O Alienista tem quantas páginas? 60 a 100, umas 2 horas de leitura"
 description: "O Alienista tem entre 60 e 100 páginas, conforme a edição (16.500 palavras). Dá umas 2 horas com pausas. Quanto tempo por dia, do que trata e onde ler de graça."
 publicado: 2026-12-06
 estado: aprovado

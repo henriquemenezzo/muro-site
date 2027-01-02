@@ -2,7 +2,7 @@
 url: muroapp.com.br/livros/orgulho-e-preconceito
 lang: pt
 par: muroapp.com.br/en/books/pride-and-prejudice
-title: "Orgulho e Preconceito: quantas páginas tem e quanto tempo leva pra ler"
+title: "Orgulho e Preconceito tem quantas páginas? 300 a 450, umas 15 horas"
 description: "Orgulho e Preconceito tem entre 300 e 450 páginas, conforme a edição (122 mil palavras). Dá umas 15 horas com pausas. Quanto tempo por dia, do que trata e onde ler de graça."
 publicado: 2026-12-08
 estado: aprovado
